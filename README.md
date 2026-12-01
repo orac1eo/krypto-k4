@@ -47,6 +47,15 @@ starts and strides still leaves at least seven of the 24 known positions in
 conflict. A single local error cannot reconcile this family with the cribs.
 [Worksheet sources](notes/k3-sources.md) · [K1 substitution check](notes/k1-check.md) · [Methods and results](notes/route-transfer.md)
 
+## Stage 3 — Recovery with 24 known letters
+
+Among 176 synthetic problems with a known mechanism, the published K4 clue
+positions allowed 140 unique recoveries; all were exact. Each of the other
+36 left at least one key phase unseen. One local shift change outside the
+clues made every unique return wrong at one letter. On actual K4 none of
+the 1,408 short-period configurations fits.
+[Known-answer results and PK1](notes/crib-recovery.md) · [Controls](notes/stage3-design.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -59,5 +68,9 @@ python3 experiments/k3.py
 python3 experiments/route_transfer.py
 python3 experiments/substitution_routes.py
 python3 experiments/modular_routes.py --shuffles 199
+python3 experiments/pk1_recovery.py
+python3 experiments/crib_benchmark.py
+python3 experiments/crib_controls.py
+python3 experiments/crib_coverage.py
 python3 -m unittest discover -s experiments
 ```

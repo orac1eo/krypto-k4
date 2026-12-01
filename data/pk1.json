@@ -1,0 +1,12 @@
+{
+  "ciphertext": "MQRALWVSJIMSXGJSVWQPHJMDINKXGIMHNKYUTXTTGJCYIABTJUMQEOFBITNBMONGVWETDLAIJPQYMZIKBQVRXZHUIJVDJLTQHIQYHEQKFTPTJYCONAFXYWQIBONAYXGWJFFIQMVXNVQYQFMWKFEJQYZFBWKXBKDQLJRELWGWDKHECRSFBKOVQJCPYDNKXYHE",
+  "reference": {
+    "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+    "keyword": "PROVENANCE",
+    "plaintext_sha256": "c52a2399f1f4f3f526f583c4fd533b596fb345b28dfcb8865bf24f383b760a1a"
+  },
+  "sources": {
+    "ciphertext": "https://www.paradigm.xyz/kryptos-ctf/pk1",
+    "solution": "https://asynchronous.win/post/solving-pk1-pk7-at-paradigms-ctf/"
+  }
+}
