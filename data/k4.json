@@ -1,0 +1,19 @@
+{
+  "ciphertext": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+  "cribs": [
+    {"start": 22, "text": "EASTNORTHEAST"},
+    {"start": 64, "text": "BERLINCLOCK"}
+  ],
+  "index_base": 1,
+  "inscription": {
+    "first_row": 25,
+    "first_column": 28,
+    "preceding_character": "?",
+    "rows": [
+      "OBKR",
+      "UOXOGHULBSOLIFBBWFLRVQQPRNGKSSO",
+      "TWTQSJQSSEKZZWATJKLUDIAWINFBNYP",
+      "VTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR"
+    ]
+  }
+}
