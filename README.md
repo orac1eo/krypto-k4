@@ -82,6 +82,18 @@ reading a strictly higher score than the planted text.
 [K4 evidence and candidate verification](notes/gromark-evidence.md) ·
 [Language controls and performance](notes/language-recovery.md)
 
+## Stage 6 — Can competing mechanisms predict the same unknown letters?
+
+A previous passage used as a running key recovers all 272 letters of
+Paradigm's PK5 given its construction and 13 crib letters. Trying K3's
+two worksheets and engraved output as running keys yields no matching
+K4 columnar route through width 14 under the specified shifts. Two-cube
+Trifid at period 23 predicts EA at the start of K4. Its second letter
+conflicts with extending the observed crib parity to the whole inscription.
+The same parity hypothesis contradicts all 39 crib-compatible Gromark
+primers using just six pairs of positions outside the public fragments.
+[Week 1 experiments and decision points](notes/week-01.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -106,5 +118,12 @@ python3 experiments/primer_controls.py
 python3 experiments/check_reading.py --controls
 python3 experiments/language_controls.py
 python3 experiments/gromark_search.py
+python3 experiments/column_running_key.py
+python3 experiments/column_order.py
+python3 experiments/fractionation.py
+python3 experiments/keyed_cube.py
+python3 experiments/material_clue.py
+python3 experiments/worksheet_keyword.py
+python3 experiments/primer_parity.py
 python3 -m unittest discover -s experiments
 ```
