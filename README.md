@@ -66,6 +66,22 @@ vary admits 39 primers, but fixes none of the remaining 73 letters. In
 that family plaintext positions 47 and 48 must differ.
 [Methods and results](notes/running-keys.md) · [Prior work and witness](notes/stage4-sources.md)
 
+## Stage 5 — How much do 39 primers and an English score tell us?
+
+At least 39 two-alphabet Gromark primers also fit 163 of 199 shuffled K4
+ciphertexts. With uniform keys, the 24 observations have a likelihood
+ratio of 2.003 against independent uniform ciphertext letters. Within this
+Gromark family, learning the letter at position 53 would cut 38 distinct
+sets of possible plaintexts to at most 19.
+
+Given the correct primer and ciphertext alphabet, a trigram search recovered
+five of twelve unedited English passages exactly. With the K4 fragments
+inserted at their published positions, it recovered four of twelve. In all
+eight misses, swapping two letters absent from the cribs gave a wrong
+reading a strictly higher score than the planted text.
+[K4 evidence and candidate verification](notes/gromark-evidence.md) ·
+[Language controls and performance](notes/language-recovery.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -85,5 +101,10 @@ python3 experiments/crib_coverage.py
 python3 experiments/east_differences.py
 python3 experiments/autokey.py
 python3 experiments/gromark.py
+python3 experiments/gromark_match.py
+python3 experiments/primer_controls.py
+python3 experiments/check_reading.py --controls
+python3 experiments/language_controls.py
+python3 experiments/gromark_search.py
 python3 -m unittest discover -s experiments
 ```
