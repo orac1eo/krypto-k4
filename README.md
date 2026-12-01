@@ -130,6 +130,28 @@ its mechanism. [Interrupted keys](notes/interrupted-key.md) ·
 [Word reversals and anagrams](notes/word-routes.md) ·
 [Ragbaby counters](notes/ragbaby.md) · [Feedback](notes/word-feedback.md)
 
+## Stage 9 — Can the entrance Morse determine the key changes?
+
+Fourteen photographed stretches of copper supply 220 visible marks.
+Their directly transcribed groups give 258 finite placements that span
+both K4 clues in ideal Morse time. Of 196 additive settings fitting
+EASTNORTHEAST, every one makes a wrong prediction in BERLINCLOCK. The
+Stage 8 feedback model needs seven restarts in two intervals where
+standard Morse timing permits at most six.
+[Photographs and transcription](notes/morse-sources.md) ·
+[Mark counts](notes/morse-resets.md) · [Transmission time](notes/morse-timing.md)
+
+A separate experiment lets dot, dash and silence each select a substitution
+table. One window of the Morse encoding of K3 plaintext fits all 24 K4
+letters. It fixes 18 other letters, including O at 62. Training on the
+first fragment alone predicts no letter of the second at that alignment.
+The same search finds a compatible window in 1,487 of 3,996 disjoint
+literary passages when each gets the same three K3 layouts. The candidate
+also requires unusually high plaintext letter diversity within each state.
+[Signal constraints and controls](notes/morse-selectors.md) ·
+[Full-reading search](notes/morse-k3-recovery.md) ·
+[Likelihood of the 18 forced letters](notes/morse-k3-likelihood.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -169,5 +191,10 @@ python3 experiments/interrupted_key.py
 python3 experiments/word_routes.py
 python3 experiments/ragbaby.py
 python3 experiments/word_feedback.py
+python3 experiments/morse_resets.py
+python3 experiments/morse_timing.py
+python3 experiments/morse_selectors.py
+python3 experiments/morse_k3_recovery.py
+python3 experiments/morse_k3_likelihood.py
 python3 -m unittest discover -s experiments
 ```

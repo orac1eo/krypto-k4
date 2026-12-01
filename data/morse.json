@@ -1,0 +1,46 @@
+{
+  "photographer": "Jim Gillogly, 1999",
+  "photo_base": "https://voynich.net/Kryptos/full/",
+  "photo_sha256": {
+    "morse-sos.jpg": "4729082351903280d985ce2eda7e88df4d55de30f5dc78eccddd7cd7cd70213b",
+    "morse9.jpg": "4d8fbf49b59be029201c6eff78e7efa89c1c13ea09550391aa8c63712070afc3",
+    "morse6.jpg": "5a2521c317f43a9d58ab8c4663da4312f618a087a23b552d79b3e45498c596f8",
+    "morse5.jpg": "88943c46d6c102eb6238d5b47df589d79ded1a8fc13b8e987acb3a64146715e6",
+    "morse1.jpg": "f10538f0943bd72d2200120fb48eb116a14d20905b33bbc25cd2f65721145249",
+    "morse2.jpg": "7cbbc0bc932a2e54595b4937c67acd53ea8e6b4949a810cfdc79ab0d0a8f7b0e",
+    "morse3.jpg": "348d0db5738063bd074c4dcd982be1b0af53eff00b6b984f56294ba1b87a09da",
+    "morse4.jpg": "f4bc5ee16d74d2cd763a2f37b108c2ffe1e63049a3326d3f301a6261bd18a756",
+    "morse11.jpg": "c433ec2c5cc47f154c96ee81c8b34e97e6f71a3f07a8abc9735a26e403b3fa05",
+    "digetal.jpg": "3104c76983352e90cd1a4458b763b9407f1e8729896a6c0098b03fd101ef763d",
+    "morse12.jpg": "5a76a28fcab1882abb1525670f319d618c327a2f1830351a0406b387d208f579",
+    "morse10.jpg": "9465888c2ce4f2485d3927a41d024edc79a9ea120cfba282cc2ef5a1f4b745eb",
+    "morse8.jpg": "54b7e6b62ae7e341917ba24e228cf4d50e92844451c0e8eabb54703cf81abebf"
+  },
+  "edge_observations": [
+    {"fragment": "sos-exposed", "edge": "before", "marks": ".", "status": "possible dot under stone, continuous with the group"},
+    {"fragment": "rq", "edge": "after", "status": "last dash reaches the outer edge"},
+    {"fragment": "is-your", "edge": "before", "marks": "-", "status": "exposed end of a group at the rock"},
+    {"fragment": "position-tail", "edge": "before", "status": "stone interrupts the O and S of the conventional reading POSITION"},
+    {"fragment": "position-tail", "edge": "after", "status": "possible clipped dot beyond N"},
+    {"fragment": "digetal", "edge": "before", "marks": ".", "status": "partly exposed hole against stone"},
+    {"fragment": "interpretat", "edge": "after", "marks": "..-", "status": "exposed tail with disputed grouping"},
+    {"fragment": "invi", "edge": "after", "marks": "..", "status": "two dots of a group split by a plate seam"},
+    {"fragment": "ible", "edge": "before", "marks": ".", "status": "one dot of the group split by the same seam"}
+  ],
+  "fragments": [
+    {"id": "sos-exposed", "photo": "morse-sos.jpg", "row": "only", "direction": "left to right", "groups": ["..---..."]},
+    {"id": "rq", "photo": "morse9.jpg", "row": "only", "direction": "left to right", "groups": [".-.", "--.-"]},
+    {"id": "lucid", "photo": "morse6.jpg", "row": "lower", "direction": "right to left", "groups": [".-..", "..-", "-.-.", "..", "-..", ".", ".", "."]},
+    {"id": "memory", "photo": "morse6.jpg", "row": "upper", "direction": "right to left", "groups": ["--", ".", "--", "---", ".-.", "-.--", "."]},
+    {"id": "shadow", "photo": "morse5.jpg", "row": "lower", "direction": "right to left", "groups": [".", ".", "...", "....", ".-", "-..", "---", ".--", ".", "."]},
+    {"id": "forces", "photo": "morse5.jpg", "row": "upper", "direction": "right to left", "groups": ["..-.", "---", ".-.", "-.-.", ".", "...", ".", ".", ".", ".", "."]},
+    {"id": "is-your", "photo": "morse11.jpg", "row": "outer, farther from stone", "direction": "upper right to lower left", "groups": ["..", "...", "-.--", "---", "..-", ".-."]},
+    {"id": "position-tail", "photo": "morse11.jpg", "row": "inner, next to stone", "direction": "upper right to lower left", "groups": ["..", "-", "..", "---", "-."]},
+    {"id": "digetal", "photo": "digetal.jpg", "row": "upper", "direction": "left to right", "groups": ["-..", "..", "--.", ".", "-", ".-", ".-..", ".", ".", "."]},
+    {"id": "interpretat", "photo": "digetal.jpg", "row": "lower", "direction": "left to right", "groups": ["..", "-.", "-", ".", ".-.", ".--.", ".-.", ".", "-", ".-", "-"]},
+    {"id": "virtua", "photo": "morse12.jpg", "row": "lower", "direction": "right to left", "groups": [".", ".", "...-", "..", ".-.", "-", "..-", ".-"]},
+    {"id": "lly", "photo": "morse8.jpg", "row": "lower", "direction": "right to left", "groups": [".-..", ".-..", "-.--", "."]},
+    {"id": "invi", "photo": "morse12.jpg", "row": "upper", "direction": "right to left", "groups": [".", ".", ".", ".", ".", ".", "..", "-.", "...-", ".."]},
+    {"id": "ible", "photo": "morse8.jpg", "row": "upper", "direction": "right to left", "groups": ["..", "-...", ".-..", "."]}
+  ]
+}

@@ -153,6 +153,39 @@ and run the same search on shuffled schedules preserving the gap lengths.
 The entrance supplies a checkable sequence. Its role in K4 is conjectural.
 [CIA description of the entrance plates](https://www.cia.gov/legacy/headquarters/kryptos-sculpture/)
 
+## Stage 9 and the K3 Morse window
+
+On the entrance strips, an additive key restarting at Morse character
+onsets makes wrong second-fragment predictions in every setting fitted
+to the first fragment. A free substitution table for each time since
+the last restart can fit both fragments. It can correctly predict at
+most one held-out letter under *any* schedule because R mapping to P
+is the only plaintext/ciphertext pair shared by the two clues.
+[Mark-count test](morse-resets.md) · [Timing and controls](morse-timing.md)
+
+An exploratory use of K3 as a transmitted source admits one compatible
+97-unit window, read backwards. This holds under three free tables
+selected by dot, dash and silence. After both clues are supplied, the
+window fixes 18 further letters. The matched source search finds a fit
+in 466 of 999 K3 shuffles. Five of the 18 forced assignments also
+contradict the Stage 7 hypothesis that corrected ciphertext parity is
+constant for each plaintext letter. Their disagreement can eventually
+distinguish the models; it supplies no independent plaintext.
+[Exact signal constraints](morse-selectors.md) · [Candidate and parity check](morse-k3-recovery.md)
+
+The conditional language checks pull in different directions. The 18
+forced letters have a higher marginal English likelihood than 967 of
+999 matched shuffles, with the other positions left free. Fitting all
+three tables imposes a further exact requirement: the dot, dash and
+silence positions must contain nine, 22 and 21 distinct plaintext
+letters. Only one of 1,343,117 held-out book windows with the real cribs
+inserted reaches all three counts. Neither comparison measures the
+probability of the mechanism. All 240 possible windows of the solved
+K3 plaintext also fall below the combined threshold. The remaining
+comparison of interest is dated text written by Sanborn, with the 97
+positions and the counting rule fixed before selecting passages.
+[Language recovery](morse-k3-recovery.md) · [Marginal likelihood](morse-k3-likelihood.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
