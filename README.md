@@ -152,6 +152,32 @@ also requires unusually high plaintext letter diversity within each state.
 [Full-reading search](notes/morse-k3-recovery.md) ·
 [Likelihood of the 18 forced letters](notes/morse-k3-likelihood.md)
 
+## Stage 10 — Does the Morse hypothesis predict the second fragment?
+
+Classical Fractionated Morse encodes plaintext in groups of three marks
+and separators. BERLINCLOCK alone excludes every fixed triplet alphabet.
+Across all word divisions and offsets in the forward ciphertext, none of
+248,832 placements has the required repetition pattern. EASTNORTHEAST
+gives a separate contradiction. Reading the groups by any of the 9,312
+cyclic starts and strides still yields no common key for the two fragments
+even with their separation left free. [Fractionated Morse and controls](notes/fractionated-morse.md)
+
+Using timed Morse to choose substitution tables gives a different result.
+Even after both cribs are fixed, 198,084,782,388 distinct signals survive
+with letter and word gaps. A source model that averages over independent
+Morse letters and uniform table permutations gives the observed second
+ciphertext fragment 0.021–0.025 times its probability under independent
+uniform ciphertext, given the first fragment. Averaging over the full K3
+plaintext windows gives 0.16. [Exact waveform counts](notes/morse-selector-diversity.md)
+· [Predictive likelihood](notes/morse-crib-likelihood.md)
+
+The one K3 window that fits both cribs requires nine, 22 and 21 distinct
+plaintext letters in its three states. None of 30,400 overlapping windows
+from Sanborn's writing and transcribed speech reaches all three counts
+after inserting the public cribs. The sole Stage 9 literary window that
+does reach them would require the same table to decrypt O to both I and B.
+[Author samples and the conflicting positions](notes/morse-author-controls.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -196,5 +222,9 @@ python3 experiments/morse_timing.py
 python3 experiments/morse_selectors.py
 python3 experiments/morse_k3_recovery.py
 python3 experiments/morse_k3_likelihood.py
+python3 experiments/fractionated_morse.py --routes
+python3 experiments/morse_crib_likelihood.py
+python3 experiments/morse_selector_diversity.py
+python3 experiments/morse_author_controls.py
 python3 -m unittest discover -s experiments
 ```

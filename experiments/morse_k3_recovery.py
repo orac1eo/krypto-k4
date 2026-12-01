@@ -124,8 +124,8 @@ def shuffle_hidden(ciphertext, tape, cribs, rng):
     return ''.join(out)
 
 
-def inventory_counts(book, tape, cribs, target):
-    """Count independently anchored English windows with as much state-wise diversity."""
+def window_inventories(book, tape, cribs):
+    """Yield the three letter inventories after inserting the cribs in each window."""
     observed = {i - 1: p for i, p in cribs}
     selectors = []
     anchors = []
@@ -133,10 +133,16 @@ def inventory_counts(book, tape, cribs, target):
         sites = [i for i, s in enumerate(tape) if s == state and i not in observed]
         selectors.append(itemgetter(*sites) if sites else lambda _: ())
         anchors.append(frozenset(p for i, p in observed.items() if tape[i] == state))
-    results = Counter()
     for i in range(len(book) - len(tape) + 1):
         window = book[i:i + len(tape)]
-        counts = [len(anchor.union(get(window))) for anchor, get in zip(anchors, selectors)]
+        yield tuple(len(anchor.union(get(window))) for anchor, get in zip(anchors, selectors))
+
+
+def inventory_counts(book, tape, cribs, target):
+    """Count independently anchored English windows with as much state-wise diversity."""
+    target = tuple(target)
+    results = Counter()
+    for counts in window_inventories(book, tape, cribs):
         results['windows'] += 1
         results['sum at least K4'] += sum(counts) >= sum(target)
         results['all at least K4'] += all(a >= b for a, b in zip(counts, target))

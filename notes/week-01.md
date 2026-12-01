@@ -186,6 +186,38 @@ comparison of interest is dated text written by Sanborn, with the 97
 positions and the counting rule fixed before selecting passages.
 [Language recovery](morse-k3-recovery.md) · [Marginal likelihood](morse-k3-likelihood.md)
 
+## Stage 10 and the decision on Morse
+
+The fixed K3 window survived the crib equations but failed its author
+comparison. No window in 4,569 written and 25,831 spoken 97-letter
+samples from Sanborn reached all three required letter counts with the
+cribs inserted. The interviews span 1991 to 2017. One passage from
+the 2012 email missed by a single distinct dot-state letter. The much
+larger book comparison now has a complete negative result for these
+particular windows. At the only matching inventory, two occurrences of
+O in silence require different plaintext letters. [Corpus audit](morse-author-controls.md)
+
+For arbitrary key text, both cribs together still admit over 198 billion
+distinct timed Morse waveforms. The minimum sum of the three inventories
+is 40 when word gaps are available, or 44 with letter gaps alone. Choosing
+source letters and keys before observing the second fragment gives that
+fragment a predictive likelihood ratio of 0.021–0.025 against uniform
+ciphertext in the four independent-letter models. These numbers address
+different questions. The count measures flexibility, and the probability
+calculation charges the model for the signals and keys that make wrong
+predictions. [Waveforms](morse-selector-diversity.md) ·
+[Predictive calculation](morse-crib-likelihood.md)
+
+Encoding the message itself as classical Fractionated Morse produces two
+independent contradictions, one per public fragment. Allowing the groups
+to travel by any constant stride on the 97-letter circle gives some fits
+to each crib separately. None of the 2,773 pairs on a shared stride
+admits one triplet alphabet, even with the crib separation left free. For future searches,
+give priority to a hand procedure supported by the sculpture or worksheets
+that predicts something outside the letters used to set its parameters.
+The present results give little reason to scale up the search over free
+Morse texts or keys for the fixed K3 window. [Fractionated Morse](fractionated-morse.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
