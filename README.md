@@ -111,6 +111,25 @@ at least as high as K4 under the same search.
 [Full-message recovery controls](notes/row13-recovery.md) ·
 [The 1989 clock and a 24-sector route](notes/clock-1989.md)
 
+## Stage 8 — Where can the cipher restart?
+
+With one substitution alphabet and a choice of reading each word forwards
+or backwards, at most 20 of the 24 public letters can match, even with
+every word division free. Ragbaby's word counter also fails for every
+possible division and every common alphabet size capable of producing K4.
+The two occurrences of ST give a short test even with separate fixed
+plaintext and ciphertext rank orders. If the shift increases by the same
+amount within each word, one of the two ST pairs must straddle a boundary.
+
+An interrupted additive key can fit at length 22. Only four keys attain
+that minimum across the eight rank conventions tested. Across all four
+and every compatible restart schedule, position 62 must be F or O.
+In a separate model with first-order plaintext and ciphertext feedback,
+the E at position 22 must fall inside a word. Each prediction depends on
+its mechanism. [Interrupted keys](notes/interrupted-key.md) ·
+[Word reversals and anagrams](notes/word-routes.md) ·
+[Ragbaby counters](notes/ragbaby.md) · [Feedback](notes/word-feedback.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -146,5 +165,9 @@ python3 experiments/parity_transfer.py
 python3 experiments/parity_language.py
 python3 experiments/row13_recovery.py
 python3 experiments/clock_turns.py
+python3 experiments/interrupted_key.py
+python3 experiments/word_routes.py
+python3 experiments/ragbaby.py
+python3 experiments/word_feedback.py
 python3 -m unittest discover -s experiments
 ```

@@ -113,6 +113,46 @@ The two public fragments have already informed model selection. A later
 match to either can test an implementation, but independent evidence for
 the key or for new letters would carry more weight.
 
+## Stage 8 and the two copies of ST
+
+At 24–25 the plaintext ST encrypts to RV. At 33–34 the same pair encrypts
+to SS. One output pair repeats a symbol and the other does not. This gives
+a test for word-based substitutions without knowing the word keys or even
+putting the alphabet in numerical order.
+
+Suppose the table at a site is an injection F. Within a word the next
+table is obtained by applying a fixed permutation H to the input before
+F. Each word can start with an entirely different table. H can even be
+chosen by the plaintext digram, provided both copies of ST use the same H.
+For this pair the outputs are F(S) and F(H(T)). They coincide exactly
+when S = H(T), independently of F. Thus one of the two occurrences of ST
+must cross a reset, after 24 or after 33. Both lie inside the spelling
+EAST. A proposed scheme using this table update and treating both copies
+as uninterrupted can be rejected by inspection. Applying a change to the
+output *after* F has a different equality condition and requires a separate
+test. [Word-counter experiment](ragbaby.md)
+
+Four more concrete searches tested the freedom supplied by the boundaries.
+The common-alphabet Ragbaby counter fails even when the alphabet size
+and the initial state are unknown. Word reversal with a fixed substitution
+misses at least four public letters. The shortest compatible interrupted
+keys force position 62 to F or O, conditional on the minimum length of 22.
+First-order feedback needs at least seven restarts strictly inside the two
+fragments. None of these experiments independently identifies a new
+plaintext letter. [Reversal distance](word-routes.md) ·
+[Shortest keys and their predictions](interrupted-key.md) ·
+[Feedback and word boundaries](word-feedback.md)
+
+The proposed next test fixes the source of the restart positions outside
+K4. The entrance copper plates carry Morse code. Transcribe the marks
+and physically visible gaps before fitting the cribs, keeping uncertain
+marks explicit. Test whether a transition between Morse letters supplies
+a viable reset schedule. Record the full number of placements tried.
+Fit on the first public fragment, score the second with the same alignment,
+and run the same search on shuffled schedules preserving the gap lengths.
+The entrance supplies a checkable sequence. Its role in K4 is conjectural.
+[CIA description of the entrance plates](https://www.cia.gov/legacy/headquarters/kryptos-sculpture/)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
