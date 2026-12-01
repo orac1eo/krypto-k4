@@ -31,6 +31,22 @@ The [analysis](notes/periods.md) gives hand-checkable contradictions, a
 cross-fragment prediction and the scope of both results. The [CTF survey](notes/ctf.md)
 records what can be reused for calibration.
 
+## Stage 2 — What transfers from K3 to K4?
+
+The two K3 worksheets reproduce all 336 ciphertext letters. On K4, using
+the same widths with empty cells skipped allows seven checked fits among
+3,104 route and substitution configurations. Each passes just one equality.
+Among configurations with one equality, a frequency-preserving shuffle gives
+an expected 8.02 fits.
+
+Preserving K3's modular structure instead gives 42 anchored permutations
+on K4. The best consistent fit passes two equalities. Of 199 shuffled
+ciphertexts, 196 do at least as well under the same search.
+Allowing an arbitrary single substitution alphabet and all 9,312 cyclic
+starts and strides still leaves at least seven of the 24 known positions in
+conflict. A single local error cannot reconcile this family with the cribs.
+[Worksheet sources](notes/k3-sources.md) · [K1 substitution check](notes/k1-check.md) · [Methods and results](notes/route-transfer.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -39,5 +55,9 @@ From the repository root, with Python 3.8 or later and its standard library:
 python3 experiments/periods.py
 python3 experiments/substitution.py
 python3 experiments/substitution.py --period 8
+python3 experiments/k3.py
+python3 experiments/route_transfer.py
+python3 experiments/substitution_routes.py
+python3 experiments/modular_routes.py --shuffles 199
 python3 -m unittest discover -s experiments
 ```
