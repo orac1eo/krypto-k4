@@ -56,6 +56,16 @@ clues made every unique return wrong at one letter. On actual K4 none of
 the 1,408 short-period configurations fits.
 [Known-answer results and PK1](notes/crib-recovery.md) · [Controls](notes/stage3-design.md)
 
+## Stage 4 — What the repeated EAST predicts
+
+The two renderings of EAST exclude a common invertible nine-position change.
+Using both public spans excludes autonomous affine shift recurrences through
+order nine under the tested alphabets. Ordinary Gromark leaves 26 primers
+after the first span and none after the second. Allowing both alphabets to
+vary admits 39 primers, but fixes none of the remaining 73 letters. In
+that family plaintext positions 47 and 48 must differ.
+[Methods and results](notes/running-keys.md) · [Prior work and witness](notes/stage4-sources.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -72,5 +82,8 @@ python3 experiments/pk1_recovery.py
 python3 experiments/crib_benchmark.py
 python3 experiments/crib_controls.py
 python3 experiments/crib_coverage.py
+python3 experiments/east_differences.py
+python3 experiments/autokey.py
+python3 experiments/gromark.py
 python3 -m unittest discover -s experiments
 ```
