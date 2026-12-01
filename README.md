@@ -94,6 +94,23 @@ The same parity hypothesis contradicts all 39 crib-compatible Gromark
 primers using just six pairs of positions outside the public fragments.
 [Week 1 experiments and decision points](notes/week-01.md)
 
+## Stage 7 — Taking the parity rule beyond the clues
+
+None of the 23 crib-compatible forward or inverse two-cube Trifid settings
+admits a fixed parity class per plaintext letter over the whole message.
+A substitution with two 13-letter rows and a periodic column shift does
+admit complete keys. At the shortest fitting period, 16, both column
+numberings force NRT at positions 42–44. The six corpus books contain
+no NRT in 3,291,160 letter trigrams. The known K3 passage also contains
+out-of-corpus trigrams at its X separator. At period 16 the search
+recovered 645 of 674 unforced positions across twelve planted English
+passages. Fifteen of nineteen matched shuffles of the inscription scored
+at least as high as K4 under the same search.
+[Joint constraints and predictions](notes/parity-sprint.md) ·
+[Evaluation on the hidden parity trace](notes/parity-language.md) ·
+[Full-message recovery controls](notes/row13-recovery.md) ·
+[The 1989 clock and a 24-sector route](notes/clock-1989.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -125,5 +142,9 @@ python3 experiments/keyed_cube.py
 python3 experiments/material_clue.py
 python3 experiments/worksheet_keyword.py
 python3 experiments/primer_parity.py
+python3 experiments/parity_transfer.py
+python3 experiments/parity_language.py
+python3 experiments/row13_recovery.py
+python3 experiments/clock_turns.py
 python3 -m unittest discover -s experiments
 ```

@@ -68,6 +68,51 @@ and its unoccupied cells. For the keyword check run
 the second list from the [pinned archive](language-data.md).
 [Fixed-cube search](../experiments/keyed_cube.py)
 
+The second wave tested the global parity rule directly against complete
+Trifid assignments. All six forward and seventeen inverse periods that
+fit the cribs conflict with the global rule. A separate substitution with
+two 13-letter rows and a periodic column shift does admit solutions.
+Period 16 forces NRT at 42–44 in both tested column numberings. That
+trigram is absent from the six corpus books, which lowers the priority
+of this period as a source of ordinary prose. An independent comparison
+of the 73 hidden parity bits to projected English also gives little
+discrimination. [Joint constraint tests](parity-sprint.md) ·
+[Parity and English](parity-language.md)
+
+The period-16 search enumerated 4,144 shift configurations on K4 before
+optimizing the free letter assignments on a shortlist. On twelve planted
+English passages it recovered 645 of 674 unforced letters and four full
+messages. On K4, fifteen of nineteen shuffles matched or beat the best
+score with identical crib-site ciphertext, parity at every position and
+letter inventory. These results put the period-16 construction behind
+routes with independent source evidence for further search.
+[Recovery and matched nulls](row13-recovery.md)
+
+A dated reconstruction of the Berlin World Clock rules out city-name
+keys copied from the 1989 plates if they require Oslo, Jerusalem or Cape
+Town. Those names were added in 1997. A geometric test uses the 24
+physical sectors without assigning any conjectural city names. With
+free phases and directions on four full turns, one spare cell and one
+arbitrary alphabet substitution, neither reading direction fits K4.
+[Photographs, construction history and route test](clock-1989.md)
+
+## Assessment after Stage 7
+
+No experiment has independently identified any of the 73 unpublished letters.
+PK5 shows what the public clues can resolve when a source and a construction
+are specified in advance. The K4 experiments show the cost of leaving those
+choices open. Thirty-nine Gromark primers fit, and 163 of 199 shuffled
+ciphertexts admit at least that many. The two-row model at period 16 forces
+seven letters, yet 15 of 19 shuffles that preserve every crib-site symbol
+and every parity bit score at least as well as K4.
+
+For the next search, give priority to a dated source or worksheet feature
+that fixes an operation before examining its output. Record which positions
+determine the parameters and what the resulting key predicts elsewhere.
+The two public fragments have already informed model selection. A later
+match to either can test an implementation, but independent evidence for
+the key or for new letters would carry more weight.
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
