@@ -248,6 +248,15 @@ to K4 is hypothetical. Fit the first fragment, measure predictions for
 the second, and give shuffled controls the same search. Enforce a bijective
 alphabet and verify any complete witness by re-encryption.
 
+## Stage 13 and the arbitrary wheel alphabet
+
+The proposed shared-alphabet wheel model is excluded for every positive
+carry interval, every phase and every coefficient. The proof reduces an
+arbitrary permutation to graph differences and 4,753 normalized schedules.
+The next experiment allows independent plaintext and ciphertext alphabets,
+which removes the self-map constraint used in this proof.
+[Certificate](wheel-obstructions.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

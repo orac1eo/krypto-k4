@@ -208,6 +208,21 @@ ciphertext. Higher orders require checking whether locally compatible
 coefficients propagate across the unknown interval.
 [Ciphertext feedback](notes/recurrence-key.md)
 
+## Stage 13 — Can two geared alphabet wheels use an unknown alphabet?
+
+A continuous step plus periodic carry cannot explain K4 with any shared
+alphabet permutation. Two self-maps reduce the coefficients, and a connected
+21-letter constraint graph excludes noninvertible carry coefficients.
+Normalizing the remaining coefficient leaves 4,753 schedules. Every one
+has a contradictory cycle or a rank collision. The proof covers every
+positive carry interval, including intervals longer than the inscription.
+[Finite obstruction](notes/wheel-obstructions.md) · [General search](notes/wheels.md)
+
+A planted benchmark with the correct schedule disclosed shows the remaining
+alphabet ambiguity. The first joint completion recovers one of twelve full
+passages, although every completion re-encrypts exactly.
+[Conditional recovery](notes/wheel-controls.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -262,5 +277,8 @@ python3 experiments/missing_route_cell.py
 python3 experiments/missing_cell_controls.py --earliest
 python3 experiments/hill_cribs.py
 python3 experiments/recurrence_key.py
+python3 experiments/wheels.py
+python3 experiments/wheel_obstructions.py
+python3 experiments/wheel_controls.py
 python3 -m unittest discover -s experiments
 ```
