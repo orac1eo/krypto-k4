@@ -232,6 +232,15 @@ Every remaining setting forces two distinct letters on the same side to
 share a rank. This extends the exclusion to two independent permutations
 and every positive carry interval. [Independent alphabets](notes/independent-wheels.md)
 
+## Stage 15 — What does a second carry counter buy?
+
+Two counters starting at zero admit 2,712 schedules on 36 period pairs.
+Every schedule has a pair of complete alphabets and a verified round trip.
+With observed alphabet entries fixed, each still permits 13! × 12! alphabet
+pairs. Across the schedules, every unknown position admits at least 24
+letters, so this family forces no new plaintext letter. Independent counter
+phases remain unsearched. [Complete witnesses](notes/two-carry-wheels.md) · [Prediction limits](notes/two-carry-predictions.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -290,5 +299,7 @@ python3 experiments/wheels.py
 python3 experiments/wheel_obstructions.py
 python3 experiments/wheel_controls.py
 python3 experiments/independent_wheels.py
+python3 experiments/two_carry_wheels.py
+python3 experiments/two_carry_predictions.py
 python3 -m unittest discover -s experiments
 ```

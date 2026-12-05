@@ -265,6 +265,14 @@ components reject all cycle-consistent settings. The next extension adds
 a second carry counter with its own interval and coefficient.
 [Independent alphabets](independent-wheels.md)
 
+## Stage 15 and two carry counters
+
+Adding a second anchored counter admits complete keys for 2,712 schedules.
+Exact marginal supports across valid completions leave at least 24 letters
+possible at every unknown position. The first arbitrary reading has a poor
+English score. A language search needs planted recovery controls and must
+state which component placements it explores. [Witnesses](two-carry-wheels.md) · [Marginal supports](two-carry-predictions.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
