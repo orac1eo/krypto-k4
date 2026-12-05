@@ -273,6 +273,15 @@ possible at every unknown position. The first arbitrary reading has a poor
 English score. A language search needs planted recovery controls and must
 state which component placements it explores. [Witnesses](two-carry-wheels.md) · [Marginal supports](two-carry-predictions.md)
 
+## Stage 16 and language optimization
+
+The fixed-placement pilot improves the best hidden-site score to −229.892.
+Its four planted controls recover no full passage, including when correct
+observed ranks are supplied. A search that moves graph components as well
+as unused letters is needed to test the placement restriction. The current
+K4 score supplies no exclusion of the full family.
+[Search](two-carry-search.md) · [Controls](two-carry-controls.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

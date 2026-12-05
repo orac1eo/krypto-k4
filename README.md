@@ -241,6 +241,16 @@ pairs. Across the schedules, every unknown position admits at least 24
 letters, so this family forces no new plaintext letter. Independent counter
 phases remain unsearched. [Complete witnesses](notes/two-carry-wheels.md) · [Prediction limits](notes/two-carry-predictions.md)
 
+## Stage 16 — Can language recover the unused alphabet entries?
+
+A fixed-placement pilot searches 226 representatives under unit scaling,
+with three restarts and 3,000 proposals each. Its best score is −229.892,
+and its ten saved readings all reproduce the ciphertext. Four planted
+controls recover 251 of 292 hidden letters when true clue ranks are given,
+and 85 when the first feasible packing is fixed. Neither arm recovers a
+complete passage. These failures limit what the K4 score can establish.
+[Search and keys](notes/two-carry-search.md) · [Recovery controls](notes/two-carry-controls.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -301,5 +311,7 @@ python3 experiments/wheel_controls.py
 python3 experiments/independent_wheels.py
 python3 experiments/two_carry_wheels.py
 python3 experiments/two_carry_predictions.py
+python3 experiments/two_carry_search.py
+python3 experiments/two_carry_controls.py
 python3 -m unittest discover -s experiments
 ```

@@ -1,0 +1,159 @@
+{
+  "labelled_schedules": 2712,
+  "unit_orbits": 226,
+  "restarts": 3,
+  "proposals": 3000,
+  "top": [
+    {
+      "score": -229892,
+      "setting": [
+        12,
+        67,
+        1,
+        22,
+        15
+      ],
+      "alphabets": [
+        "EWAONILDRYTSVKJHCMPBXGUQFZ",
+        "VPMURODAESNJHXITWFYZLQGBCK"
+      ],
+      "reading": "IUQWZEDFJOBYHEGYANYREEASTNORTHEASTIJPCGRYPINAPSTTEDAHYMBEPEQUADBERLINCLOCKORMYAGUMOTGANDHIRODQGOO"
+    },
+    {
+      "score": -233497,
+      "setting": [
+        12,
+        68,
+        2,
+        18,
+        5
+      ],
+      "alphabets": [
+        "EGAHYOWNPRLBFJIZUMTQSVXKCD",
+        "BCHDTERIFAYZLWOQSJGNXPKMVU"
+      ],
+      "reading": "ICTEMYPEALOULCSURPCXNEASTNORTHEASTIAMWZIJRPWQPVQGVIDAUGHOONDMYSBERLINCLOCKFZCZARMALLSHOWNALCAMSEH"
+    },
+    {
+      "score": -234264,
+      "setting": [
+        12,
+        13,
+        1,
+        10,
+        12
+      ],
+      "alphabets": [
+        "ETSMGNIAHZULQPRYJDOKWFXCBV",
+        "STANKVYPXZQODEBHWFUIMRGJCL"
+      ],
+      "reading": "LPSORISGRIHRODTRAGEVEEASTNORTHEASTLEGRXVFAXFACTEXANEWRIVNPESTRUBERLINCLOCKGZBYANCOONTMUCKFGATDUPF"
+    },
+    {
+      "score": -234401,
+      "setting": [
+        12,
+        13,
+        1,
+        13,
+        9
+      ],
+      "alphabets": [
+        "EZNIHADTSYRVFQKJCBOPLXMUGW",
+        "XRKPJHSBUYQCOMVWDFZEIAGLTN"
+      ],
+      "reading": "FDEGHTLAKMGFSUNFSHPOWEASTNORTHEASTFUESPANTNZQXRYOUWHOFMIDDWILVEBERLINCLOCKEDWRCULWAYWEARDSLUTJUDG"
+    },
+    {
+      "score": -236582,
+      "setting": [
+        12,
+        70,
+        2,
+        18,
+        8
+      ],
+      "alphabets": [
+        "ESOHNAIYRPWBVQFZULJDCMGKXT",
+        "UCOXJVBAFHYEQRMLDWGNPZTSIK"
+      ],
+      "reading": "ONMYJJLFOLIDUARDERNOBEASTNORTHEASTOCMXVMEIZQTBAHADIVADOUGHBULNEBERLINCLOCKQVRZPZIVYCREANBEAGALLMY"
+    },
+    {
+      "score": -237085,
+      "setting": [
+        12,
+        13,
+        1,
+        8,
+        14
+      ],
+      "alphabets": [
+        "EAMTSHRNIXVLZJUKFCOYGQPBDW",
+        "NWSTYVECOZQUHDMAJFBLIXGRKP"
+      ],
+      "reading": "ICPGNTKAUTAIDYDIISSTLEASTNORTHEASTIMCODAUNDBECAEXPXQUIWERELTEFFBERLINCLOCKCLALNOWLARSHROOFYEGLYEW"
+    },
+    {
+      "score": -237451,
+      "setting": [
+        12,
+        67,
+        2,
+        18,
+        22
+      ],
+      "alphabets": [
+        "ESACHRKPDGXQBMOUNLIFVYWZJT",
+        "OWHBTVUXFZYJLRECIPGMNAKSQD"
+      ],
+      "reading": "ESIPJNYBAXBNMRKNIDSTYEASTNORTHEASTEARKJYPIUMADFLUPOFANDTOLYDIHZBERLINCLOCKGJCJGRERPUBBOWNIROVELYF"
+    },
+    {
+      "score": -237971,
+      "setting": [
+        10,
+        11,
+        1,
+        20,
+        4
+      ],
+      "alphabets": [
+        "ETMYRASHZVQBONIGWJFLXPUKDC",
+        "KPSOMUNHQJWDBFAICTXZGVYLER"
+      ],
+      "reading": "YBDUTDOUODTIMJJQTDUPDEASTNORTHEASTTISOMPHADKIGHSUCHDIQJFPLIFIXFBERLINCLOCKSGAGHAVESEYHOWNQDISHULY"
+    },
+    {
+      "score": -238753,
+      "setting": [
+        4,
+        27,
+        2,
+        11,
+        22
+      ],
+      "alphabets": [
+        "ETASRFYHGKOBNJVQXMZPCWDLUI",
+        "RIWGZBJKNOYVECHTPAUFDSXLQM"
+      ],
+      "reading": "KSSCIVIOMEAFEVENSPSTBEASTNORTHEASTJMMAKRAZJBQGSTNIWOUNKKSMELMEOBERLINCLOCKATFXBTHEFORRYQUELDSDEAU"
+    },
+    {
+      "score": -238833,
+      "setting": [
+        8,
+        25,
+        2,
+        22,
+        22
+      ],
+      "alphabets": [
+        "ESAXRHWMUBOFNYIGZPQDCLJVKT",
+        "IHCBTDUEFVYXLRMWPZGSQNKAOJ"
+      ],
+      "reading": "KSQMKITOWYZCBVENAUSTBEASTNORTHEASTAWGAZYLIFBLUSTTHIMAZUHAVYJGEDBERLINCLOCKGCHCYHEDCLIRWIFIXOBJEDF"
+    }
+  ],
+  "seed_base": 16013
+}
