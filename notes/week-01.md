@@ -291,6 +291,14 @@ including at ten times the proposal budget. Exact placement connectivity
 and the language objective require separate diagnosis.
 [Search](two-carry-component-search.md)
 
+## Stage 18 and exact reachability
+
+All four planted observed-placement graphs are connected, with true-layout
+shortest distances 2, 3, 9 and 6. This removes disconnected placements as
+a cause of their recovery failure. The language objective and practical
+exploration across score barriers remain to be tested separately.
+[Exact graphs](component-connectivity.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

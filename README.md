@@ -260,6 +260,16 @@ Four planted controls recover 93/292 hidden letters at the original budget
 and 104/292 at ten times that budget. None is fully recovered.
 [Search](notes/two-carry-component-search.md) · [Controls](notes/two-carry-component-controls.md)
 
+## Stage 18 — Is the true layout reachable?
+
+Exact enumeration finds 185, 408, 2,785 and 28,001 legal normalized
+placements in the four planted cases. Every placement graph is connected.
+The first packing reaches the true packing in 2, 3, 9 and 6 moves.
+Unobserved-letter swaps connect the completions within each placement,
+so disconnected key spaces cannot explain these four recovery failures.
+The result establishes reachability, without a bound on annealing time.
+[Connectivity proof and enumeration](notes/component-connectivity.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -324,5 +334,6 @@ python3 experiments/two_carry_search.py
 python3 experiments/two_carry_controls.py
 python3 experiments/two_carry_component_search.py
 python3 experiments/two_carry_component_controls.py
+python3 experiments/component_connectivity.py
 python3 -m unittest discover -s experiments
 ```
