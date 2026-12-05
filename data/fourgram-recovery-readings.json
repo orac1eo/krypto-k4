@@ -1,0 +1,2034 @@
+{
+  "order": 4,
+  "restarts": 3,
+  "proposals_per_restart": 3000,
+  "score_model": "data/english-fourgrams.txt",
+  "trials": [
+    {
+      "trial": 0,
+      "sample": "carroll-alice@13443",
+      "group": "development",
+      "truth": "ASTYOUFINDANUMBEROFBATHINGMACHINESINTHESEASOMECHILDRENDIGGINGINTHESANDWITHWOODENSPADESTHENAROWOFL",
+      "ciphertext": "DIDVKRUQTQLKAUHOVAPYMNCNVZOBMPLRXOTTVIYLOTGOMHFCPJFWTHALJMGFDTUVIYLFSMPIYEHIRFFJISPCKYPMDUIQWQPWT",
+      "setting": [
+        3,
+        7,
+        5,
+        7,
+        9
+      ],
+      "cribs": [
+        [
+          22,
+          "T"
+        ],
+        [
+          23,
+          "H"
+        ],
+        [
+          24,
+          "I"
+        ],
+        [
+          25,
+          "N"
+        ],
+        [
+          26,
+          "G"
+        ],
+        [
+          27,
+          "M"
+        ],
+        [
+          28,
+          "A"
+        ],
+        [
+          29,
+          "C"
+        ],
+        [
+          30,
+          "H"
+        ],
+        [
+          31,
+          "I"
+        ],
+        [
+          32,
+          "N"
+        ],
+        [
+          33,
+          "E"
+        ],
+        [
+          34,
+          "S"
+        ],
+        [
+          64,
+          "T"
+        ],
+        [
+          65,
+          "H"
+        ],
+        [
+          66,
+          "E"
+        ],
+        [
+          67,
+          "S"
+        ],
+        [
+          68,
+          "A"
+        ],
+        [
+          69,
+          "N"
+        ],
+        [
+          70,
+          "D"
+        ],
+        [
+          71,
+          "W"
+        ],
+        [
+          72,
+          "I"
+        ],
+        [
+          73,
+          "T"
+        ],
+        [
+          74,
+          "H"
+        ]
+      ],
+      "seed": 160130,
+      "true_alphabets": [
+        "EPZIJGSRBHULDTYNWKQMVOCAXF",
+        "TMWAGZXYEQVINCBJRUSPHFKDOL"
+      ],
+      "truth_score": -156322,
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "EPZIJGSRBHULDTYNWKQMVOCAXF",
+            "TMWAGZXYEQVINCBJRUSPHFKDOL"
+          ],
+          "exact": true,
+          "hidden_correct": 73,
+          "wrong_above_truth": false,
+          "score": -156322,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "EPZIKGSRBHULDTYNWXQMVOCAJF",
+            "TMWAGZXYEQVINCBJRUSPHFKDOL"
+          ],
+          "reading": "ASTYOUFINDANUMBEROFBATHINGMACHINESINTHESEASOMECHILDRENDIGGINGINTHESANDWITHWOODENSPADESTHENAROWOFL"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "TBNWCFMGJKALOEPQIRUSDVHXYZ",
+            "CBARDSPZFMGOLHJKQTUXYEWVIN"
+          ],
+          "exact": false,
+          "hidden_correct": 25,
+          "wrong_above_truth": false,
+          "score": -205240,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TFNWCYMGRUAKPEQJIZVSDBHLOX",
+            "CBWRHSPZFMKOLTGDQAJXYEUVIN"
+          ],
+          "reading": "JSYFULCANSAWOOVEDUPBYTHINGMACHINESINTHESEAIRFAUHIQXGEXTIREENLIDTHESANDWITHTRRXEVSQAXQSTZVDAQBLRXO"
+        }
+      ]
+    },
+    {
+      "trial": 1,
+      "sample": "carroll-alice@40329",
+      "group": "development",
+      "truth": "LYLETMEALONESERPENTISAYAGAINREPEATEDTHEPIGEONBUTINAMORESUBDUEDTONEANDADDEDWITHAKINDOFSOBIVETRIEDE",
+      "ciphertext": "BMLQTNTHSYPOTSOWPVLDPEOALAWGKRLGCXVYJOJBTSRJFLDJPELBOMWJATJDOWEOTQKOFHQEUEOZBJMVIKCBETVJWHYLPFVYV",
+      "setting": [
+        4,
+        8,
+        5,
+        7,
+        9
+      ],
+      "cribs": [
+        [
+          22,
+          "A"
+        ],
+        [
+          23,
+          "Y"
+        ],
+        [
+          24,
+          "A"
+        ],
+        [
+          25,
+          "G"
+        ],
+        [
+          26,
+          "A"
+        ],
+        [
+          27,
+          "I"
+        ],
+        [
+          28,
+          "N"
+        ],
+        [
+          29,
+          "R"
+        ],
+        [
+          30,
+          "E"
+        ],
+        [
+          31,
+          "P"
+        ],
+        [
+          32,
+          "E"
+        ],
+        [
+          33,
+          "A"
+        ],
+        [
+          34,
+          "T"
+        ],
+        [
+          64,
+          "O"
+        ],
+        [
+          65,
+          "N"
+        ],
+        [
+          66,
+          "E"
+        ],
+        [
+          67,
+          "A"
+        ],
+        [
+          68,
+          "N"
+        ],
+        [
+          69,
+          "D"
+        ],
+        [
+          70,
+          "A"
+        ],
+        [
+          71,
+          "D"
+        ],
+        [
+          72,
+          "D"
+        ],
+        [
+          73,
+          "E"
+        ],
+        [
+          74,
+          "D"
+        ]
+      ],
+      "seed": 160131,
+      "true_alphabets": [
+        "OVFJQCKAYDWZXPSENHMRULBIGT",
+        "TKRIQLSZDEUPGMWOYVJAFBXHNC"
+      ],
+      "truth_score": -168903,
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "OVFJQCKAYDWZXPSENHMRULBIGT",
+            "TKRIQLSZDEUPGMWOYVJAFBXHNC"
+          ],
+          "exact": false,
+          "hidden_correct": 52,
+          "wrong_above_truth": false,
+          "score": -195872,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "OKFZQCVAYDUXJPWENHMRSBLIGT",
+            "TKRIQLNDZEUPGMWOYVJAFBXHSC"
+          ],
+          "reading": "BYBETOEAPONEWARPENTLWAYAGAINREPEATEDTHEPINEONLRTINAMOREWSLDREDTONEANDADDEDUGTHAVINDOFWOLIKETRIEDE"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "AYDGTIBCENFHRJKLMQPOSUVWXZ",
+            "BXEUDGIJOMLNAFPSHVCTKRWQYZ"
+          ],
+          "exact": false,
+          "hidden_correct": 24,
+          "wrong_above_truth": false,
+          "score": -223466,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDGTIVWENKMRCSXQUPOJFHZBL",
+            "BXEUPGJYOZLIAFVMHNCTKRWQDS"
+          ],
+          "reading": "AKAEPMEASUNEWERFECTCWAYAGAINREPEATRACKGPQUESNYKCQNRZOFZDCXZKEUPONEANDADDEDGLTINGINDIFWZKIJVTRQRAR"
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "sample": "carroll-alice@67216",
+      "group": "development",
+      "truth": "ERABBITWHOWASPEEPINGANXIOUSLYINTOHERFACEVERYSAIDALICEWHERESTHEDUCHESSHUSHHUSHSAIDTHERABBITINALOWH",
+      "ciphertext": "KOUZLDGAZIKOXWGLIJLYGDHZYRVRSWYVXLEPDUOVTPRHMVCNURTWPAEWGKXBDLFHUIWBMQEGPWHOIUVCRFQRUKYTSOSDOKYLJ",
+      "setting": [
+        5,
+        9,
+        5,
+        7,
+        9
+      ],
+      "cribs": [
+        [
+          22,
+          "N"
+        ],
+        [
+          23,
+          "X"
+        ],
+        [
+          24,
+          "I"
+        ],
+        [
+          25,
+          "O"
+        ],
+        [
+          26,
+          "U"
+        ],
+        [
+          27,
+          "S"
+        ],
+        [
+          28,
+          "L"
+        ],
+        [
+          29,
+          "Y"
+        ],
+        [
+          30,
+          "I"
+        ],
+        [
+          31,
+          "N"
+        ],
+        [
+          32,
+          "T"
+        ],
+        [
+          33,
+          "O"
+        ],
+        [
+          34,
+          "H"
+        ],
+        [
+          64,
+          "U"
+        ],
+        [
+          65,
+          "C"
+        ],
+        [
+          66,
+          "H"
+        ],
+        [
+          67,
+          "E"
+        ],
+        [
+          68,
+          "S"
+        ],
+        [
+          69,
+          "S"
+        ],
+        [
+          70,
+          "H"
+        ],
+        [
+          71,
+          "U"
+        ],
+        [
+          72,
+          "S"
+        ],
+        [
+          73,
+          "H"
+        ],
+        [
+          74,
+          "H"
+        ]
+      ],
+      "seed": 160132,
+      "true_alphabets": [
+        "KVYUJQIFSRLZMDAEHNOTWPBXGC",
+        "PIYBGWCTMVAZDXOKLJNFEQSHUR"
+      ],
+      "truth_score": -167445,
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "KVYUJQIFSRLZMDAEHNOTWPBXGC",
+            "PIYBGWCTMVAZDXOKLJNFEQSHUR"
+          ],
+          "exact": true,
+          "hidden_correct": 73,
+          "wrong_above_truth": false,
+          "score": -167445,
+          "setting": [
+            5,
+            9,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "JVYUKZIFSRLQMDAEHNOTWPBXGC",
+            "PIYBGWCTMVAZDXOKLJNFEQSHUR"
+          ],
+          "reading": "ERABBITWHOWASPEEPINGANXIOUSLYINTOHERFACEVERYSAIDALICEWHERESTHEDUCHESSHUSHHUSHSAIDTHERABBITINALOWH"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "IXYCABDUFEHSGJLKMPQRVWTNOZ",
+            "AHURCZBGYFLMVJKQNODXPISTEW"
+          ],
+          "exact": false,
+          "hidden_correct": 18,
+          "wrong_above_truth": false,
+          "score": -233168,
+          "setting": [
+            5,
+            9,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "IXYCBJZUQEHSRPLAGVDMWKTNOF",
+            "NHURCZBGYKLMVATQOFDXPISJEW"
+          ],
+          "reading": "ESDGGRTNHRLGLADEARSBVNXIOUSLYINTOHMCPDXDQEPZSVBKDLPMENWERELTTESUCHESSHUSHHUHHRVBVVHMPQYCZKZNGBOLT"
+        }
+      ]
+    },
+    {
+      "trial": 3,
+      "sample": "carroll-alice@94102",
+      "group": "development",
+      "truth": "DTHEKINGWHENDIDYOUBEGINTHEHATTERLOOKEDATTHEMARCHHAREWHOHADFOLLOWEDHIMINTOTHECOURTARMINARMWITHTHED",
+      "ciphertext": "LNTJCQMEYZBBYFVQDVGRZNBCTJSMOTAQLKZYJBMOXBVCINAYSMKDTFHXGNEMBFSTUTXHGZZFMXBUQGPUVPIQTDVMBRRVWFNSZ",
+      "setting": [
+        6,
+        10,
+        5,
+        7,
+        9
+      ],
+      "cribs": [
+        [
+          22,
+          "I"
+        ],
+        [
+          23,
+          "N"
+        ],
+        [
+          24,
+          "T"
+        ],
+        [
+          25,
+          "H"
+        ],
+        [
+          26,
+          "E"
+        ],
+        [
+          27,
+          "H"
+        ],
+        [
+          28,
+          "A"
+        ],
+        [
+          29,
+          "T"
+        ],
+        [
+          30,
+          "T"
+        ],
+        [
+          31,
+          "E"
+        ],
+        [
+          32,
+          "R"
+        ],
+        [
+          33,
+          "L"
+        ],
+        [
+          34,
+          "O"
+        ],
+        [
+          64,
+          "W"
+        ],
+        [
+          65,
+          "E"
+        ],
+        [
+          66,
+          "D"
+        ],
+        [
+          67,
+          "H"
+        ],
+        [
+          68,
+          "I"
+        ],
+        [
+          69,
+          "M"
+        ],
+        [
+          70,
+          "I"
+        ],
+        [
+          71,
+          "N"
+        ],
+        [
+          72,
+          "T"
+        ],
+        [
+          73,
+          "O"
+        ],
+        [
+          74,
+          "T"
+        ]
+      ],
+      "seed": 160133,
+      "true_alphabets": [
+        "HTODNKSXRECMVWULAGIPJQZYBF",
+        "ZDFLRONEYITUPAGMHQVXSKWBJC"
+      ],
+      "truth_score": -138832,
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "HTODNKSXRECMVWULAGIPJQZYBF",
+            "ZDFLRONEYITUPAGMHQVXSKWBJC"
+          ],
+          "exact": false,
+          "hidden_correct": 72,
+          "wrong_above_truth": true,
+          "score": -138306,
+          "setting": [
+            6,
+            10,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "HTODNKPZRECMQWULAGIBXJSYVF",
+            "ZDFLRONEYITUPAGMHQVXSKWBJC"
+          ],
+          "reading": "DTHEKINGWHENDIDYOUVEGINTHEHATTERLOOKEDATTHEMARCHHAREWHOHADFOLLOWEDHIMINTOTHECOURTARMINARMWITHTHED"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "TADLRMBICFGJWOKPQSENUVXYZH",
+            "MFDEOHKJGTIPBQRZVLXSUNAWCY"
+          ],
+          "exact": false,
+          "hidden_correct": 16,
+          "wrong_above_truth": false,
+          "score": -234301,
+          "setting": [
+            6,
+            10,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TADLRMSIYCPVWOJBFGENQXZUKH",
+            "MFWEOHKJGTYPBQVZDLXSUNAICR"
+          ],
+          "reading": "GFHERJBOBBKNMGHNGPERSINTHEHATTERLOGIEEATTBMPRUNDHANKWHGHPEXORJAWEDHIMINTOTBESZOGUBZIGNWNTYOUSTBYE"
+        }
+      ]
+    },
+    {
+      "trial": 4,
+      "sample": "edgeworth-parents@86675",
+      "group": "heldout authors",
+      "truth": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDOUCEURSINHERGIFTMANYAHANDFULOFCURRANTSMANYAHALFCUSTARDM",
+      "ciphertext": "KWGHYLSYGEQDIJRDRBIBHZDMAIPYTKEAHWRZUGMYSBFEGCFJIAKAHCMBIUUQMFTQZSZEOBRAEMSNWOQXRYXOTYHJBPWTTJZTW",
+      "setting": [
+        7,
+        11,
+        5,
+        7,
+        9
+      ],
+      "cribs": [
+        [
+          22,
+          "D"
+        ],
+        [
+          23,
+          "S"
+        ],
+        [
+          24,
+          "H"
+        ],
+        [
+          25,
+          "E"
+        ],
+        [
+          26,
+          "H"
+        ],
+        [
+          27,
+          "A"
+        ],
+        [
+          28,
+          "D"
+        ],
+        [
+          29,
+          "M"
+        ],
+        [
+          30,
+          "A"
+        ],
+        [
+          31,
+          "N"
+        ],
+        [
+          32,
+          "Y"
+        ],
+        [
+          33,
+          "D"
+        ],
+        [
+          34,
+          "E"
+        ],
+        [
+          64,
+          "H"
+        ],
+        [
+          65,
+          "A"
+        ],
+        [
+          66,
+          "N"
+        ],
+        [
+          67,
+          "D"
+        ],
+        [
+          68,
+          "F"
+        ],
+        [
+          69,
+          "U"
+        ],
+        [
+          70,
+          "L"
+        ],
+        [
+          71,
+          "O"
+        ],
+        [
+          72,
+          "F"
+        ],
+        [
+          73,
+          "C"
+        ],
+        [
+          74,
+          "U"
+        ]
+      ],
+      "seed": 160134,
+      "true_alphabets": [
+        "VQLZTBEHASURJOGDYICPNWKXFM",
+        "UVDTGMFYEALSJHQINKWRZPBCXO"
+      ],
+      "truth_score": -182838,
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "VQLZTBEHASURJOGDYICPNWKXFM",
+            "UVDTGMFYEALSJHQINKWRZPBCXO"
+          ],
+          "exact": false,
+          "hidden_correct": 68,
+          "wrong_above_truth": true,
+          "score": -176426,
+          "setting": [
+            7,
+            11,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "GVLQTJEHASURPOWDYICXNKZBFM",
+            "UFDTGMNYEALSJHQIVKWRZPBCXO"
+          ],
+          "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDAUCEJRSINHERWIFTMANRAHANDFULOFCURVANTSMANYAHALFCUSTARDM"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "EBDHSMUGOIYJCKNPQRFLTAVWXZ",
+            "HMEAKSCZPTQIWBRFGJLNYOUDVX"
+          ],
+          "exact": false,
+          "hidden_correct": 4,
+          "wrong_above_truth": false,
+          "score": -242007,
+          "setting": [
+            7,
+            11,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "EQDHSMUZOPYKCBNGRVFLTAXJIW",
+            "HMEAKSLZPTQIWBRVJGNXYOFDCU"
+          ],
+          "reading": "SZZKEZQSXDMSBBWHGPDWZDSHEHADMANYDEJSVSPJHUHSMZEGMKZQLCYOTHISRUNHANDFULOFCUMBDRESTAGCNTAUGMSGYCIAL"
+        }
+      ]
+    },
+    {
+      "trial": 5,
+      "sample": "edgeworth-parents@260025",
+      "group": "heldout authors",
+      "truth": "TOHISDEPARTUREFORKINGSCOLLEGECAMBRIDGETODEFRAYWHICHEXPENSETHEPRODUCEOFTHEMONTEMWASPRESENTEDTOHIMT",
+      "ciphertext": "DCPIRRNHOGNTRVFGIGYEGFXUOYTIXLGCOECVDMYEJWXZMXHDWONHOGYHLMYNNHOXHTCEVRZQCKXNQZYWSNAYWWGQWTZLMHTSK",
+      "setting": [
+        8,
+        12,
+        5,
+        7,
+        9
+      ],
+      "cribs": [
+        [
+          22,
+          "S"
+        ],
+        [
+          23,
+          "C"
+        ],
+        [
+          24,
+          "O"
+        ],
+        [
+          25,
+          "L"
+        ],
+        [
+          26,
+          "L"
+        ],
+        [
+          27,
+          "E"
+        ],
+        [
+          28,
+          "G"
+        ],
+        [
+          29,
+          "E"
+        ],
+        [
+          30,
+          "C"
+        ],
+        [
+          31,
+          "A"
+        ],
+        [
+          32,
+          "M"
+        ],
+        [
+          33,
+          "B"
+        ],
+        [
+          34,
+          "R"
+        ],
+        [
+          64,
+          "O"
+        ],
+        [
+          65,
+          "D"
+        ],
+        [
+          66,
+          "U"
+        ],
+        [
+          67,
+          "C"
+        ],
+        [
+          68,
+          "E"
+        ],
+        [
+          69,
+          "O"
+        ],
+        [
+          70,
+          "F"
+        ],
+        [
+          71,
+          "T"
+        ],
+        [
+          72,
+          "H"
+        ],
+        [
+          73,
+          "E"
+        ],
+        [
+          74,
+          "M"
+        ]
+      ],
+      "seed": 160135,
+      "true_alphabets": [
+        "RJQCSYMGTEILUOXNBVZAFPKHWD",
+        "GJFEHLXPDABQVNOMWZCYKUTSRI"
+      ],
+      "truth_score": -150521,
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "RJQCSYMGTEILUOXNBVZAFPKHWD",
+            "GJFEHLXPDABQVNOMWZCYKUTSRI"
+          ],
+          "exact": true,
+          "hidden_correct": 73,
+          "wrong_above_truth": false,
+          "score": -150521,
+          "setting": [
+            8,
+            12,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "RVZCSYMGTEILUOXNBJQAFPKHWD",
+            "GJFEHLXPDABQVNOMWZCYKUTSRI"
+          ],
+          "reading": "TOHISDEPARTUREFORKINGSCOLLEGECAMBRIDGETODEFRAYWHICHEXPENSETHEPRODUCEOFTHEMONTEMWASPRESENTEDTOHIMT"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "CSLMGAEBDUOTFHIJKNPQVWXRYZ",
+            "EQLXAOBDJVYMGHNCRKUTZPISWF"
+          ],
+          "exact": false,
+          "hidden_correct": 8,
+          "wrong_above_truth": false,
+          "score": -242582,
+          "setting": [
+            8,
+            12,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "CSLMGAEBDUOTFHXWPZIQNJVRKY",
+            "EQLXMOABDVYWGHPCRKUTZJISNF"
+          ],
+          "reading": "DOGBVZNGOFQUIEZYRDSFQSCOLLEGECAMBRBVBKYOQGZMDLBRANDIABCKSKYDNGZODUCEOFTHEMOCKFRQQWIZGYJAMELALEBEA"
+        }
+      ]
+    },
+    {
+      "trial": 6,
+      "sample": "edgeworth-parents@433375",
+      "group": "heldout authors",
+      "truth": "ICKSTEPINHERETOTHENEXTROOMWITHTHISCANDLEANDYOULLBEEQUIPPEDINANINSTANTONLYJUSTCHANGECLOTHESWITHTHE",
+      "ciphertext": "YWBNCDJOYBJSLWGAZTPEXFNGLCRNGJVLASQJMPOWVZQRIYUNCZAHNCFWVKMPMECJNWCSJDTTFOFVABYGFSCTCXEYFRXDSBOML",
+      "setting": [
+        9,
+        13,
+        5,
+        7,
+        9
+      ],
+      "cribs": [
+        [
+          22,
+          "T"
+        ],
+        [
+          23,
+          "R"
+        ],
+        [
+          24,
+          "O"
+        ],
+        [
+          25,
+          "O"
+        ],
+        [
+          26,
+          "M"
+        ],
+        [
+          27,
+          "W"
+        ],
+        [
+          28,
+          "I"
+        ],
+        [
+          29,
+          "T"
+        ],
+        [
+          30,
+          "H"
+        ],
+        [
+          31,
+          "T"
+        ],
+        [
+          32,
+          "H"
+        ],
+        [
+          33,
+          "I"
+        ],
+        [
+          34,
+          "S"
+        ],
+        [
+          64,
+          "N"
+        ],
+        [
+          65,
+          "S"
+        ],
+        [
+          66,
+          "T"
+        ],
+        [
+          67,
+          "A"
+        ],
+        [
+          68,
+          "N"
+        ],
+        [
+          69,
+          "T"
+        ],
+        [
+          70,
+          "O"
+        ],
+        [
+          71,
+          "N"
+        ],
+        [
+          72,
+          "L"
+        ],
+        [
+          73,
+          "Y"
+        ],
+        [
+          74,
+          "J"
+        ]
+      ],
+      "seed": 160136,
+      "true_alphabets": [
+        "ZCSTQMLBYKJNWVRAEPOHFXGDUI",
+        "GFQMELWIOHVZUTXDANRBPJKCSY"
+      ],
+      "truth_score": -154788,
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "ZCSTQMLBYKJNWVRAEPOHFXGDUI",
+            "GFQMELWIOHVZUTXDANRBPJKCSY"
+          ],
+          "exact": false,
+          "hidden_correct": 66,
+          "wrong_above_truth": false,
+          "score": -165535,
+          "setting": [
+            9,
+            13,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "BCSTZMLKYQJNWVRAEPOHFXGDUI",
+            "GFKMELWQOIVZUTXDANRBPJHCSY"
+          ],
+          "reading": "ICQSTEPINHERETOTHENEXTROOMWITHTHISLANDLEANSYFULLKEEPUIPPETINANINSTANTONLYJUSTCHANGECLOTHESWITHTHE"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "TJMLBYCDNWERAFGOHKPQUVIXZS",
+            "BELWHIKVMPTQDANRUXJYCSZGFO"
+          ],
+          "exact": false,
+          "hidden_correct": 47,
+          "wrong_above_truth": false,
+          "score": -198235,
+          "setting": [
+            9,
+            13,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TJMLZYGCNWKRAEPOHQFDVUIBXS",
+            "MELWXUBVZYTIDANRPQJKCSHGFO"
+          ],
+          "reading": "WXISTEPHUGERETOTHECERTROOMWITHTHISHANDBEANAYINSLZEEQUIPPEVICANINSTANTONLYJUSTPLANDEXLNTLESMITGVHE"
+        }
+      ]
+    },
+    {
+      "trial": 7,
+      "sample": "edgeworth-parents@606725",
+      "group": "heldout authors",
+      "truth": "ILLINGLYCRIEDFRANCISCOTHATIMAYHAVETHEPLEASUREOFGIVINGTOYOURFATHERWITHMYOWNHANDSTHISFINEBUNCHOFGRA",
+      "ciphertext": "IAPXHQIOSYQVDNGRWENJZZWHRDVQTJLEKYSWGOEZEMOINYOWYLIVUCYVNFZWJINUGSRBPWICOYIPGTNNLHMBWOOWPAXBFRTWB",
+      "setting": [
+        10,
+        14,
+        5,
+        7,
+        9
+      ],
+      "cribs": [
+        [
+          22,
+          "O"
+        ],
+        [
+          23,
+          "T"
+        ],
+        [
+          24,
+          "H"
+        ],
+        [
+          25,
+          "A"
+        ],
+        [
+          26,
+          "T"
+        ],
+        [
+          27,
+          "I"
+        ],
+        [
+          28,
+          "M"
+        ],
+        [
+          29,
+          "A"
+        ],
+        [
+          30,
+          "Y"
+        ],
+        [
+          31,
+          "H"
+        ],
+        [
+          32,
+          "A"
+        ],
+        [
+          33,
+          "V"
+        ],
+        [
+          34,
+          "E"
+        ],
+        [
+          64,
+          "E"
+        ],
+        [
+          65,
+          "R"
+        ],
+        [
+          66,
+          "W"
+        ],
+        [
+          67,
+          "I"
+        ],
+        [
+          68,
+          "T"
+        ],
+        [
+          69,
+          "H"
+        ],
+        [
+          70,
+          "M"
+        ],
+        [
+          71,
+          "Y"
+        ],
+        [
+          72,
+          "O"
+        ],
+        [
+          73,
+          "W"
+        ],
+        [
+          74,
+          "N"
+        ]
+      ],
+      "seed": 160137,
+      "true_alphabets": [
+        "TFQDBSEXORPNKCWLVYJIZUMHAG",
+        "OSYWLHZKXUERJFTCVGDIANMBQP"
+      ],
+      "truth_score": -145388,
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "TFQDBSEXORPNKCWLVYJIZUMHAG",
+            "OSYWLHZKXUERJFTCVGDIANMBQP"
+          ],
+          "exact": false,
+          "hidden_correct": 72,
+          "wrong_above_truth": true,
+          "score": -144774,
+          "setting": [
+            10,
+            14,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TFKDJSEBORPNXCWLVYQIZUMHAG",
+            "OSYWLHZKXUERJFTCVGDIANMBQP"
+          ],
+          "reading": "ILLINGLYCRIEDFRANCISCOTHATIMAYHAVETHEPLEASUREOFGIVINGTOYOURFATHERWITHMYOWNHANDSTHISFINEJUNCHOFGRA"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "TOHAEVRBCNYDFGJWKLPQSUMXIZ",
+            "YOSWPJAUCLHFIMGERNDTXVKBQZ"
+          ],
+          "exact": false,
+          "hidden_correct": 10,
+          "wrong_above_truth": false,
+          "score": -231210,
+          "setting": [
+            10,
+            14,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TOHAEVRKLNYPXUZWCJSBQGMFID",
+            "YOSWPJFUCLHMIAGERXDTNVKBQZ"
+          ],
+          "reading": "XLQHCDLSZKBPATRAPSSIROTHATIMAYHAVEOFAPQDAQMHVRHDJGXCFBRMKZHOJBMERWITHMYOWNCALLEDHIQOBXKETEMFORENI"
+        }
+      ]
+    },
+    {
+      "trial": 8,
+      "sample": "whitman-leaves@67771",
+      "group": "heldout authors",
+      "truth": "SDAINANDCALMNESSOFMARTYRSTHEMOTHEROFOLDCONDEMNDFORAWITCHBURNTWITHDRYWOODHERCHILDRENGAZINGONTHEHOU",
+      "ciphertext": "RLQVXHDOOLAWKDVAUZMVJWBXAXQGQDCJXBWHOWKKSUTDKXWOAYLHAUCEHYYWTWKJXYDCTLDMKMETETWKGKUCYUCTBERNPVAHT",
+      "setting": [
+        11,
+        15,
+        5,
+        7,
+        9
+      ],
+      "cribs": [
+        [
+          22,
+          "T"
+        ],
+        [
+          23,
+          "Y"
+        ],
+        [
+          24,
+          "R"
+        ],
+        [
+          25,
+          "S"
+        ],
+        [
+          26,
+          "T"
+        ],
+        [
+          27,
+          "H"
+        ],
+        [
+          28,
+          "E"
+        ],
+        [
+          29,
+          "M"
+        ],
+        [
+          30,
+          "O"
+        ],
+        [
+          31,
+          "T"
+        ],
+        [
+          32,
+          "H"
+        ],
+        [
+          33,
+          "E"
+        ],
+        [
+          34,
+          "R"
+        ],
+        [
+          64,
+          "T"
+        ],
+        [
+          65,
+          "H"
+        ],
+        [
+          66,
+          "D"
+        ],
+        [
+          67,
+          "R"
+        ],
+        [
+          68,
+          "Y"
+        ],
+        [
+          69,
+          "W"
+        ],
+        [
+          70,
+          "O"
+        ],
+        [
+          71,
+          "O"
+        ],
+        [
+          72,
+          "D"
+        ],
+        [
+          73,
+          "H"
+        ],
+        [
+          74,
+          "E"
+        ]
+      ],
+      "seed": 160138,
+      "true_alphabets": [
+        "YAWPMEZRGSCKUOHDJXVIFNBTLQ",
+        "HFIBTUMGVRKQPEWXNZSJLYACOD"
+      ],
+      "truth_score": -157468,
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "YAWPMEZRGSCKUOHDJXVIFNBTLQ",
+            "HFIBTUMGVRKQPEWXNZSJLYACOD"
+          ],
+          "exact": false,
+          "hidden_correct": 51,
+          "wrong_above_truth": false,
+          "score": -212614,
+          "setting": [
+            11,
+            15,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "YBWVMEZRGSCXPOHDKJUIANFTLQ",
+            "OVPBTUMGNFKQREWXZISJLYACHD"
+          ],
+          "reading": "PDBPNQNJPBLMNEWSOIMARTYRSTHEMOTHEROUDLDCONDEMNDFORBYITCHAPRNTWITHDRYWOODHERCHILDRENGBZINGOLDMLHXP"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "TWSYABCMEFRGIJKLOHDNPQUVXZ",
+            "CEDTFHBINMGOPKQARWXSUVJLYZ"
+          ],
+          "exact": false,
+          "hidden_correct": 22,
+          "wrong_above_truth": false,
+          "score": -232680,
+          "setting": [
+            11,
+            15,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TWSYQIKMEARCZFNJOHDPUGVLXB",
+            "CFDTZIBHPMGVNKQAEWXUSRJLYO"
+          ],
+          "reading": "GDQVXEXOCQHMXEZSWMMQRTYRSTHEMOTHEROWNWDFJANEMXDGKRQAZCFHYJRXVIVTHDRYWOODHERAHDWDREACQUVUCOMPREMUC"
+        }
+      ]
+    },
+    {
+      "trial": 9,
+      "sample": "whitman-leaves@203313",
+      "group": "heldout authors",
+      "truth": "HEKNOWSTHETHOUGHTSASSHEPASSESNOTHINGISCONCEALDFROMHERSHEISNONETHELESSCONSIDERATEORFRIENDLYTHEREFO",
+      "ciphertext": "GITNJGGMOBFBXKIMYFRBTKWBXOFJBKPKCDEIZJBACAEOUBRBDLFTAMYUPQJMBYBYHPVJKTZIAYLVLIVIHYSZWPPTKGFBAUUCC",
+      "setting": [
+        12,
+        16,
+        5,
+        7,
+        9
+      ],
+      "cribs": [
+        [
+          22,
+          "H"
+        ],
+        [
+          23,
+          "E"
+        ],
+        [
+          24,
+          "P"
+        ],
+        [
+          25,
+          "A"
+        ],
+        [
+          26,
+          "S"
+        ],
+        [
+          27,
+          "S"
+        ],
+        [
+          28,
+          "E"
+        ],
+        [
+          29,
+          "S"
+        ],
+        [
+          30,
+          "N"
+        ],
+        [
+          31,
+          "O"
+        ],
+        [
+          32,
+          "T"
+        ],
+        [
+          33,
+          "H"
+        ],
+        [
+          34,
+          "I"
+        ],
+        [
+          64,
+          "H"
+        ],
+        [
+          65,
+          "E"
+        ],
+        [
+          66,
+          "L"
+        ],
+        [
+          67,
+          "E"
+        ],
+        [
+          68,
+          "S"
+        ],
+        [
+          69,
+          "S"
+        ],
+        [
+          70,
+          "C"
+        ],
+        [
+          71,
+          "O"
+        ],
+        [
+          72,
+          "N"
+        ],
+        [
+          73,
+          "S"
+        ],
+        [
+          74,
+          "I"
+        ]
+      ],
+      "seed": 160139,
+      "true_alphabets": [
+        "YCXEQIFVRGMOJATSUKDHWPLZNB",
+        "XTPCHJYOISKAFNVRZQEGDUBMLW"
+      ],
+      "truth_score": -134836,
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "YCXEQIFVRGMOJATSUKDHWPLZNB",
+            "XTPCHJYOISKAFNVRZQEGDUBMLW"
+          ],
+          "exact": true,
+          "hidden_correct": 73,
+          "wrong_above_truth": false,
+          "score": -134836,
+          "setting": [
+            12,
+            16,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "YCQEVIFXRGMOBATSUKDHWPLZNJ",
+            "XTPCHJYOISKAFNVRZQEGDUBMLW"
+          ],
+          "reading": "HEKNOWSTHETHOUGHTSASSHEPASSESNOTHINGISCONCEALDFROMHERSHEISNONETHELESSCONSIDERATEORFRIENDLYTHEREFO"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "HBPOCNDFGAEJIKLMQRUVWTSXYZ",
+            "EDGBTLWMZNCHJYOIQKAFPVXRSU"
+          ],
+          "exact": false,
+          "hidden_correct": 27,
+          "wrong_above_truth": false,
+          "score": -219098,
+          "setting": [
+            12,
+            16,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "HKPOCNFRYAEXIVLWBMJGQTSUZD",
+            "RDNBTLWSZQCHJYOIEKAFPVXUMG"
+          ],
+          "reading": "DEQVJHTWHETHRUBQTSZSJHEPASSESNOTHISBUSYJNYKQZDMWJMHFWBHNURNINETHELESSCONSIDEWQTEJWCHITBTOFTHEENVJ"
+        }
+      ]
+    },
+    {
+      "trial": 10,
+      "sample": "whitman-leaves@338855",
+      "group": "heldout authors",
+      "truth": "LLIBRINGTHEEASONGTHATWHENTHOUMUSTINDEEDCOMECOMEUNFALTERINGLYAPPROACHSTRONGDELIVERESSWHENITISSOWHE",
+      "ciphertext": "YAJRROEAYINHJKJEAMKIEVRIYKVVJOLLCNITRPLRWXXNJPPPCXTRJWTKRESPENHZFOBXEQXYMHTRMBLVSXKXACTPQEPDNZBVJ",
+      "setting": [
+        13,
+        17,
+        5,
+        7,
+        9
+      ],
+      "cribs": [
+        [
+          22,
+          "W"
+        ],
+        [
+          23,
+          "H"
+        ],
+        [
+          24,
+          "E"
+        ],
+        [
+          25,
+          "N"
+        ],
+        [
+          26,
+          "T"
+        ],
+        [
+          27,
+          "H"
+        ],
+        [
+          28,
+          "O"
+        ],
+        [
+          29,
+          "U"
+        ],
+        [
+          30,
+          "M"
+        ],
+        [
+          31,
+          "U"
+        ],
+        [
+          32,
+          "S"
+        ],
+        [
+          33,
+          "T"
+        ],
+        [
+          34,
+          "I"
+        ],
+        [
+          64,
+          "R"
+        ],
+        [
+          65,
+          "O"
+        ],
+        [
+          66,
+          "A"
+        ],
+        [
+          67,
+          "C"
+        ],
+        [
+          68,
+          "H"
+        ],
+        [
+          69,
+          "S"
+        ],
+        [
+          70,
+          "T"
+        ],
+        [
+          71,
+          "R"
+        ],
+        [
+          72,
+          "O"
+        ],
+        [
+          73,
+          "N"
+        ],
+        [
+          74,
+          "G"
+        ]
+      ],
+      "seed": 160140,
+      "true_alphabets": [
+        "POCMZNHGRXVLWBSFIJAUKYDTEQ",
+        "JHRVBUWPKELYFXZOADSGMTNQCI"
+      ],
+      "truth_score": -153140,
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "POCMZNHGRXVLWBSFIJAUKYDTEQ",
+            "JHRVBUWPKELYFXZOADSGMTNQCI"
+          ],
+          "exact": false,
+          "hidden_correct": 71,
+          "wrong_above_truth": true,
+          "score": -152057,
+          "setting": [
+            13,
+            17,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "POCMZNHGRXFLWBSVIQAUKYDTEJ",
+            "JHRVBUWPKELYFXZOADSGMTNQCI"
+          ],
+          "reading": "LLIBRINGTHEEASONGTHATWHENTHOUMUSTINDEEDCOMECOMEUNVALTERINGLYAPPROACHSTRONGDELIFERESSWHENITISSOWHE"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "WMUTEIBDCFJKGLPOAQVNHXRSYZ",
+            "FXZQCIHAMJBNDOKGRVELPSTUWY"
+          ],
+          "exact": false,
+          "hidden_correct": 6,
+          "wrong_above_truth": false,
+          "score": -241201,
+          "setting": [
+            13,
+            17,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "WMUTEIVYCDZFGLXOAQPNHJRSBK",
+            "FXZQCIHUMJBNDOKTRVELSPAWGY"
+          ],
+          "reading": "KQKMRXXLFGLTMHZXLFGBVWHENTHOUMUSTIFAGGIAPQGQZQGYFTGKVOURNALDMOIROACHSTRONGAGKRNGZGHUPGPNRVEDTOPHY"
+        }
+      ]
+    },
+    {
+      "trial": 11,
+      "sample": "whitman-leaves@474397",
+      "group": "heldout authors",
+      "truth": "SITUPONTHEGROUNDORINWATERORFIREORINTHESPIRITOFMANORINTHEMEATANDBLOODMEDITATINGAMONGLIARSANDRETREA",
+      "ciphertext": "NQOZRCFXIVMSFPLWGVMVVPCULVOREGGRAUMUVHEIVSPBCKJCBASITIOLIEQMPSVPKYIDLPNWQKPTOKZRLXZXTEVCGJHUUGFFN",
+      "setting": [
+        14,
+        18,
+        5,
+        7,
+        9
+      ],
+      "cribs": [
+        [
+          22,
+          "A"
+        ],
+        [
+          23,
+          "T"
+        ],
+        [
+          24,
+          "E"
+        ],
+        [
+          25,
+          "R"
+        ],
+        [
+          26,
+          "O"
+        ],
+        [
+          27,
+          "R"
+        ],
+        [
+          28,
+          "F"
+        ],
+        [
+          29,
+          "I"
+        ],
+        [
+          30,
+          "R"
+        ],
+        [
+          31,
+          "E"
+        ],
+        [
+          32,
+          "O"
+        ],
+        [
+          33,
+          "R"
+        ],
+        [
+          34,
+          "I"
+        ],
+        [
+          64,
+          "B"
+        ],
+        [
+          65,
+          "L"
+        ],
+        [
+          66,
+          "O"
+        ],
+        [
+          67,
+          "O"
+        ],
+        [
+          68,
+          "D"
+        ],
+        [
+          69,
+          "M"
+        ],
+        [
+          70,
+          "E"
+        ],
+        [
+          71,
+          "D"
+        ],
+        [
+          72,
+          "I"
+        ],
+        [
+          73,
+          "T"
+        ],
+        [
+          74,
+          "A"
+        ]
+      ],
+      "seed": 160141,
+      "true_alphabets": [
+        "FPTNCSHJVDAKIXUZGEYLQBRMWO",
+        "HPLZKNJFGDVXOWMYTQUEIRBACS"
+      ],
+      "truth_score": -145025,
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "FPTNCSHJVDAKIXUZGEYLQBRMWO",
+            "HPLZKNJFGDVXOWMYTQUEIRBACS"
+          ],
+          "exact": true,
+          "hidden_correct": 73,
+          "wrong_above_truth": false,
+          "score": -145025,
+          "setting": [
+            14,
+            18,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "FPTNXSHKZDAYIJUCGEVLQBRMWO",
+            "HPLZKNJFGDVXOWMYTQUEIRBACS"
+          ],
+          "reading": "SITUPONTHEGROUNDORINWATERORFIREORINTHESPIRITOFMANORINTHEMEATANDBLOODMEDITATINGAMONGLIARSANDRETREA"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "ACIGHOFETLDBRMJKNPQSUVWXYZ",
+            "IROWCBNFUEDHJAMSVPLTKYXQGZ"
+          ],
+          "exact": false,
+          "hidden_correct": 13,
+          "wrong_above_truth": false,
+          "score": -234595,
+          "setting": [
+            14,
+            18,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AKIJNOFETLDBRMUWXVGCSQHZPY",
+            "IROWCZNTUEDMJAXHVPLSKYBQGF"
+          ],
+          "reading": "FGGXEOQORZMXVNCYWILLNATERORFIREORIAGRFQEGXIIOXJXJWXGSTHEJEXYAZWBLOODMEDITAGJCFRJWFGHJAIBALPREGULB"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "group": "development",
+      "arm": "true crib ranks",
+      "trials": 4,
+      "exact": 2,
+      "hidden_correct": 270,
+      "wrong_above_truth": 1
+    },
+    {
+      "group": "development",
+      "arm": "first packing",
+      "trials": 4,
+      "exact": 0,
+      "hidden_correct": 83,
+      "wrong_above_truth": 0
+    },
+    {
+      "group": "heldout authors",
+      "arm": "true crib ranks",
+      "trials": 8,
+      "exact": 3,
+      "hidden_correct": 547,
+      "wrong_above_truth": 3
+    },
+    {
+      "group": "heldout authors",
+      "arm": "first packing",
+      "trials": 8,
+      "exact": 0,
+      "hidden_correct": 137,
+      "wrong_above_truth": 0
+    }
+  ]
+}

@@ -307,6 +307,15 @@ readings. This supports testing the new score in recovery, including the
 eight other-author samples held out from this particular diagnosis.
 [Audit](two-carry-score-validity.md) · [Fourgrams](fourgram-model.md)
 
+## Stage 20 and direct fourgram recovery
+
+With true observed ranks, the revised score recovers five of twelve plants.
+Four wrong readings still outrank the true text. With the first feasible
+packing fixed, no full plant is recovered. Exact layout enumeration can
+remove dependence on the initial packing, while the score's remaining
+ranking errors must remain visible in evaluation.
+[Recovery experiment](fourgram-recovery.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

@@ -37,7 +37,9 @@ def translate(alphabets, component, observed, offset):
     return tuple(result)
 
 
-def optimize(ciphertext, cribs, setting, alphabets, seed=17013, restarts=3, proposals=3000):
+def optimize(ciphertext, cribs, setting, alphabets, seed=17013, restarts=3, proposals=3000, order=3):
+    if order not in (3, 4):
+        raise ValueError('score order must be three or four')
     rng = Random(seed)
     q, r, a, b, d = setting
     shifts = [(a*i + b*(i//q) + d*(i//r)) % 26 for i in range(len(ciphertext))]
@@ -47,6 +49,12 @@ def optimize(ciphertext, cribs, setting, alphabets, seed=17013, restarts=3, prop
     observed = ({p for _, p in cribs}, {ciphertext[i-1] for i, _ in cribs})
     starts = _scored_starts(len(ciphertext), {i-1 for i, _ in cribs})
     weights = trigram_table()
+    if order == 4:
+        from fourgram_model import fourgram_table
+        known_positions = {i-1 for i, _ in cribs}
+        starts = [i for i in range(len(ciphertext) - 3)
+                  if any(j not in known_positions for j in range(i, i+4))]
+        weights = fourgram_table()
     cipher_letters = [ord(c) - 65 for c in ciphertext]
     best = None
     proposed_moves = accepted_moves = 0
@@ -57,7 +65,11 @@ def optimize(ciphertext, cribs, setting, alphabets, seed=17013, restarts=3, prop
         for rank, letter in enumerate(rows[1]):
             inverse[ord(letter) - 65] = rank
         reading = [plain[(inverse[c] - k) % 26] for c, k in zip(cipher_letters, shifts)]
-        value = sum(weights[676*reading[i] + 26*reading[i+1] + reading[i+2]] for i in starts)
+        if order == 3:
+            value = sum(weights[676*reading[i] + 26*reading[i+1] + reading[i+2]] for i in starts)
+        else:
+            value = sum(weights[17576*reading[i] + 676*reading[i+1] + 26*reading[i+2] + reading[i+3]]
+                        for i in starts)
         return value, ''.join(chr(65+c) for c in reading)
 
     for restart in range(restarts):
@@ -110,6 +122,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--restarts', type=int, default=3)
     parser.add_argument('--proposals', type=int, default=3000)
+    parser.add_argument('--order', type=int, choices=(3, 4), default=3)
     args = parser.parse_args()
     if args.restarts < 1 or args.proposals < 1:
         parser.error('search budgets must be positive')
@@ -124,9 +137,9 @@ def main():
         if alphabets is None:
             raise AssertionError('Unit scaling lost a feasible alphabet pair')
         results.append(optimize(ciphertext, cribs, setting, alphabets, 16013 + index,
-                                args.restarts, args.proposals))
+                                args.restarts, args.proposals, args.order))
     print(json.dumps({'labelled_schedules': len(settings), 'unit_orbits': len(representatives),
-                      'seed_base': 16013, 'restarts': args.restarts, 'proposals': args.proposals,
+                      'seed_base': 16013, 'score_order': args.order, 'restarts': args.restarts, 'proposals': args.proposals,
                       'top': sorted(results, key=lambda row: row['score'], reverse=True)[:10]}, indent=2))
 
 

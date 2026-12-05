@@ -280,6 +280,15 @@ saved incorrect readings below their truths. This repairs a development
 comparison, with recovery under the revised score still to be measured.
 [Score audit](notes/two-carry-score-validity.md) · [Fourgram model](notes/fourgram-model.md)
 
+## Stage 20 — Does fourgram optimization recover planted messages?
+
+With correct observed ranks supplied, direct fourgram optimization recovers
+five of twelve full passages and 817/876 hidden letters. Starting from the
+first feasible packing recovers none and 220/876 hidden letters. Four wrong
+readings still score above truth, including three among the eight
+other-author samples. Longer context improves recovery while leaving both
+placement and objective errors. [Twelve-plant recovery](notes/fourgram-recovery.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -346,5 +355,6 @@ python3 experiments/two_carry_component_search.py
 python3 experiments/two_carry_component_controls.py
 python3 experiments/component_connectivity.py
 python3 experiments/fourgram_model.py
+python3 experiments/fourgram_recovery.py
 python3 -m unittest discover -s experiments
 ```
