@@ -289,6 +289,14 @@ readings still score above truth, including three among the eight
 other-author samples. Longer context improves recovery while leaving both
 placement and objective errors. [Twelve-plant recovery](notes/fourgram-recovery.md)
 
+## Stage 21 — How many layouts do the leading K4 schedules allow?
+
+The ten saved Stage 17 schedules each have a connected observed-layout
+graph, with 392–1,170 legal normalized placements. Five saved optimized
+layouts equal their first placement, four are one move away and one is
+two moves away. These exact sets make independent placement enumeration
+practical for the selected schedules. [K4 layout graphs](notes/k4-component-connectivity.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -356,5 +364,6 @@ python3 experiments/two_carry_component_controls.py
 python3 experiments/component_connectivity.py
 python3 experiments/fourgram_model.py
 python3 experiments/fourgram_recovery.py
+python3 experiments/k4_component_connectivity.py
 python3 -m unittest discover -s experiments
 ```

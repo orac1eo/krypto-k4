@@ -316,6 +316,14 @@ remove dependence on the initial packing, while the score's remaining
 ranking errors must remain visible in evaluation.
 [Recovery experiment](fourgram-recovery.md)
 
+## Stage 21 and the K4 layout graphs
+
+The ten saved leading schedules have connected graphs with 392–1,170
+legal layouts each. Their saved final layouts stay within two component
+moves of the initial layout. Direct enumeration can test the influence
+of initial placement for this selected set.
+[Exact K4 graphs](k4-component-connectivity.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
