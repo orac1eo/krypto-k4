@@ -230,6 +230,24 @@ work on this route needs an independent reason to choose the multiplier,
 hole or key. Allowing longer unrestricted keys removes comparisons between
 known letters. [Readings and keys](missing-route-cell.md) · [Control distribution](missing-cell-controls.md)
 
+## Stage 12 and mechanisms with internal state
+
+Fixed affine block mixing at sizes two through four conflicts with the
+clues even modulo two. Linear mixing without a bias also fails at size
+five. Adding a previous-ciphertext term to a free affine key recurrence
+still leaves every order through seven impossible on the known local
+windows. Larger blocks and higher orders retain substantial freedom.
+[Block bounds](hill-cribs.md) · [Feedback bounds](recurrence-key.md)
+
+A next experiment can test two advancing alphabet wheels with a shared
+unknown alphabet. Use rank(C[i]) − rank(P[i]) = a*i + b*floor(i/q) + c
+modulo 26, searching q from 1 to 26 with unrestricted coefficients.
+The carry schedule gives a concrete hand procedure and links the two
+fragments without a freely chosen key at every position. Its connection
+to K4 is hypothetical. Fit the first fragment, measure predictions for
+the second, and give shuffled controls the same search. Enforce a bijective
+alphabet and verify any complete witness by re-encryption.
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

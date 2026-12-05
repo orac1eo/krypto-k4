@@ -192,6 +192,22 @@ the 97-cell solver recovered eleven natural passages in full. Changing one
 ciphertext letter outside the clues left all twelve with a unique top
 reading and none exactly correct. [Blind recovery](notes/worksheet-blind.md)
 
+## Stage 12 — Can blocks or ciphertext feedback explain the clues?
+
+A fixed affine Hill decryption on blocks of two, three or four letters
+conflicts with the public plaintext for every block alignment and every
+ordinary or KRYPTOS rank alphabet on either side. All 72 settings fail
+already modulo two, even when singular matrices are allowed.
+[Block equations](notes/hill-cribs.md)
+
+We also let the previous ciphertext letter drive an affine recurrence of
+the numerical key. Every recurrence through order seven conflicts with
+fully known local windows in the two clues under all eight alphabet and
+sign conventions. This extends the search to a key state driven by the
+ciphertext. Higher orders require checking whether locally compatible
+coefficients propagate across the unknown interval.
+[Ciphertext feedback](notes/recurrence-key.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -244,5 +260,7 @@ python3 experiments/worksheet_composition.py
 python3 experiments/worksheet_blind.py
 python3 experiments/missing_route_cell.py
 python3 experiments/missing_cell_controls.py --earliest
+python3 experiments/hill_cribs.py
+python3 experiments/recurrence_key.py
 python3 -m unittest discover -s experiments
 ```
