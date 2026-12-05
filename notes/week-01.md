@@ -218,6 +218,18 @@ that predicts something outside the letters used to set its parameters.
 The present results give little reason to scale up the search over free
 Morse texts or keys for the fixed K3 window. [Fractionated Morse](fractionated-morse.md)
 
+## Stage 11 and the missing cell
+
+We tested where the omission would occur during encryption. Skipping a key
+phase on 97 positions first fits at period 26. Deleting the linked input
+and output of a modular route on 98 cells first fits at period 22. The
+latter produces two complete, independently re-encryptable readings, both
+far outside the score range of the twelve English controls. In 540 of 999
+frequency-preserving shuffles, a modular setting fit by period 22. Further
+work on this route needs an independent reason to choose the multiplier,
+hole or key. Allowing longer unrestricted keys removes comparisons between
+known letters. [Readings and keys](missing-route-cell.md) · [Control distribution](missing-cell-controls.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

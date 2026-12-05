@@ -178,6 +178,20 @@ after inserting the public cribs. The sole Stage 9 literary window that
 does reach them would require the same table to decrypt O to both I and B.
 [Author samples and the conflicting positions](notes/morse-author-controls.md)
 
+## Stage 11 — Does a missing cell survive two worksheet turns?
+
+A skipped key phase on the 97-letter worksheet gives no fit through period
+25. Its single period-26 fit passes only one repeated-phase comparison.
+On a 98-cell modular worksheet, deleting a ciphertext cell and its linked
+plaintext cell gives two complete readings at period 22. Both reproduce
+the inscription. Both score below every held-out English control, and 540
+of 999 shuffled inscriptions fit by the same period. [Skipped key phase](notes/worksheet-composition.md) · [Two complete readings](notes/missing-route-cell.md) · [Shuffle controls](notes/missing-cell-controls.md)
+
+In a blind test on twelve passages encrypted with a short repeating key,
+the 97-cell solver recovered eleven natural passages in full. Changing one
+ciphertext letter outside the clues left all twelve with a unique top
+reading and none exactly correct. [Blind recovery](notes/worksheet-blind.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -226,5 +240,9 @@ python3 experiments/fractionated_morse.py --routes
 python3 experiments/morse_crib_likelihood.py
 python3 experiments/morse_selector_diversity.py
 python3 experiments/morse_author_controls.py
+python3 experiments/worksheet_composition.py
+python3 experiments/worksheet_blind.py
+python3 experiments/missing_route_cell.py
+python3 experiments/missing_cell_controls.py --earliest
 python3 -m unittest discover -s experiments
 ```
