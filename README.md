@@ -270,6 +270,16 @@ so disconnected key spaces cannot explain these four recovery failures.
 The result establishes reachability, without a bound on annealing time.
 [Connectivity proof and enumeration](notes/component-connectivity.md)
 
+## Stage 19 — Does the score prefer the true text?
+
+Three incorrect planted readings score above the true text under the
+trigram objective, even with correct observed ranks supplied. Exact
+optimization of that objective cannot recover those truths. A fixed
+fourgram model trained on the same independent books ranks all eight
+saved incorrect readings below their truths. This repairs a development
+comparison, with recovery under the revised score still to be measured.
+[Score audit](notes/two-carry-score-validity.md) · [Fourgram model](notes/fourgram-model.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -335,5 +345,6 @@ python3 experiments/two_carry_controls.py
 python3 experiments/two_carry_component_search.py
 python3 experiments/two_carry_component_controls.py
 python3 experiments/component_connectivity.py
+python3 experiments/fourgram_model.py
 python3 -m unittest discover -s experiments
 ```

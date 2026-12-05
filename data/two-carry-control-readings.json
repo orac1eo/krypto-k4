@@ -1,0 +1,948 @@
+{
+  "experiment": "Stage 16 conditional two-carry recovery",
+  "restarts": 3,
+  "proposals_per_restart": 3000,
+  "score_model": "data/english-trigrams.txt",
+  "trials": [
+    {
+      "trial": 0,
+      "truth": "ASTYOUFINDANUMBEROFBATHINGMACHINESINTHESEASOMECHILDRENDIGGINGINTHESANDWITHWOODENSPADESTHENAROWOFL",
+      "ciphertext": "DIDVKRUQTQLKAUHOVAPYMNCNVZOBMPLRXOTTVIYLOTGOMHFCPJFWTHALJMGFDTUVIYLFSMPIYEHIRFFJISPCKYPMDUIQWQPWT",
+      "setting": [
+        3,
+        7,
+        5,
+        7,
+        9
+      ],
+      "true_alphabets": [
+        "EPZIJGSRBHULDTYNWKQMVOCAXF",
+        "TMWAGZXYEQVINCBJRUSPHFKDOL"
+      ],
+      "seed": 160130,
+      "cribs": [
+        [
+          22,
+          "T"
+        ],
+        [
+          23,
+          "H"
+        ],
+        [
+          24,
+          "I"
+        ],
+        [
+          25,
+          "N"
+        ],
+        [
+          26,
+          "G"
+        ],
+        [
+          27,
+          "M"
+        ],
+        [
+          28,
+          "A"
+        ],
+        [
+          29,
+          "C"
+        ],
+        [
+          30,
+          "H"
+        ],
+        [
+          31,
+          "I"
+        ],
+        [
+          32,
+          "N"
+        ],
+        [
+          33,
+          "E"
+        ],
+        [
+          34,
+          "S"
+        ],
+        [
+          64,
+          "T"
+        ],
+        [
+          65,
+          "H"
+        ],
+        [
+          66,
+          "E"
+        ],
+        [
+          67,
+          "S"
+        ],
+        [
+          68,
+          "A"
+        ],
+        [
+          69,
+          "N"
+        ],
+        [
+          70,
+          "D"
+        ],
+        [
+          71,
+          "W"
+        ],
+        [
+          72,
+          "I"
+        ],
+        [
+          73,
+          "T"
+        ],
+        [
+          74,
+          "H"
+        ]
+      ],
+      "truth_score": -182325,
+      "scored_windows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "EPZIJGSRBHULDTYNWKQMVOCAXF",
+            "TMWAGZXYEQVINCBJRUSPHFKDOL"
+          ],
+          "score": -178588,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "EFQIKGSBPHULDTYNWXZMJOCAVR",
+            "TMWAGZXYEQVINCBJRUSPHFKDOL"
+          ],
+          "reading": "ASTYOURINDANUMPEBORPATHINGMACHINESINTHESEASOMECHILDBENDIGGINGINTHESANDWITHWOODENSFADESTHENABOWORL"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "TBNWCFMGJKALOEPQIRUSDVHXYZ",
+            "CBARDSPZFMGOLHJKQTUXYEWVIN"
+          ],
+          "score": -201585,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TFNWCYMGOXAZLEPQIBKSDUHJVR",
+            "CBURHSPZFMJOLTKWAGDXYEQVIN"
+          ],
+          "reading": "KSOFEJAINRAGJCKEDOLUYTHINGMACHINESINTHESEASOFAXHIMRDERRITEINTITTHESANDWITHTOOREASPARKSTBUTADOWOLV"
+        }
+      ]
+    },
+    {
+      "trial": 1,
+      "truth": "LYLETMEALONESERPENTISAYAGAINREPEATEDTHEPIGEONBUTINAMORESUBDUEDTONEANDADDEDWITHAKINDOFSOBIVETRIEDE",
+      "ciphertext": "BMLQTNTHSYPOTSOWPVLDPEOALAWGKRLGCXVYJOJBTSRJFLDJPELBOMWJATJDOWEOTQKOFHQEUEOZBJMVIKCBETVJWHYLPFVYV",
+      "setting": [
+        4,
+        8,
+        5,
+        7,
+        9
+      ],
+      "true_alphabets": [
+        "OVFJQCKAYDWZXPSENHMRULBIGT",
+        "TKRIQLSZDEUPGMWOYVJAFBXHNC"
+      ],
+      "seed": 160131,
+      "cribs": [
+        [
+          22,
+          "A"
+        ],
+        [
+          23,
+          "Y"
+        ],
+        [
+          24,
+          "A"
+        ],
+        [
+          25,
+          "G"
+        ],
+        [
+          26,
+          "A"
+        ],
+        [
+          27,
+          "I"
+        ],
+        [
+          28,
+          "N"
+        ],
+        [
+          29,
+          "R"
+        ],
+        [
+          30,
+          "E"
+        ],
+        [
+          31,
+          "P"
+        ],
+        [
+          32,
+          "E"
+        ],
+        [
+          33,
+          "A"
+        ],
+        [
+          34,
+          "T"
+        ],
+        [
+          64,
+          "O"
+        ],
+        [
+          65,
+          "N"
+        ],
+        [
+          66,
+          "E"
+        ],
+        [
+          67,
+          "A"
+        ],
+        [
+          68,
+          "N"
+        ],
+        [
+          69,
+          "D"
+        ],
+        [
+          70,
+          "A"
+        ],
+        [
+          71,
+          "D"
+        ],
+        [
+          72,
+          "D"
+        ],
+        [
+          73,
+          "E"
+        ],
+        [
+          74,
+          "D"
+        ]
+      ],
+      "truth_score": -179268,
+      "scored_windows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "OVFJQCKAYDWZXPSENHMRULBIGT",
+            "TKRIQLSZDEUPGMWOYVJAFBXHNC"
+          ],
+          "score": -193045,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "OVWCUBZAYDQLXPSENHFRKMJIGT",
+            "TKRIQLZJNEUPGMWOYVDAFBXHSC"
+          ],
+          "reading": "MYMETWEAPONESARPENTASAYAGAINREPEATEDSHUPINEENJUSINAFORECKJGUEDTONEANDADDEDQJTZAZINDOWSOLIVETRIEDE"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "AYDGTIBCENFHRJKLMQPOSUVWXZ",
+            "BXEUDGIJOMLNAFPSHVCTKRWQYZ"
+          ],
+          "score": -246159,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDGTIZMENBCRKSXHWPOLUQVJF",
+            "JXEUDGIPOVLBAFMYHZCTKRWQNS"
+          ],
+          "reading": "CNAEPPEASFREMERUCETOBAYAGAINREPEATMEMBVGHWEENYHMONREOLVQKXWHEWPONEANDADDEDGMXFEJANDHUMPTILSTXHMEM"
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "truth": "ERABBITWHOWASPEEPINGANXIOUSLYINTOHERFACEVERYSAIDALICEWHERESTHEDUCHESSHUSHHUSHSAIDTHERABBITINALOWH",
+      "ciphertext": "KOUZLDGAZIKOXWGLIJLYGDHZYRVRSWYVXLEPDUOVTPRHMVCNURTWPAEWGKXBDLFHUIWBMQEGPWHOIUVCRFQRUKYTSOSDOKYLJ",
+      "setting": [
+        5,
+        9,
+        5,
+        7,
+        9
+      ],
+      "true_alphabets": [
+        "KVYUJQIFSRLZMDAEHNOTWPBXGC",
+        "PIYBGWCTMVAZDXOKLJNFEQSHUR"
+      ],
+      "seed": 160132,
+      "cribs": [
+        [
+          22,
+          "N"
+        ],
+        [
+          23,
+          "X"
+        ],
+        [
+          24,
+          "I"
+        ],
+        [
+          25,
+          "O"
+        ],
+        [
+          26,
+          "U"
+        ],
+        [
+          27,
+          "S"
+        ],
+        [
+          28,
+          "L"
+        ],
+        [
+          29,
+          "Y"
+        ],
+        [
+          30,
+          "I"
+        ],
+        [
+          31,
+          "N"
+        ],
+        [
+          32,
+          "T"
+        ],
+        [
+          33,
+          "O"
+        ],
+        [
+          34,
+          "H"
+        ],
+        [
+          64,
+          "U"
+        ],
+        [
+          65,
+          "C"
+        ],
+        [
+          66,
+          "H"
+        ],
+        [
+          67,
+          "E"
+        ],
+        [
+          68,
+          "S"
+        ],
+        [
+          69,
+          "S"
+        ],
+        [
+          70,
+          "H"
+        ],
+        [
+          71,
+          "U"
+        ],
+        [
+          72,
+          "S"
+        ],
+        [
+          73,
+          "H"
+        ],
+        [
+          74,
+          "H"
+        ]
+      ],
+      "truth_score": -171629,
+      "scored_windows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "KVYUJQIFSRLZMDAEHNOTWPBXGC",
+            "PIYBGWCTMVAZDXOKLJNFEQSHUR"
+          ],
+          "score": -165701,
+          "setting": [
+            5,
+            9,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "MBYUJQIFSRLZVDAEHNOTWKPXGC",
+            "PIYBGWCTMVAZDXOKLJNFEQSHUR"
+          ],
+          "reading": "ERAPPITWHOWASKEEKINGANXIOUSLYINTOHERFACEBERYSAIDALICEWHERESTHEDUCHESSHUSHHUSHSAIDTHERAPPITINALOWH"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "IXYCABDUFEHSGJLKMPQRVWTNOZ",
+            "AHURCZBGYFLMVJKQNODXPISTEW"
+          ],
+          "score": -269331,
+          "setting": [
+            5,
+            9,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "IXYCKGAUFEHSDWLPVZQJMRTNOB",
+            "FHURCZBGYOLMVTAQKJDXPISNEW"
+          ],
+          "reading": "VKQVVDTOHDRELPQEPASKZNXIOUSLYINTOHJCWQMQUEWASZKQQLDJEOMEDVLTTEMUCHESSHUSHHUCHDZKZIHJWPYYALANESOLV"
+        }
+      ]
+    },
+    {
+      "trial": 3,
+      "truth": "DTHEKINGWHENDIDYOUBEGINTHEHATTERLOOKEDATTHEMARCHHAREWHOHADFOLLOWEDHIMINTOTHECOURTARMINARMWITHTHED",
+      "ciphertext": "LNTJCQMEYZBBYFVQDVGRZNBCTJSMOTAQLKZYJBMOXBVCINAYSMKDTFHXGNEMBFSTUTXHGZZFMXBUQGPUVPIQTDVMBRRVWFNSZ",
+      "setting": [
+        6,
+        10,
+        5,
+        7,
+        9
+      ],
+      "true_alphabets": [
+        "HTODNKSXRECMVWULAGIPJQZYBF",
+        "ZDFLRONEYITUPAGMHQVXSKWBJC"
+      ],
+      "seed": 160133,
+      "cribs": [
+        [
+          22,
+          "I"
+        ],
+        [
+          23,
+          "N"
+        ],
+        [
+          24,
+          "T"
+        ],
+        [
+          25,
+          "H"
+        ],
+        [
+          26,
+          "E"
+        ],
+        [
+          27,
+          "H"
+        ],
+        [
+          28,
+          "A"
+        ],
+        [
+          29,
+          "T"
+        ],
+        [
+          30,
+          "T"
+        ],
+        [
+          31,
+          "E"
+        ],
+        [
+          32,
+          "R"
+        ],
+        [
+          33,
+          "L"
+        ],
+        [
+          34,
+          "O"
+        ],
+        [
+          64,
+          "W"
+        ],
+        [
+          65,
+          "E"
+        ],
+        [
+          66,
+          "D"
+        ],
+        [
+          67,
+          "H"
+        ],
+        [
+          68,
+          "I"
+        ],
+        [
+          69,
+          "M"
+        ],
+        [
+          70,
+          "I"
+        ],
+        [
+          71,
+          "N"
+        ],
+        [
+          72,
+          "T"
+        ],
+        [
+          73,
+          "O"
+        ],
+        [
+          74,
+          "T"
+        ]
+      ],
+      "truth_score": -156308,
+      "scored_windows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "arms": [
+        {
+          "name": "true crib ranks",
+          "initial_alphabets": [
+            "HTODNKSXRECMVWULAGIPJQZYBF",
+            "ZDFLRONEYITUPAGMHQVXSKWBJC"
+          ],
+          "score": -155152,
+          "setting": [
+            6,
+            10,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "HTODNKJXRECMFWULAGIZBPQYSV",
+            "ZDFLRONEYITUPAGMHQVXSKWBJC"
+          ],
+          "reading": "DTHEKINGWHENDIDYOUSEGINTHEHATTERLOOKEDATTHEMARCHHAREWHOHADVOLLOWEDHIMINTOTHECOURTARMINARMWITHTHED"
+        },
+        {
+          "name": "first packing",
+          "initial_alphabets": [
+            "TADLRMBICFGJWOKPQSENUVXYZH",
+            "MFDEOHKJGTIPBQRZVLXSUNAWCY"
+          ],
+          "score": -248710,
+          "setting": [
+            6,
+            10,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TADLRMXIBZCGWOYSPVENFJQUKH",
+            "MFEWOHKJGTDIBQPZVLXSUNAYCR"
+          ],
+          "reading": "VPHERYSWDSKNEVANGWERXINTHEHATTERLOVFEEATTSICEUNSHANEWHVHCEFORYAWEDHIMINTOTSEXQPVHECIVOYNTBOHITSBE"
+        }
+      ]
+    }
+  ]
+}

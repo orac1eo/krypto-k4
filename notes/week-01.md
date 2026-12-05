@@ -299,6 +299,14 @@ a cause of their recovery failure. The language objective and practical
 exploration across score barriers remain to be tested separately.
 [Exact graphs](component-connectivity.md)
 
+## Stage 19 and scoring errors
+
+Three incorrect feasible readings outscore truth under the trigram model.
+A fixed fourgram extension reverses the order on all eight saved diagnostic
+readings. This supports testing the new score in recovery, including the
+eight other-author samples held out from this particular diagnosis.
+[Audit](two-carry-score-validity.md) · [Fourgrams](fourgram-model.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
