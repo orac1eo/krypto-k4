@@ -282,6 +282,15 @@ as unused letters is needed to test the placement restriction. The current
 K4 score supplies no exclusion of the full family.
 [Search](two-carry-search.md) · [Controls](two-carry-controls.md)
 
+## Stage 17 and component translations
+
+Moving observed components preserves every crib and releases the fixed
+placement restriction. The matched K4 pilot improves its best score to
+−228.423. Recovery on four known-schedule plants remains zero in full,
+including at ten times the proposal budget. Exact placement connectivity
+and the language objective require separate diagnosis.
+[Search](two-carry-component-search.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

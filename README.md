@@ -251,6 +251,15 @@ and 85 when the first feasible packing is fixed. Neither arm recovers a
 complete passage. These failures limit what the K4 score can establish.
 [Search and keys](notes/two-carry-search.md) · [Recovery controls](notes/two-carry-controls.md)
 
+## Stage 17 — Can moving observed components improve recovery?
+
+The optimizer now translates whole observed components in both alphabets,
+preserving the clues and bijections. At the same 2,034,000-proposal budget,
+K4's best score improves to −228.423, with an incoherent full reading.
+Four planted controls recover 93/292 hidden letters at the original budget
+and 104/292 at ten times that budget. None is fully recovered.
+[Search](notes/two-carry-component-search.md) · [Controls](notes/two-carry-component-controls.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -313,5 +322,7 @@ python3 experiments/two_carry_wheels.py
 python3 experiments/two_carry_predictions.py
 python3 experiments/two_carry_search.py
 python3 experiments/two_carry_controls.py
+python3 experiments/two_carry_component_search.py
+python3 experiments/two_carry_component_controls.py
 python3 -m unittest discover -s experiments
 ```
