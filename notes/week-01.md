@@ -257,6 +257,14 @@ The next experiment allows independent plaintext and ciphertext alphabets,
 which removes the self-map constraint used in this proof.
 [Certificate](wheel-obstructions.md)
 
+## Stage 14 and independent wheel alphabets
+
+Allowing independent rank permutations on the two sides still gives zero
+single-counter schedules. Same-side collisions within connected bipartite
+components reject all cycle-consistent settings. The next extension adds
+a second carry counter with its own interval and coefficient.
+[Independent alphabets](independent-wheels.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

@@ -223,6 +223,15 @@ alphabet ambiguity. The first joint completion recovers one of twelve full
 passages, although every completion re-encrypts exactly.
 [Conditional recovery](notes/wheel-controls.md)
 
+## Stage 14 — Can independent wheel alphabets remove the contradiction?
+
+Giving each side its own arbitrary alphabet still excludes every single
+carry schedule. Of 3,213,028 settings after absorbing the constant into
+the ciphertext alphabet, 87,408 satisfy the bipartite cycle equations.
+Every remaining setting forces two distinct letters on the same side to
+share a rank. This extends the exclusion to two independent permutations
+and every positive carry interval. [Independent alphabets](notes/independent-wheels.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -280,5 +289,6 @@ python3 experiments/recurrence_key.py
 python3 experiments/wheels.py
 python3 experiments/wheel_obstructions.py
 python3 experiments/wheel_controls.py
+python3 experiments/independent_wheels.py
 python3 -m unittest discover -s experiments
 ```
