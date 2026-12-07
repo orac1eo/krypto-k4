@@ -47,6 +47,41 @@ This supports a portion of the transcription evidence, without eliminating
 the possibility that a later copy preserved an earlier error.
 [Photographic record](antipodes-collation.md)
 
+## Further results through Stage 64
+
+Six recovery controls drawn from the published K2 and K3 texts recover
+exactly with the column order and key withheld. Those texts were already
+public and are not an unseen evaluation set.
+[Published-text controls](kryptos-discovery-controls.md)
+
+For direct periodic addition with two arbitrary rank alphabets, the public
+letters permit exactly lengths 8, 13, 16, 19, 20, 23, 24 and 26 through 26.
+All other lengths have rank-collision certificates. This separates universal
+obstructions from exclusions caused by a keyword catalogue. Allowing a fixed
+shift after each primer cycle admits a five-entry primer; its shift sequence
+need not repeat after five positions. That distinction limits what can be
+inferred from short-period exclusions.
+[Arbitrary alphabets](arbitrary-periodic-alphabets.md)
+· [Progressive primers](progressive-periodic-alphabets.md)
+
+The fixed keyword catalogue leaves only lengths 24 and 26 in the ordinary
+periodic family. Every length-24 completion has been optimized exactly,
+without a coherent leading reading. Common-alphabet Beaufort has also been
+completed across its catalogue survivors, with the same qualitative result.
+The larger length-26 search has started under the certified reversal quotient
+and durable range plan. Its complete result is not yet available at this
+checkpoint; pilot coverage is not full-family coverage.
+[Length 24](period24-keyword-completion.md)
+· [Beaufort](common-beaufort.md)
+· [Full-search plan](period26-canonical-production.md)
+
+Six fresh literary passages recover exactly with both alphabets withheld
+inside frozen nested catalogues of 16, 64 and 128 labels. This checks more
+than completion with the true alphabets supplied, but still falls far short
+of the 77,744-label search. The true alphabets were selected from the smallest
+catalogue, and these six outcomes do not estimate a general recovery rate.
+[Unknown-alphabet controls](keyword-alphabet-discovery.md)
+
 ## What the results do not establish
 
 Large configuration counts overlap and must not be added into a percentage
@@ -64,12 +99,15 @@ separate sources of hypotheses rather than interchangeable evidence.
 
 ## Next allocation of effort
 
-Before another major route expansion, assess the current recovery procedure
-on separately declared controls drawn from published Kryptos plaintext,
-checking prior training and evaluation exposure. This tests a limitation of
-the literary controls without changing the score after seeing failures.
-Any subsequent search expansion should identify a specific untested
-construction, its source or rationale, exact computational scope and a
-positive control. Preserve all outcomes, including negative or ambiguous
-results, and require independent reproduction of any promising complete
-reading before using an external verifier.
+Finish and independently verify the ongoing finite length-26 search before
+expanding that catalogue further. Continue work on algebraic constraints
+and measured search costs in parallel. A cheaper bound must be proved safe
+and benchmarked against the existing evaluator before it changes a running
+search; any transition must retain the completed coverage and its provenance.
+
+The next architectural experiments should exploit a specific structural
+restriction, rather than add unconstrained alphabets or key parameters only
+to fit the clues. Preserve all outcomes and keep the language objective
+frozen. A promising complete reading still needs independent re-encryption,
+a defensible construction and scrutiny beyond its score before using an
+external verifier.

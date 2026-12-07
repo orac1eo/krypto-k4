@@ -565,6 +565,11 @@ Common-alphabet Beaufort fits the public observations only at key lengths 23 and
 Six new held-out passages are recovered in full with both alphabets and all key values withheld, using frozen nested catalogues of 16, 64 and 128 labels. Exact searches cover 20,010 compatible parents and 351,695,760 key labels, including a control admitting every candidate pair. The experiment measures recovery within these restricted catalogues; it does not establish discovery over the full catalogue or identify the K4 architecture.
 [Research record](keyword-alphabet-discovery.md)
 
+## Stage 64 and an exact boundary for progressive periodic primers
+
+A primer plus a fixed shift per cycle has 402 feasible and 274 certified impossible length/drift settings among 676 labels. Unit scaling reduces construction to 104 cases, with every expanded outcome checked directly. The minimum feasible primer has five entries; this is not a repeating period-five cipher. Arbitrary alphabet witnesses establish compatibility only, without a language search or claims about hidden K4 letters.
+[Research record](progressive-periodic-alphabets.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
