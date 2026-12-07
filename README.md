@@ -528,6 +528,11 @@ A six-worker pilot covers six disjoint ranges totaling 6,144 labels. Serial and 
 For two arbitrary fixed rank alphabets, exactly eight key lengths at most 26 fit the public observations: 8, 13, 16, 19, 20, 23, 24 and 26. Eighteen exclusions have directly checkable rank-collision certificates; the remaining lengths have complete constructive witnesses. Four new exclusions use only four observations each. A distinct-entry period-19 witness separates architectural feasibility from keyword-catalogue restrictions.
 [Research record](notes/arbitrary-periodic-alphabets.md)
 
+## Stage 61 — A certified reversal quotient and production plan
+
+Simultaneous alphabet reversal partitions all 265,330,418 period-26 labels into 132,665,209 exact two-label orbits. A dense representative index preserves original tie order. A 6,144-label pilot agrees with the original engine; six contiguous production ranges, 100,000-label checkpoints and an eight-hour execution deadline are frozen. The artifact records preparation and pilot coverage, not a completed full search.
+[Research record](notes/period26-canonical-production.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -639,5 +644,6 @@ python3 experiments/period26_bound.py
 python3 experiments/period26_shared_bound.py
 python3 experiments/period26_ranges.py
 python3 experiments/arbitrary_periodic_alphabets.py
+python3 experiments/period26_canonical.py prepare --directory /tmp/k4-stage61-plan
 python3 -m unittest discover -s experiments
 ```
