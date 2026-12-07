@@ -480,6 +480,11 @@ An explicit A-Z/KRYPTOS conversion between keyed layers creates permutation cons
 The unchanged permutation-constraint solver rejects all 599,296 settings across the full spiral catalogue. Disconnected components are counted exactly. An independent opposite-elimination audit agrees on 8,192 fixed sample settings; the complete outcome stream has a reproducible digest.
 [Research record](mixed-spiral-layers.md)
 
+## Stage 47 and unknown column order after a spiral
+
+Every eight-column order is tested after the fixed PK9-style spiral. The period-nine primary arm and four two-sided extensions yield no joint fits across 1,612,800 settings. A conditional control uniquely recovers the actual PK9 column order and full 144-letter plaintext.
+[Research record](keyed-spiral-periodic.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

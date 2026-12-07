@@ -1,0 +1,4887 @@
+{
+  "orders": 40320,
+  "summary_by_second_period": {
+    "1": {
+      "settings": 322560,
+      "training_fits": 0,
+      "joint_fits": 0
+    },
+    "4": {
+      "settings": 322560,
+      "training_fits": 9472,
+      "joint_fits": 0,
+      "with_holdout_predictions": 9472,
+      "marginal_conflicts": 9472,
+      "joint_only_conflicts": 0
+    },
+    "5": {
+      "settings": 322560,
+      "training_fits": 51752,
+      "joint_fits": 0,
+      "with_holdout_predictions": 51752,
+      "marginal_conflicts": 51752,
+      "joint_only_conflicts": 0
+    },
+    "6": {
+      "settings": 322560,
+      "training_fits": 27632,
+      "joint_fits": 0,
+      "with_holdout_predictions": 27632,
+      "marginal_conflicts": 27632,
+      "joint_only_conflicts": 0
+    },
+    "7": {
+      "settings": 322560,
+      "training_fits": 124592,
+      "joint_fits": 0,
+      "with_holdout_predictions": 124328,
+      "marginal_conflicts": 124231,
+      "joint_only_conflicts": 361
+    }
+  },
+  "outcome_sha256": "a65867328819910b972e077694fb3beef94ac23a29da47e7f2dad498b7f3db60",
+  "rank_counts": [
+    [
+      1,
+      9,
+      9,
+      9,
+      40320
+    ],
+    [
+      4,
+      12,
+      11,
+      11,
+      144
+    ],
+    [
+      4,
+      12,
+      11,
+      12,
+      13296
+    ],
+    [
+      4,
+      12,
+      12,
+      12,
+      26880
+    ],
+    [
+      5,
+      13,
+      9,
+      12,
+      68
+    ],
+    [
+      5,
+      13,
+      9,
+      13,
+      724
+    ],
+    [
+      5,
+      13,
+      10,
+      12,
+      224
+    ],
+    [
+      5,
+      13,
+      10,
+      13,
+      3928
+    ],
+    [
+      5,
+      13,
+      11,
+      12,
+      304
+    ],
+    [
+      5,
+      13,
+      11,
+      13,
+      10196
+    ],
+    [
+      5,
+      13,
+      12,
+      12,
+      184
+    ],
+    [
+      5,
+      13,
+      12,
+      13,
+      18928
+    ],
+    [
+      5,
+      13,
+      13,
+      13,
+      5764
+    ],
+    [
+      6,
+      14,
+      10,
+      13,
+      1248
+    ],
+    [
+      6,
+      14,
+      10,
+      14,
+      6144
+    ],
+    [
+      6,
+      14,
+      11,
+      12,
+      144
+    ],
+    [
+      6,
+      14,
+      11,
+      13,
+      7296
+    ],
+    [
+      6,
+      14,
+      11,
+      14,
+      10032
+    ],
+    [
+      6,
+      14,
+      12,
+      13,
+      2592
+    ],
+    [
+      6,
+      14,
+      12,
+      14,
+      10176
+    ],
+    [
+      6,
+      14,
+      13,
+      14,
+      2688
+    ],
+    [
+      7,
+      15,
+      10,
+      13,
+      2
+    ],
+    [
+      7,
+      15,
+      10,
+      14,
+      36
+    ],
+    [
+      7,
+      15,
+      10,
+      15,
+      198
+    ],
+    [
+      7,
+      15,
+      11,
+      13,
+      10
+    ],
+    [
+      7,
+      15,
+      11,
+      14,
+      400
+    ],
+    [
+      7,
+      15,
+      11,
+      15,
+      4484
+    ],
+    [
+      7,
+      15,
+      12,
+      13,
+      12
+    ],
+    [
+      7,
+      15,
+      12,
+      14,
+      1216
+    ],
+    [
+      7,
+      15,
+      12,
+      15,
+      18974
+    ],
+    [
+      7,
+      15,
+      13,
+      13,
+      2
+    ],
+    [
+      7,
+      15,
+      13,
+      14,
+      504
+    ],
+    [
+      7,
+      15,
+      13,
+      15,
+      14482
+    ]
+  ],
+  "survivors": [],
+  "certificate_examples": [
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 1,
+      "convention": 0,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            9,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 18,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 1,
+      "convention": 1,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            9,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 18,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 1,
+      "convention": 2,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            9,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 8,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 1,
+      "convention": 3,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            9,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 8,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 1,
+      "convention": 4,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            9,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 18,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 1,
+      "convention": 5,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            9,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 18,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 1,
+      "convention": 6,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            9,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 8,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 1,
+      "convention": 7,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            9,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 8,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 4,
+      "convention": 0,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            12,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 10,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 4,
+      "convention": 1,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            12,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 10,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 4,
+      "convention": 2,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            12,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 17,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 4,
+      "convention": 3,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            12,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 17,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 4,
+      "convention": 4,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            12,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 10,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 4,
+      "convention": 5,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            12,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 10,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 4,
+      "convention": 6,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            12,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 17,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 4,
+      "convention": 7,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            12,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 17,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 5,
+      "convention": 0,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 10,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 5,
+      "convention": 1,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 10,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 5,
+      "convention": 2,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 17,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 5,
+      "convention": 3,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 17,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 5,
+      "convention": 4,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 10,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 5,
+      "convention": 5,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 10,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 5,
+      "convention": 6,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 17,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 5,
+      "convention": 7,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 17,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 0,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 10,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 1,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 10,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 2,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 17,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 3,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 17,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 4,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 10,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 5,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 10,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 6,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 17,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 7,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 17,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 7,
+      "convention": 0,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "holdout_conflicts": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            -1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 12,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 7,
+      "convention": 1,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "holdout_conflicts": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            -1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 22,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 7,
+      "convention": 2,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "holdout_conflicts": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            -1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 21,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 7,
+      "convention": 3,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "holdout_conflicts": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            -1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 5,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 7,
+      "convention": 4,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "holdout_conflicts": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            -1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 5,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 7,
+      "convention": 5,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "holdout_conflicts": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            -1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 3,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 7,
+      "convention": 6,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "holdout_conflicts": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            -1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 14,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 7,
+      "convention": 7,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "holdout_conflicts": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            -1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 12,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        5,
+        7
+      ],
+      "second_period": 7,
+      "convention": 0,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 7,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        5,
+        7
+      ],
+      "second_period": 7,
+      "convention": 1,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 7,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        5,
+        7
+      ],
+      "second_period": 7,
+      "convention": 2,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 7,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        5,
+        7
+      ],
+      "second_period": 7,
+      "convention": 3,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 7,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        5,
+        7
+      ],
+      "second_period": 7,
+      "convention": 4,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 7,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        5,
+        7
+      ],
+      "second_period": 7,
+      "convention": 5,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 7,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        5,
+        7
+      ],
+      "second_period": 7,
+      "convention": 6,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 7,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        5,
+        7
+      ],
+      "second_period": 7,
+      "convention": 7,
+      "training_fits": false,
+      "joint_fits": false,
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            10,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 7,
+        "scope": "first fragment",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        5,
+        6
+      ],
+      "second_period": 5,
+      "convention": 0,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 2,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        5,
+        6
+      ],
+      "second_period": 5,
+      "convention": 1,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 8,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        5,
+        6
+      ],
+      "second_period": 5,
+      "convention": 2,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 1,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        5,
+        6
+      ],
+      "second_period": 5,
+      "convention": 3,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 7,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        5,
+        6
+      ],
+      "second_period": 5,
+      "convention": 4,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 25,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        5,
+        6
+      ],
+      "second_period": 5,
+      "convention": 5,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 11,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        5,
+        6
+      ],
+      "second_period": 5,
+      "convention": 6,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 24,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        5,
+        6
+      ],
+      "second_period": 5,
+      "convention": 7,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            10,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 10,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        3,
+        5,
+        7
+      ],
+      "second_period": 4,
+      "convention": 2,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            9,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 18,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        3,
+        5,
+        7
+      ],
+      "second_period": 4,
+      "convention": 3,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            9,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 24,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        3,
+        5,
+        7
+      ],
+      "second_period": 4,
+      "convention": 6,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            9,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 15,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        3,
+        5,
+        7
+      ],
+      "second_period": 4,
+      "convention": 7,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            9,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 1,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        6,
+        4,
+        7
+      ],
+      "second_period": 4,
+      "convention": 0,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            9,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 2,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        6,
+        4,
+        7
+      ],
+      "second_period": 4,
+      "convention": 1,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            9,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 8,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        6,
+        4,
+        7
+      ],
+      "second_period": 4,
+      "convention": 4,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            9,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 25,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        6,
+        4,
+        7
+      ],
+      "second_period": 4,
+      "convention": 5,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "holdout_conflicts": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            9,
+            -1
+          ],
+          [
+            13,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 11,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        1,
+        2,
+        3,
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 0,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "holdout_conflicts": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            -1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 23,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        1,
+        2,
+        3,
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 1,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "holdout_conflicts": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            -1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 21,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        1,
+        2,
+        3,
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 2,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "holdout_conflicts": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            -1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 23,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        1,
+        2,
+        3,
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 3,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "holdout_conflicts": [
+        67,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            -1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 21,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        1,
+        2,
+        3,
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 4,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "holdout_conflicts": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            -1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 22,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        1,
+        2,
+        3,
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 5,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "holdout_conflicts": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            -1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 22,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        1,
+        2,
+        3,
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 6,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "holdout_conflicts": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            -1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 22,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "order": [
+        1,
+        2,
+        3,
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      "second_period": 6,
+      "convention": 7,
+      "training_fits": true,
+      "joint_fits": false,
+      "predicted_holdout_positions": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "holdout_conflicts": [
+        67,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "contradiction": {
+        "weighted_edges": [
+          [
+            6,
+            -1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            -1
+          ]
+        ],
+        "nonzero_residue_mod26": 22,
+        "scope": "all clues",
+        "plaintext_positions": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ]
+      }
+    }
+  ],
+  "seconds": 140.62241853200067
+}
