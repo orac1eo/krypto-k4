@@ -393,6 +393,13 @@ objective; another remains below truth at a local optimum. The supplied
 schedule and observed ranks limit these results to conditional recovery.
 [Validation](lexical-validation.md)
 
+## Stage 30 and adjacent-word context
+
+The stationary bigram extension passes direct probability enumeration and
+normalization checks. Among 43 saved comparisons, two incorrect texts still
+score above truth. Search recovery under this new objective remains untested.
+[Model](bigram-lexical-model.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

@@ -1,0 +1,399 @@
+{
+  "escape_weight": 0.01,
+  "backoff_weight": 0.1,
+  "bigram_fixture_sha256": "1ad41e3bfdfe38f5cdf6c8639fe0dbd86ac22d13ccab52179f7b7d8f4624db50",
+  "source_sha256": {
+    "fourgram-recovery-readings.json": "8d0111f1880def201c2fa116219dda08a0f9f72c8a85b1f108f0f033d74d2762",
+    "lexical-validation.json": "01a07956f587413afa395f1ea53959ada52bbf16a8977dd3b2dd1de930dee28e",
+    "lexical-refinement.json": "9e132a8895ec9161c5bc84f7f624f319faf29dd52da4407966bdd2b0c66b8fc3"
+  },
+  "comparisons": [
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 0,
+      "arm": "true crib ranks",
+      "exact": true,
+      "truth": -158.97205930019732,
+      "candidate": -158.97205930019732,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 0,
+      "arm": "first packing",
+      "exact": false,
+      "truth": -158.97205930019732,
+      "candidate": -289.09051540131645,
+      "candidate_minus_truth": -130.11845610111914
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 1,
+      "arm": "true crib ranks",
+      "exact": false,
+      "truth": -182.09978898173839,
+      "candidate": -264.56726451813176,
+      "candidate_minus_truth": -82.46747553639338
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 1,
+      "arm": "first packing",
+      "exact": false,
+      "truth": -182.09978898173839,
+      "candidate": -312.0025260880772,
+      "candidate_minus_truth": -129.90273710633883
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 2,
+      "arm": "true crib ranks",
+      "exact": true,
+      "truth": -210.02471911292469,
+      "candidate": -210.02471911292469,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 2,
+      "arm": "first packing",
+      "exact": false,
+      "truth": -210.02471911292469,
+      "candidate": -325.87222316738547,
+      "candidate_minus_truth": -115.84750405446079
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 3,
+      "arm": "true crib ranks",
+      "exact": false,
+      "truth": -159.99360725015654,
+      "candidate": -168.13859606348686,
+      "candidate_minus_truth": -8.144988813330315
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 3,
+      "arm": "first packing",
+      "exact": false,
+      "truth": -159.99360725015654,
+      "candidate": -318.3778805441936,
+      "candidate_minus_truth": -158.38427329403706
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 4,
+      "arm": "true crib ranks",
+      "exact": false,
+      "truth": -181.80340943698567,
+      "candidate": -208.5743674217207,
+      "candidate_minus_truth": -26.77095798473502
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 4,
+      "arm": "first packing",
+      "exact": false,
+      "truth": -181.80340943698567,
+      "candidate": -306.567410366614,
+      "candidate_minus_truth": -124.76400092962834
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 5,
+      "arm": "true crib ranks",
+      "exact": true,
+      "truth": -179.14451482341397,
+      "candidate": -179.14451482341397,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 5,
+      "arm": "first packing",
+      "exact": false,
+      "truth": -179.14451482341397,
+      "candidate": -321.2436004236501,
+      "candidate_minus_truth": -142.09908560023612
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 6,
+      "arm": "true crib ranks",
+      "exact": false,
+      "truth": -164.43244830608197,
+      "candidate": -204.31149731121604,
+      "candidate_minus_truth": -39.87904900513408
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 6,
+      "arm": "first packing",
+      "exact": false,
+      "truth": -164.43244830608197,
+      "candidate": -270.2732822658803,
+      "candidate_minus_truth": -105.84083395979835
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 7,
+      "arm": "true crib ranks",
+      "exact": false,
+      "truth": -155.56232784458456,
+      "candidate": -168.97035897841081,
+      "candidate_minus_truth": -13.408031133826256
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 7,
+      "arm": "first packing",
+      "exact": false,
+      "truth": -155.56232784458456,
+      "candidate": -294.97027512206006,
+      "candidate_minus_truth": -139.4079472774755
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 8,
+      "arm": "true crib ranks",
+      "exact": false,
+      "truth": -201.06807914883566,
+      "candidate": -283.8725837511401,
+      "candidate_minus_truth": -82.80450460230443
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 8,
+      "arm": "first packing",
+      "exact": false,
+      "truth": -201.06807914883566,
+      "candidate": -321.13076867948195,
+      "candidate_minus_truth": -120.06268953064628
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 9,
+      "arm": "true crib ranks",
+      "exact": true,
+      "truth": -156.78076524471686,
+      "candidate": -156.78076524471686,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 9,
+      "arm": "first packing",
+      "exact": false,
+      "truth": -156.78076524471686,
+      "candidate": -307.39453356289124,
+      "candidate_minus_truth": -150.61376831817438
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 10,
+      "arm": "true crib ranks",
+      "exact": false,
+      "truth": -181.8849750219583,
+      "candidate": -204.47448542927975,
+      "candidate_minus_truth": -22.589510407321455
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 10,
+      "arm": "first packing",
+      "exact": false,
+      "truth": -181.8849750219583,
+      "candidate": -314.3826710915929,
+      "candidate_minus_truth": -132.4976960696346
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 11,
+      "arm": "true crib ranks",
+      "exact": true,
+      "truth": -169.48468872192134,
+      "candidate": -169.48468872192134,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "fourgram-recovery-readings.json",
+      "trial": 11,
+      "arm": "first packing",
+      "exact": false,
+      "truth": -169.48468872192134,
+      "candidate": -332.889497960401,
+      "candidate_minus_truth": -163.40480923847966
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 0,
+      "arm": "native",
+      "exact": false,
+      "truth": -137.96168919853602,
+      "candidate": -162.32545793260016,
+      "candidate_minus_truth": -24.363768734064138
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 0,
+      "arm": "refined",
+      "exact": true,
+      "truth": -137.96168919853602,
+      "candidate": -137.96168919853602,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 1,
+      "arm": "native",
+      "exact": true,
+      "truth": -145.9066992142128,
+      "candidate": -145.9066992142128,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 1,
+      "arm": "refined",
+      "exact": true,
+      "truth": -145.9066992142128,
+      "candidate": -145.9066992142128,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 2,
+      "arm": "native",
+      "exact": true,
+      "truth": -185.78154839062682,
+      "candidate": -185.78154839062682,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 2,
+      "arm": "refined",
+      "exact": true,
+      "truth": -185.78154839062682,
+      "candidate": -185.78154839062682,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 3,
+      "arm": "native",
+      "exact": true,
+      "truth": -141.0506870480773,
+      "candidate": -141.0506870480773,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 3,
+      "arm": "refined",
+      "exact": true,
+      "truth": -141.0506870480773,
+      "candidate": -141.0506870480773,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 4,
+      "arm": "native",
+      "exact": true,
+      "truth": -116.67024448515542,
+      "candidate": -116.67024448515542,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 4,
+      "arm": "refined",
+      "exact": true,
+      "truth": -116.67024448515542,
+      "candidate": -116.67024448515542,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 5,
+      "arm": "native",
+      "exact": true,
+      "truth": -174.07920917402427,
+      "candidate": -174.07920917402427,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 5,
+      "arm": "refined",
+      "exact": true,
+      "truth": -174.07920917402427,
+      "candidate": -174.07920917402427,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 6,
+      "arm": "native",
+      "exact": true,
+      "truth": -165.00596230922278,
+      "candidate": -165.00596230922278,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 6,
+      "arm": "refined",
+      "exact": true,
+      "truth": -165.00596230922278,
+      "candidate": -165.00596230922278,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 7,
+      "arm": "native",
+      "exact": false,
+      "truth": -223.6953246159455,
+      "candidate": -228.4872046015016,
+      "candidate_minus_truth": -4.791879985556079
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 7,
+      "arm": "refined",
+      "exact": false,
+      "truth": -223.6953246159455,
+      "candidate": -221.75673131860344,
+      "candidate_minus_truth": 1.9385932973420665
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 8,
+      "arm": "native",
+      "exact": false,
+      "truth": -209.92297815022542,
+      "candidate": -261.6070281926219,
+      "candidate_minus_truth": -51.68405004239648
+    },
+    {
+      "source": "lexical-validation.json",
+      "trial": 8,
+      "arm": "refined",
+      "exact": false,
+      "truth": -209.92297815022542,
+      "candidate": -256.78896933925705,
+      "candidate_minus_truth": -46.86599118903163
+    },
+    {
+      "source": "lexical-refinement.json",
+      "trial": 10,
+      "arm": "refined",
+      "exact": false,
+      "truth": -181.8849750219583,
+      "candidate": -181.88494546856987,
+      "candidate_minus_truth": 2.9553388429803817e-05
+    }
+  ]
+}

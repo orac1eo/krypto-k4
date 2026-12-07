@@ -371,6 +371,13 @@ and observed ranks supplied. Lexical refinement recovers seven completely,
 while separating one scoring failure from one optimization failure.
 [Validation and limitations](notes/lexical-validation.md)
 
+## Stage 30 — adjacent-word probabilities
+
+A stationary word-bigram model sums all segmentations and incomplete edge
+words. Independent enumeration checks its probabilities. Retrospective
+comparisons reduce two wrong-text margins without reversing them.
+[Model and diagnostics](notes/bigram-lexical-model.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -450,5 +457,6 @@ python3 experiments/lexical_neighbors.py
 python3 experiments/lexical_refinement.py
 python3 experiments/lexical_precision.py
 python3 experiments/lexical_validation.py
+python3 experiments/bigram_lexical_model.py
 python3 -m unittest discover -s experiments
 ```
