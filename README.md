@@ -573,6 +573,11 @@ One shared-input native process completes all 468 length/drift settings for prim
 A pinned-source audit of two public repositories distinguishes their large single-variable dictionary scans from independent keyword-alphabet pairs. Their retained compatible settings are not inconsistency proofs. Sixteen source-file hashes, the exact role restrictions and a re-encrypted scope witness support the comparison; no external search code was executed.
 [Research record](notes/public-search-scope.md)
 
+## Stage 70 — Exact completion of all short progressive catalogue survivors
+
+All 7,188 complete keys from the length-17 and length-18 census survivors are enumerated without alias reduction. Independent verification covers every parent, key, full reading, re-encryption and frozen fourgram score. The 3,594 distinct readings each have a reversal mate; the highest-scoring reading remains incoherent. This completes the finite short-primer search, without establishing the intended K4 architecture.
+[Research record](notes/progressive-completions.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -692,5 +697,6 @@ python3 experiments/period26_unary_bound.py
 python3 experiments/period26_tail.py pilot --directory /tmp/k4-stage66-new-pilot
 python3 experiments/progressive_catalogue.py
 python3 experiments/progressive_catalogue_batch.py
+python3 experiments/progressive_completions.py
 python3 -m unittest discover -s experiments
 ```

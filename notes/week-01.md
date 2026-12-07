@@ -595,6 +595,11 @@ One shared-input native process completes all 468 length/drift settings for prim
 A pinned-source audit of two public repositories distinguishes their large single-variable dictionary scans from independent keyword-alphabet pairs. Their retained compatible settings are not inconsistency proofs. Sixteen source-file hashes, the exact role restrictions and a re-encrypted scope witness support the comparison; no external search code was executed.
 [Research record](public-search-scope.md)
 
+## Stage 70 and exact completion of all short progressive catalogue survivors
+
+All 7,188 complete keys from the length-17 and length-18 census survivors are enumerated without alias reduction. Independent verification covers every parent, key, full reading, re-encryption and frozen fourgram score. The 3,594 distinct readings each have a reversal mate; the highest-scoring reading remains incoherent. This completes the finite short-primer search, without establishing the intended K4 architecture.
+[Research record](progressive-completions.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
