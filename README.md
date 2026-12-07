@@ -328,6 +328,15 @@ This is a retrospective diagnostic. Independent finite-token enumeration
 and normalization tests verify the probability calculation.
 [Model and mathematical controls](notes/lexical-model.md)
 
+## Stage 25 — Does a larger budget retain the true reading?
+
+Every placement in two development plants receives ten times the native
+budget. One recovers completely. The other reaches 71/73 hidden letters,
+but its fourgram winner still beats truth by interchanging two letters.
+Lexical scoring prefers truth, yet truth is absent from the candidate set containing one winner
+per placement. Candidate retention limits what reranking can
+recover. [Budget and retention experiment](notes/native-placement-deeper.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -401,5 +410,6 @@ python3 experiments/placement_search.py
 python3 experiments/placement_recovery.py
 python3 experiments/native_placement_recovery.py
 python3 experiments/lexical_model.py
+python3 experiments/native_placement_deeper.py
 python3 -m unittest discover -s experiments
 ```

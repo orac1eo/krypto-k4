@@ -352,6 +352,14 @@ must optimize or search under this objective, because rescoring a fixed
 candidate set can conceal new ranking errors.
 [Model](lexical-model.md)
 
+## Stage 25 and retained candidates
+
+A tenfold native budget recovers one development plant and reaches 71/73
+hidden letters on the other. The second true text is absent from all
+returned placement winners, although lexical scoring would prefer it.
+Neighbor expansion can test candidates discarded by the fourgram objective.
+[Full retained set](native-placement-deeper.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
