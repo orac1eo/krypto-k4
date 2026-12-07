@@ -530,6 +530,11 @@ All 576 period-24 alphabet pairs receive exact optima under the frozen fourgram 
 Positions 28 and 66 both map R to P, forcing equal shifts in distinct period-26 slots. This excludes every full permutation key under any two fixed alphabets without enumerating catalogue pairs. General periodic keys remain unaffected.
 [Research record](permutation-periodic-key.md)
 
+## Stage 57 and admissible bounds for a period-26 pilot
+
+A frozen 100,000-pair prefix pilot prunes only 256 parents with independent-window bounds. The remaining parents are completed exactly, but the full period-26 family is not searched. Measured cost motivates stronger bounds and broader fixed sampling before expansion.
+[Research record](period26-bound-pilot.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
