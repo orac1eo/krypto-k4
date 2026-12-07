@@ -540,6 +540,11 @@ A frozen 100,000-pair prefix pilot prunes only 256 parents with independent-wind
 A fixed sample of 1,072 alphabet pairs tests a bound that preserves shared key variables. Against the same verified incumbent, it prunes 1,045 pairs versus two for independent windows. Every sampled optimum is checked by the separate exact engine. The sample produces no better reading; full-census coverage and parallel throughput remain unmeasured.
 [Research record](period26-shared-bound.md)
 
+## Stage 59 and checkpointed parallel ranges for period-26 completion
+
+A six-worker pilot covers six disjoint ranges totaling 6,144 labels. Serial and parallel decisions agree: 6,005 labels are pruned and 139 completed exactly. Atomic checkpoints, verified resume, range coverage and global tie handling pass independent checks. Measured speedup is 3.34 times; no full-family scan was launched.
+[Research record](period26-range-pilot.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

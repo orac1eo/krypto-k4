@@ -1,0 +1,146 @@
+{
+  "scope": "six fixed disjoint 1024-label ranges; no full-family scan",
+  "ranges": [
+    [
+      0,
+      1024
+    ],
+    [
+      53065878,
+      53066902
+    ],
+    [
+      106131757,
+      106132781
+    ],
+    [
+      159197636,
+      159198660
+    ],
+    [
+      212263515,
+      212264539
+    ],
+    [
+      265329394,
+      265330418
+    ]
+  ],
+  "manifest": {
+    "version": 1,
+    "input_sha256": "b27222dc56838cd54600f2347a31cd6651dd646ae75c8edc17c5fef75c52089c",
+    "total_pairs": 265330418,
+    "seed": {
+      "ordinal": 26221,
+      "plaintext_id": 7760,
+      "ciphertext_id": 12286,
+      "assignment_index": 5636,
+      "score": -238603
+    },
+    "source_hashes": {
+      "period26_ranges.py": "9304a5b3c6c49a0edf16ec9e084d8b5ae2f3cde6c37535a13e40511a9904ad36",
+      "period26_ranges.cpp": "c6c07b8018a1a9c2696ead0fb1928c34baf05638a15625f54daf9ff379c7c1ff",
+      "period26_bound.py": "a7008994c1b1d0be30ac396ea582804d0035e60c14a5c626618cca4e2aa0aa14",
+      "period26_shared_bound.py": "3b01130e164f4b9987b39d71f7d8eee40070b4e3af456f2c7ab2204130df610d",
+      "period24_keyword_completion.py": "dcb692777f20a631e363716e0cce07c4dec5f26d8a88d03285a3222980b9c9ca",
+      "english_model.py": "aaef6cfdb899a088b0cafb563bbfe4247b3288f7a7f4cd7d12fb6f590ae70671",
+      "fourgram_model.py": "6d738e2dc95c354724c04ca4d7dd7dd3e84d0198dc030d2bb8d0d2dc1106681b",
+      "keyword_wheels.py": "1cbe125e5a93ed851e6c68ab0859bbdf5b1e4244079658e7cf0b2a3bdc02a657",
+      "periodic_keyword_alphabets.py": "cf57d4cc0c4fa8d05f5b1b4724cab17cf13c6b8c9e7115f0e40af6403ca8ee99",
+      "periods.py": "3e3890d55060ccc4d7bb24ddd0c9e214427dc50a8fc8870917bc8cae9bb00b7c"
+    },
+    "catalogue_sha256": "6f00feb6bd5908273bb4aec382f23dc783527bb21c622eb5100da6fe783199ca",
+    "data_hashes": {
+      "periodic-keyword-alphabets.json": "6647a7167bfea2658290b16308813a9c3fa487b68f2f82e28a44a6dd7325c1be",
+      "k4.json": "b97e7188936ee2b3725923dc59cf971b2976161b117a9c9f52709542e6ee8263",
+      "english-words.json": "01070124c94bd7d8c6c0a40ddd40cdc0ec8e0863435e0a4bb3aeb2b305357cba",
+      "english-fourgrams.txt": "7f27b05252b50f8dc0a701ab887a462c8ab0e553916d4877cb3430d4900faf31",
+      "period26-bound-pilot.json": "027a97892006545e4bad58529b3aa6a9a52e1c23f439a3c306e5901baa961f29"
+    }
+  },
+  "runs": {
+    "serial": {
+      "visited": 6144,
+      "old_pruned": 14,
+      "shared_pruned": 5991,
+      "completed": 139,
+      "shared_lookups": 67895880,
+      "exact_lookups": 20332364,
+      "best": {
+        "ordinal": 26221,
+        "plaintext_id": 7760,
+        "ciphertext_id": 12286,
+        "assignment_index": 5636,
+        "score": -238603
+      },
+      "scan_seconds": 1.235291455,
+      "native_seconds": 2.3837660290000002,
+      "chunks": 12,
+      "wall_seconds": 2.7359753950004233
+    },
+    "parallel": {
+      "visited": 6144,
+      "old_pruned": 14,
+      "shared_pruned": 5991,
+      "completed": 139,
+      "shared_lookups": 67895880,
+      "exact_lookups": 20332364,
+      "best": {
+        "ordinal": 26221,
+        "plaintext_id": 7760,
+        "ciphertext_id": 12286,
+        "assignment_index": 5636,
+        "score": -238603
+      },
+      "scan_seconds": 2.263240491,
+      "native_seconds": 4.145759371,
+      "chunks": 12,
+      "wall_seconds": 0.8203475849986717
+    }
+  },
+  "verified_best": {
+    "ordinal": 26221,
+    "plaintext_id": 7760,
+    "ciphertext_id": 12286,
+    "assignment_index": 5636,
+    "score": -238603,
+    "reading": "JTPBAHVPTSOSAYKSGUKCBEASTNORTHEASTOBEILYFOURPRRZYHNJDVWSJJUZDUMBERLINCLOCKYMXEPNCFHMBFVGVRSJADDEW",
+    "key": [
+      19,
+      5,
+      24,
+      5,
+      12,
+      21,
+      2,
+      3,
+      8,
+      8,
+      20,
+      19,
+      3,
+      5,
+      5,
+      19,
+      15,
+      8,
+      8,
+      2,
+      23,
+      0,
+      18,
+      23,
+      15,
+      1
+    ],
+    "plain_alphabet": "BOREKYPTSACDFGHIJLMNQUVWXZ",
+    "cipher_alphabet": "CLIFKRYPTOSABDEGHJMNQUVWXZ"
+  },
+  "input_bytes": 5749650,
+  "checkpoint_bytes": 40143,
+  "executable_bytes": 41056,
+  "measured_parallel_speedup": 3.335141646092435,
+  "parallel_pair_rate": 7489.508243033285,
+  "same_rate_full_seconds": 35426.947856931656,
+  "seconds": 5.052814746999502
+}
