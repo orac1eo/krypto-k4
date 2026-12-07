@@ -343,6 +343,15 @@ planted all-placement runs recover one full message and retain the other
 true placement near the top, exposing its remaining within-placement
 optimization gap. [Native implementation](native-wheel-search.md)
 
+## Stage 24 and lexical likelihood
+
+A fixed stationary word model accounts for every segmentation and for
+observations beginning or ending inside a word. All nineteen saved wrong
+readings score below truth in the retrospective diagnostic. The next check
+must optimize or search under this objective, because rescoring a fixed
+candidate set can conceal new ranking errors.
+[Model](lexical-model.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

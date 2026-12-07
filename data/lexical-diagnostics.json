@@ -1,0 +1,306 @@
+{
+  "model": "stationary unigram word renewal",
+  "escape_weight": 0.01,
+  "word_fixture_sha256": "01070124c94bd7d8c6c0a40ddd40cdc0ec8e0863435e0a4bb3aeb2b305357cba",
+  "comparison_source": "data/fourgram-recovery-readings.json",
+  "comparisons": [
+    {
+      "trial": 0,
+      "sample": "carroll-alice@13443",
+      "arm": "true crib ranks",
+      "exact": true,
+      "fourgram_wrong_above_truth": false,
+      "truth": -168.86742176991487,
+      "candidate": -168.86742176991487,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "trial": 0,
+      "sample": "carroll-alice@13443",
+      "arm": "first packing",
+      "exact": false,
+      "fourgram_wrong_above_truth": false,
+      "truth": -168.86742176991487,
+      "candidate": -285.19077896142886,
+      "candidate_minus_truth": -116.32335719151399
+    },
+    {
+      "trial": 1,
+      "sample": "carroll-alice@40329",
+      "arm": "true crib ranks",
+      "exact": false,
+      "fourgram_wrong_above_truth": false,
+      "truth": -189.75841940703262,
+      "candidate": -257.6392417007201,
+      "candidate_minus_truth": -67.88082229368749
+    },
+    {
+      "trial": 1,
+      "sample": "carroll-alice@40329",
+      "arm": "first packing",
+      "exact": false,
+      "fourgram_wrong_above_truth": false,
+      "truth": -189.75841940703262,
+      "candidate": -305.43388410061823,
+      "candidate_minus_truth": -115.67546469358561
+    },
+    {
+      "trial": 2,
+      "sample": "carroll-alice@67216",
+      "arm": "true crib ranks",
+      "exact": true,
+      "fourgram_wrong_above_truth": false,
+      "truth": -202.10974639904836,
+      "candidate": -202.10974639904836,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "trial": 2,
+      "sample": "carroll-alice@67216",
+      "arm": "first packing",
+      "exact": false,
+      "fourgram_wrong_above_truth": false,
+      "truth": -202.10974639904836,
+      "candidate": -324.9965961284724,
+      "candidate_minus_truth": -122.88684972942403
+    },
+    {
+      "trial": 3,
+      "sample": "carroll-alice@94102",
+      "arm": "true crib ranks",
+      "exact": false,
+      "fourgram_wrong_above_truth": true,
+      "truth": -171.535713501694,
+      "candidate": -181.92905696318493,
+      "candidate_minus_truth": -10.393343461490929
+    },
+    {
+      "trial": 3,
+      "sample": "carroll-alice@94102",
+      "arm": "first packing",
+      "exact": false,
+      "fourgram_wrong_above_truth": false,
+      "truth": -171.535713501694,
+      "candidate": -311.0888446589282,
+      "candidate_minus_truth": -139.55313115723422
+    },
+    {
+      "trial": 4,
+      "sample": "edgeworth-parents@86675",
+      "arm": "true crib ranks",
+      "exact": false,
+      "fourgram_wrong_above_truth": true,
+      "truth": -184.9923622826501,
+      "candidate": -219.57684991234842,
+      "candidate_minus_truth": -34.584487629698316
+    },
+    {
+      "trial": 4,
+      "sample": "edgeworth-parents@86675",
+      "arm": "first packing",
+      "exact": false,
+      "fourgram_wrong_above_truth": false,
+      "truth": -184.9923622826501,
+      "candidate": -308.3941257494404,
+      "candidate_minus_truth": -123.40176346679027
+    },
+    {
+      "trial": 5,
+      "sample": "edgeworth-parents@260025",
+      "arm": "true crib ranks",
+      "exact": true,
+      "fourgram_wrong_above_truth": false,
+      "truth": -161.99611947720078,
+      "candidate": -161.99611947720078,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "trial": 5,
+      "sample": "edgeworth-parents@260025",
+      "arm": "first packing",
+      "exact": false,
+      "fourgram_wrong_above_truth": false,
+      "truth": -161.99611947720078,
+      "candidate": -323.72883107638603,
+      "candidate_minus_truth": -161.73271159918525
+    },
+    {
+      "trial": 6,
+      "sample": "edgeworth-parents@433375",
+      "arm": "true crib ranks",
+      "exact": false,
+      "fourgram_wrong_above_truth": false,
+      "truth": -163.39990863146306,
+      "candidate": -198.94081060748888,
+      "candidate_minus_truth": -35.54090197602582
+    },
+    {
+      "trial": 6,
+      "sample": "edgeworth-parents@433375",
+      "arm": "first packing",
+      "exact": false,
+      "fourgram_wrong_above_truth": false,
+      "truth": -163.39990863146306,
+      "candidate": -263.76114126390354,
+      "candidate_minus_truth": -100.36123263244048
+    },
+    {
+      "trial": 7,
+      "sample": "edgeworth-parents@606725",
+      "arm": "true crib ranks",
+      "exact": false,
+      "fourgram_wrong_above_truth": true,
+      "truth": -166.00977775539312,
+      "candidate": -178.52115743049404,
+      "candidate_minus_truth": -12.511379675100926
+    },
+    {
+      "trial": 7,
+      "sample": "edgeworth-parents@606725",
+      "arm": "first packing",
+      "exact": false,
+      "fourgram_wrong_above_truth": false,
+      "truth": -166.00977775539312,
+      "candidate": -295.7295733262915,
+      "candidate_minus_truth": -129.71979557089836
+    },
+    {
+      "trial": 8,
+      "sample": "whitman-leaves@67771",
+      "arm": "true crib ranks",
+      "exact": false,
+      "fourgram_wrong_above_truth": false,
+      "truth": -183.20389634577097,
+      "candidate": -267.57023666382577,
+      "candidate_minus_truth": -84.3663403180548
+    },
+    {
+      "trial": 8,
+      "sample": "whitman-leaves@67771",
+      "arm": "first packing",
+      "exact": false,
+      "fourgram_wrong_above_truth": false,
+      "truth": -183.20389634577097,
+      "candidate": -315.33972030822025,
+      "candidate_minus_truth": -132.13582396244928
+    },
+    {
+      "trial": 9,
+      "sample": "whitman-leaves@203313",
+      "arm": "true crib ranks",
+      "exact": true,
+      "fourgram_wrong_above_truth": false,
+      "truth": -151.55084051626756,
+      "candidate": -151.55084051626756,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "trial": 9,
+      "sample": "whitman-leaves@203313",
+      "arm": "first packing",
+      "exact": false,
+      "fourgram_wrong_above_truth": false,
+      "truth": -151.55084051626756,
+      "candidate": -299.95682711825623,
+      "candidate_minus_truth": -148.40598660198867
+    },
+    {
+      "trial": 10,
+      "sample": "whitman-leaves@338855",
+      "arm": "true crib ranks",
+      "exact": false,
+      "fourgram_wrong_above_truth": true,
+      "truth": -183.7161667428943,
+      "candidate": -206.88567638185364,
+      "candidate_minus_truth": -23.16950963895934
+    },
+    {
+      "trial": 10,
+      "sample": "whitman-leaves@338855",
+      "arm": "first packing",
+      "exact": false,
+      "fourgram_wrong_above_truth": false,
+      "truth": -183.7161667428943,
+      "candidate": -316.74495784175264,
+      "candidate_minus_truth": -133.02879109885833
+    },
+    {
+      "trial": 11,
+      "sample": "whitman-leaves@474397",
+      "arm": "true crib ranks",
+      "exact": true,
+      "fourgram_wrong_above_truth": false,
+      "truth": -170.8507845108526,
+      "candidate": -170.8507845108526,
+      "candidate_minus_truth": 0.0
+    },
+    {
+      "trial": 11,
+      "sample": "whitman-leaves@474397",
+      "arm": "first packing",
+      "exact": false,
+      "fourgram_wrong_above_truth": false,
+      "truth": -170.8507845108526,
+      "candidate": -330.4666971524683,
+      "candidate_minus_truth": -159.61591264161572
+    }
+  ],
+  "corruption_controls": [
+    {
+      "sample": "edgeworth-parents@86675",
+      "changed_position": 90,
+      "truth": -184.9923622826501,
+      "one_change": -200.9089014331278,
+      "hidden_shuffle": -317.50943725108914
+    },
+    {
+      "sample": "edgeworth-parents@260025",
+      "changed_position": 61,
+      "truth": -161.99611947720078,
+      "one_change": -175.33454883232523,
+      "hidden_shuffle": -329.216356212003
+    },
+    {
+      "sample": "edgeworth-parents@433375",
+      "changed_position": 84,
+      "truth": -163.39990863146306,
+      "one_change": -175.13891916168686,
+      "hidden_shuffle": -310.0618951819272
+    },
+    {
+      "sample": "edgeworth-parents@606725",
+      "changed_position": 88,
+      "truth": -166.00977775539312,
+      "one_change": -166.26109112850583,
+      "hidden_shuffle": -310.7893489724574
+    },
+    {
+      "sample": "whitman-leaves@67771",
+      "changed_position": 76,
+      "truth": -183.20389634577097,
+      "one_change": -208.41350725211882,
+      "hidden_shuffle": -325.54971040197296
+    },
+    {
+      "sample": "whitman-leaves@203313",
+      "changed_position": 4,
+      "truth": -151.55084051626756,
+      "one_change": -165.87810497409023,
+      "hidden_shuffle": -326.9228859606966
+    },
+    {
+      "sample": "whitman-leaves@338855",
+      "changed_position": 51,
+      "truth": -183.7161667428943,
+      "one_change": -209.82707685393189,
+      "hidden_shuffle": -316.9277857323612
+    },
+    {
+      "sample": "whitman-leaves@474397",
+      "changed_position": 35,
+      "truth": -170.8507845108526,
+      "one_change": -174.76891936845885,
+      "hidden_shuffle": -319.5378334821281
+    }
+  ]
+}

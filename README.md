@@ -318,6 +318,16 @@ placement a full budget recovers the first plant and ranks the second
 plant's true placement second, with recovery still incomplete.
 [Kernel and timing](notes/native-wheel-search.md) · [Full-budget controls](notes/native-placement-recovery.md)
 
+## Stage 24 — Can lexical context rank the saved errors correctly?
+
+A stationary word model sums unknown segmentations and censored boundary
+words, with a fixed geometric escape distribution for unseen spellings.
+Trained on the same independent books, it ranks all nineteen incorrect
+saved fourgram readings below their truths, with five exact readings tied.
+This is a retrospective diagnostic. Independent finite-token enumeration
+and normalization tests verify the probability calculation.
+[Model and mathematical controls](notes/lexical-model.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -390,5 +400,6 @@ python3 experiments/k4_component_connectivity.py
 python3 experiments/placement_search.py
 python3 experiments/placement_recovery.py
 python3 experiments/native_placement_recovery.py
+python3 experiments/lexical_model.py
 python3 -m unittest discover -s experiments
 ```
