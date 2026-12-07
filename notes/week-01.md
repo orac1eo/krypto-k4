@@ -555,6 +555,11 @@ For two arbitrary fixed rank alphabets, exactly eight key lengths at most 26 fit
 Simultaneous alphabet reversal partitions all 265,330,418 period-26 labels into 132,665,209 exact two-label orbits. A dense representative index preserves original tie order. A 6,144-label pilot agrees with the original engine; six contiguous production ranges, 100,000-label checkpoints and an eight-hour execution deadline are frozen. The artifact records preparation and pilot coverage, not a completed full search.
 [Research record](period26-canonical-production.md)
 
+## Stage 62 and an exact common-alphabet beaufort boundary and completion
+
+Common-alphabet Beaufort fits the public observations only at key lengths 23 and 26 through 26. The frozen keyword catalogue has no length-23 survivors and 1,270 length-26 alphabet labels. Exact optimization covers all 22,321,520 numerical key completions; the highest-scoring reading is incoherent. Certificates, constructive witnesses and every catalogue optimum are retained.
+[Research record](common-beaufort.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
