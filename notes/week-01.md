@@ -575,6 +575,11 @@ A primer plus a fixed shift per cycle has 402 feasible and 274 certified impossi
 Three fixed unary relaxations provide another safe bound on all 1,072 Stage 58 sample parents. Paired complete-cascade benchmarks measure a 1.20-fold scan speedup under the original seed and 5.98-fold under a stronger verified seed, with separate process timings and scope limits. Literal positive and signed-weight controls pass. The ongoing production run is unchanged; any future handoff must preserve old prefixes and seed provenance.
 [Research record](period26-unary-bound.md)
 
+## Stage 66 and preserving old prefixes when changing the bound engine
+
+A separate controller preserves byte-identical Stage 61 prefixes and assigns only their remaining tails to the audited unary-bound engine. The bounded pilot covers 192 old labels plus 576 new labels, with independent engine agreement. Snapshot locks, immutable provenance, global seed verification and exact union checks are validated. No production interruption or full-coverage claim is part of the pilot artifact.
+[Research record](period26-tail-handoff.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

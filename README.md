@@ -553,6 +553,11 @@ A primer plus a fixed shift per cycle has 402 feasible and 274 certified impossi
 Three fixed unary relaxations provide another safe bound on all 1,072 Stage 58 sample parents. Paired complete-cascade benchmarks measure a 1.20-fold scan speedup under the original seed and 5.98-fold under a stronger verified seed, with separate process timings and scope limits. Literal positive and signed-weight controls pass. The ongoing production run is unchanged; any future handoff must preserve old prefixes and seed provenance.
 [Research record](notes/period26-unary-bound.md)
 
+## Stage 66 — Preserving old prefixes when changing the bound engine
+
+A separate controller preserves byte-identical Stage 61 prefixes and assigns only their remaining tails to the audited unary-bound engine. The bounded pilot covers 192 old labels plus 576 new labels, with independent engine agreement. Snapshot locks, immutable provenance, global seed verification and exact union checks are validated. No production interruption or full-coverage claim is part of the pilot artifact.
+[Research record](notes/period26-tail-handoff.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -669,5 +674,6 @@ python3 experiments/common_beaufort.py
 python3 experiments/keyword_alphabet_discovery.py
 python3 experiments/progressive_periodic_alphabets.py
 python3 experiments/period26_unary_bound.py
+python3 experiments/period26_tail.py pilot --directory /tmp/k4-stage66-new-pilot
 python3 -m unittest discover -s experiments
 ```

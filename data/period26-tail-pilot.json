@@ -1,0 +1,1422 @@
+{
+  "scope": "six fixed 128-label ranges; 32-label old prefixes plus new unary tails; no production handoff",
+  "snapshot": {
+    "version": 66,
+    "kind": "pilot",
+    "file_sha256": {
+      "old-run-plan.json": "eabdebd1600843e6e6bf6deb71046f75040ff2a4f654de30dcc518e2646001d1",
+      "canonical-input.txt": "10355c7a2d8060aa2b6c4cb1920c95d331b92546b0133779d41436474e484396",
+      "prefixes/range-0.json": "2d9904d99915b6b24328279be9bcb6cc2b568a843760573699d1cf804d90583f",
+      "prefixes/range-1.json": "a47a76d95e282f495919e76d492a7fe9ddd96e001b55aa0ac8f7ee98c722783b",
+      "prefixes/range-2.json": "e226cbc6253d11495b6cf33ffe6bdbe295fcd6f4e33eaa1e2484f9276b9b0490",
+      "prefixes/range-3.json": "5ca0a5e0ae11eab04f6ba95aa634172ae9f725bbd9a20ce808385231c8360742",
+      "prefixes/range-4.json": "95bc72eb43b9dc10cc7ecda53c7308fa9b4c68c0d2d2a38929e0aa6728b15196",
+      "prefixes/range-5.json": "30e080d50aba545ad4cac72bc9f943677f01e945efa1a43d4d223b2f43c7926b"
+    },
+    "old_manifest": {
+      "version": 61,
+      "input_sha256": "10355c7a2d8060aa2b6c4cb1920c95d331b92546b0133779d41436474e484396",
+      "total_pairs": 132665209,
+      "seed": {
+        "ordinal": 26221,
+        "plaintext_id": 7760,
+        "ciphertext_id": 12286,
+        "assignment_index": 5636,
+        "score": -238603
+      },
+      "source_hashes": {
+        "period26_ranges.py": "9304a5b3c6c49a0edf16ec9e084d8b5ae2f3cde6c37535a13e40511a9904ad36",
+        "period26_ranges.cpp": "c6c07b8018a1a9c2696ead0fb1928c34baf05638a15625f54daf9ff379c7c1ff",
+        "period26_bound.py": "a7008994c1b1d0be30ac396ea582804d0035e60c14a5c626618cca4e2aa0aa14",
+        "period26_shared_bound.py": "3b01130e164f4b9987b39d71f7d8eee40070b4e3af456f2c7ab2204130df610d",
+        "period24_keyword_completion.py": "dcb692777f20a631e363716e0cce07c4dec5f26d8a88d03285a3222980b9c9ca",
+        "english_model.py": "aaef6cfdb899a088b0cafb563bbfe4247b3288f7a7f4cd7d12fb6f590ae70671",
+        "fourgram_model.py": "6d738e2dc95c354724c04ca4d7dd7dd3e84d0198dc030d2bb8d0d2dc1106681b",
+        "keyword_wheels.py": "1cbe125e5a93ed851e6c68ab0859bbdf5b1e4244079658e7cf0b2a3bdc02a657",
+        "periodic_keyword_alphabets.py": "cf57d4cc0c4fa8d05f5b1b4724cab17cf13c6b8c9e7115f0e40af6403ca8ee99",
+        "periods.py": "3e3890d55060ccc4d7bb24ddd0c9e214427dc50a8fc8870917bc8cae9bb00b7c",
+        "period26_canonical.py": "d6624920edb9001f7fa5f8cbd87cf5bc18300c0b6110abc5ee1ddeae54b6e310",
+        "period26_canonical.cpp": "77435736f2771a5d0e7b34322bf71598765ad675b1014ed3966b7d653dcdd1fc",
+        "period26_orbits.py": "fbfcd86b6bb519a6d979acd8a54b650600da8047ca41de2a6f49b4be62cefc29"
+      },
+      "catalogue_sha256": "6f00feb6bd5908273bb4aec382f23dc783527bb21c622eb5100da6fe783199ca",
+      "data_hashes": {
+        "periodic-keyword-alphabets.json": "6647a7167bfea2658290b16308813a9c3fa487b68f2f82e28a44a6dd7325c1be",
+        "k4.json": "b97e7188936ee2b3725923dc59cf971b2976161b117a9c9f52709542e6ee8263",
+        "english-words.json": "01070124c94bd7d8c6c0a40ddd40cdc0ec8e0863435e0a4bb3aeb2b305357cba",
+        "english-fourgrams.txt": "7f27b05252b50f8dc0a701ab887a462c8ab0e553916d4877cb3430d4900faf31",
+        "period26-bound-pilot.json": "027a97892006545e4bad58529b3aa6a9a52e1c23f439a3c306e5901baa961f29"
+      },
+      "full_pairs": 265330418,
+      "orbit_certificate": {
+        "alphabet_count": 77744,
+        "reverse_alphabet_ids_sha256": "21856d2f8f2f9897b6a7cb66cc381f6c2bb7badca0359d2d1a2d69b1e53cdbeb",
+        "full_pairs": 265330418,
+        "canonical_pairs": 132665209,
+        "orbit_size": 2,
+        "fixed_group": 12,
+        "fixed_alphabets": 0,
+        "group_partners": [
+          24,
+          23,
+          22,
+          21,
+          20,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "groups": [
+          {
+            "group": 0,
+            "reverse_group": 24,
+            "plaintext_members": 2637,
+            "ciphertext_members": 96,
+            "original_start": 0,
+            "labelled_pairs": 253152,
+            "canonical_plaintext_members": 2637,
+            "canonical_pairs": 253152,
+            "canonical_plaintext_slots_sha256": "a94ee820e24e3710f61e5d118223c8705121ce26936bcce95d321f70fc956304"
+          },
+          {
+            "group": 1,
+            "reverse_group": 23,
+            "plaintext_members": 3397,
+            "ciphertext_members": 701,
+            "original_start": 253152,
+            "labelled_pairs": 2381297,
+            "canonical_plaintext_members": 3397,
+            "canonical_pairs": 2381297,
+            "canonical_plaintext_slots_sha256": "106df606432d249002a72df7af266745d06d5cb59c45afdef248ffcc09fa8946"
+          },
+          {
+            "group": 2,
+            "reverse_group": 22,
+            "plaintext_members": 2254,
+            "ciphertext_members": 3536,
+            "original_start": 2634449,
+            "labelled_pairs": 7970144,
+            "canonical_plaintext_members": 2254,
+            "canonical_pairs": 7970144,
+            "canonical_plaintext_slots_sha256": "a82516d9ed853b681170f9a5ae0760008d9edd48c9f021e8f999af837070cd3f"
+          },
+          {
+            "group": 3,
+            "reverse_group": 21,
+            "plaintext_members": 3473,
+            "ciphertext_members": 7686,
+            "original_start": 10604593,
+            "labelled_pairs": 26693478,
+            "canonical_plaintext_members": 3473,
+            "canonical_pairs": 26693478,
+            "canonical_plaintext_slots_sha256": "5db6bd5856f6aa2161bc3a1a205f5accd442bb60396d8c4b2c9d9bc80fa56325"
+          },
+          {
+            "group": 4,
+            "reverse_group": 20,
+            "plaintext_members": 4348,
+            "ciphertext_members": 6546,
+            "original_start": 37298071,
+            "labelled_pairs": 28462008,
+            "canonical_plaintext_members": 4348,
+            "canonical_pairs": 28462008,
+            "canonical_plaintext_slots_sha256": "f416a7b3fcdb6a9c4d08725e870451c54d97db9852bd7b49ccc797916233c9e6"
+          },
+          {
+            "group": 5,
+            "reverse_group": 19,
+            "plaintext_members": 3796,
+            "ciphertext_members": 2285,
+            "original_start": 65760079,
+            "labelled_pairs": 8673860,
+            "canonical_plaintext_members": 3796,
+            "canonical_pairs": 8673860,
+            "canonical_plaintext_slots_sha256": "f3523a0e8fe68a8d9c0db86aa973a14d0bb7f565ff01bd524061146bfcd330f1"
+          },
+          {
+            "group": 6,
+            "reverse_group": 18,
+            "plaintext_members": 2986,
+            "ciphertext_members": 4023,
+            "original_start": 74433939,
+            "labelled_pairs": 12012678,
+            "canonical_plaintext_members": 2986,
+            "canonical_pairs": 12012678,
+            "canonical_plaintext_slots_sha256": "2f87e8c6603c9a1592c3ce5d79d3eadceb97f15f7ca1d23d84820507fe629464"
+          },
+          {
+            "group": 7,
+            "reverse_group": 17,
+            "plaintext_members": 3805,
+            "ciphertext_members": 4775,
+            "original_start": 86446617,
+            "labelled_pairs": 18168875,
+            "canonical_plaintext_members": 3805,
+            "canonical_pairs": 18168875,
+            "canonical_plaintext_slots_sha256": "51e0e3715f034e66199a4d845a9d724d1e01997f2fe8fad85d223c5eb528ecdb"
+          },
+          {
+            "group": 8,
+            "reverse_group": 16,
+            "plaintext_members": 3689,
+            "ciphertext_members": 4099,
+            "original_start": 104615492,
+            "labelled_pairs": 15121211,
+            "canonical_plaintext_members": 3689,
+            "canonical_pairs": 15121211,
+            "canonical_plaintext_slots_sha256": "195a108e06a4062ea444de15a1fef403fa7292d565e67d6b4311264dbe31efeb"
+          },
+          {
+            "group": 9,
+            "reverse_group": 15,
+            "plaintext_members": 2756,
+            "ciphertext_members": 2550,
+            "original_start": 119736703,
+            "labelled_pairs": 7027800,
+            "canonical_plaintext_members": 2756,
+            "canonical_pairs": 7027800,
+            "canonical_plaintext_slots_sha256": "23489821ed85cc636fb869d0a4fddb2ec2634497ed70882828129a89a2d332cf"
+          },
+          {
+            "group": 10,
+            "reverse_group": 14,
+            "plaintext_members": 2282,
+            "ciphertext_members": 1238,
+            "original_start": 126764503,
+            "labelled_pairs": 2825116,
+            "canonical_plaintext_members": 2282,
+            "canonical_pairs": 2825116,
+            "canonical_plaintext_slots_sha256": "d9fc7ab09ab61bc4573456e17868cd915b8e3b2ecd3366e753218d15b14d432a"
+          },
+          {
+            "group": 11,
+            "reverse_group": 13,
+            "plaintext_members": 2250,
+            "ciphertext_members": 882,
+            "original_start": 129589619,
+            "labelled_pairs": 1984500,
+            "canonical_plaintext_members": 2250,
+            "canonical_pairs": 1984500,
+            "canonical_plaintext_slots_sha256": "e930699b06f6a298aecac8f49c5f89ac48a050d288d695d5be4aef281a1e3f39"
+          },
+          {
+            "group": 12,
+            "reverse_group": 12,
+            "plaintext_members": 2398,
+            "ciphertext_members": 910,
+            "original_start": 131574119,
+            "labelled_pairs": 2182180,
+            "canonical_plaintext_members": 1199,
+            "canonical_pairs": 1091090,
+            "canonical_plaintext_slots_sha256": "239249a44911fc1fad858c090adcbb9018a6ded696534a2df728638e3335202d"
+          },
+          {
+            "group": 13,
+            "reverse_group": 11,
+            "plaintext_members": 2250,
+            "ciphertext_members": 882,
+            "original_start": 133756299,
+            "labelled_pairs": 1984500,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 14,
+            "reverse_group": 10,
+            "plaintext_members": 2282,
+            "ciphertext_members": 1238,
+            "original_start": 135740799,
+            "labelled_pairs": 2825116,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 15,
+            "reverse_group": 9,
+            "plaintext_members": 2756,
+            "ciphertext_members": 2550,
+            "original_start": 138565915,
+            "labelled_pairs": 7027800,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 16,
+            "reverse_group": 8,
+            "plaintext_members": 3689,
+            "ciphertext_members": 4099,
+            "original_start": 145593715,
+            "labelled_pairs": 15121211,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 17,
+            "reverse_group": 7,
+            "plaintext_members": 3805,
+            "ciphertext_members": 4775,
+            "original_start": 160714926,
+            "labelled_pairs": 18168875,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 18,
+            "reverse_group": 6,
+            "plaintext_members": 2986,
+            "ciphertext_members": 4023,
+            "original_start": 178883801,
+            "labelled_pairs": 12012678,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 19,
+            "reverse_group": 5,
+            "plaintext_members": 3796,
+            "ciphertext_members": 2285,
+            "original_start": 190896479,
+            "labelled_pairs": 8673860,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 20,
+            "reverse_group": 4,
+            "plaintext_members": 4348,
+            "ciphertext_members": 6546,
+            "original_start": 199570339,
+            "labelled_pairs": 28462008,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 21,
+            "reverse_group": 3,
+            "plaintext_members": 3473,
+            "ciphertext_members": 7686,
+            "original_start": 228032347,
+            "labelled_pairs": 26693478,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 22,
+            "reverse_group": 2,
+            "plaintext_members": 2254,
+            "ciphertext_members": 3536,
+            "original_start": 254725825,
+            "labelled_pairs": 7970144,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 23,
+            "reverse_group": 1,
+            "plaintext_members": 3397,
+            "ciphertext_members": 701,
+            "original_start": 262695969,
+            "labelled_pairs": 2381297,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 24,
+            "reverse_group": 0,
+            "plaintext_members": 2637,
+            "ciphertext_members": 96,
+            "original_start": 265077266,
+            "labelled_pairs": 253152,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          }
+        ]
+      }
+    },
+    "ranges": [
+      [
+        0,
+        128
+      ],
+      [
+        26533016,
+        26533144
+      ],
+      [
+        53066032,
+        53066160
+      ],
+      [
+        79599048,
+        79599176
+      ],
+      [
+        106132064,
+        106132192
+      ],
+      [
+        132665081,
+        132665209
+      ]
+    ],
+    "next_ordinals": [
+      32,
+      26533048,
+      53066064,
+      79599080,
+      106132096,
+      132665113
+    ],
+    "scope_size": 768
+  },
+  "plan": {
+    "version": 66,
+    "manifest_sha256": "fcee3f059f3fdc95e4f255ef07e225f957953150fbf5fbbf1801e7fb30b635ed",
+    "kind": "pilot",
+    "original_ranges": [
+      [
+        0,
+        128
+      ],
+      [
+        26533016,
+        26533144
+      ],
+      [
+        53066032,
+        53066160
+      ],
+      [
+        79599048,
+        79599176
+      ],
+      [
+        106132064,
+        106132192
+      ],
+      [
+        132665081,
+        132665209
+      ]
+    ],
+    "tails": [
+      [
+        32,
+        128
+      ],
+      [
+        26533048,
+        26533144
+      ],
+      [
+        53066064,
+        53066160
+      ],
+      [
+        79599080,
+        79599176
+      ],
+      [
+        106132096,
+        106132192
+      ],
+      [
+        132665113,
+        132665209
+      ]
+    ],
+    "scope_size": 768,
+    "workers": 6,
+    "chunk_size": 32,
+    "maximum_execution_seconds": 28800,
+    "seed_policy": "one verified frozen global prefix incumbent, then independent monotonic shard incumbents"
+  },
+  "manifest": {
+    "version": 66,
+    "old_manifest": {
+      "version": 61,
+      "input_sha256": "10355c7a2d8060aa2b6c4cb1920c95d331b92546b0133779d41436474e484396",
+      "total_pairs": 132665209,
+      "seed": {
+        "ordinal": 26221,
+        "plaintext_id": 7760,
+        "ciphertext_id": 12286,
+        "assignment_index": 5636,
+        "score": -238603
+      },
+      "source_hashes": {
+        "period26_ranges.py": "9304a5b3c6c49a0edf16ec9e084d8b5ae2f3cde6c37535a13e40511a9904ad36",
+        "period26_ranges.cpp": "c6c07b8018a1a9c2696ead0fb1928c34baf05638a15625f54daf9ff379c7c1ff",
+        "period26_bound.py": "a7008994c1b1d0be30ac396ea582804d0035e60c14a5c626618cca4e2aa0aa14",
+        "period26_shared_bound.py": "3b01130e164f4b9987b39d71f7d8eee40070b4e3af456f2c7ab2204130df610d",
+        "period24_keyword_completion.py": "dcb692777f20a631e363716e0cce07c4dec5f26d8a88d03285a3222980b9c9ca",
+        "english_model.py": "aaef6cfdb899a088b0cafb563bbfe4247b3288f7a7f4cd7d12fb6f590ae70671",
+        "fourgram_model.py": "6d738e2dc95c354724c04ca4d7dd7dd3e84d0198dc030d2bb8d0d2dc1106681b",
+        "keyword_wheels.py": "1cbe125e5a93ed851e6c68ab0859bbdf5b1e4244079658e7cf0b2a3bdc02a657",
+        "periodic_keyword_alphabets.py": "cf57d4cc0c4fa8d05f5b1b4724cab17cf13c6b8c9e7115f0e40af6403ca8ee99",
+        "periods.py": "3e3890d55060ccc4d7bb24ddd0c9e214427dc50a8fc8870917bc8cae9bb00b7c",
+        "period26_canonical.py": "d6624920edb9001f7fa5f8cbd87cf5bc18300c0b6110abc5ee1ddeae54b6e310",
+        "period26_canonical.cpp": "77435736f2771a5d0e7b34322bf71598765ad675b1014ed3966b7d653dcdd1fc",
+        "period26_orbits.py": "fbfcd86b6bb519a6d979acd8a54b650600da8047ca41de2a6f49b4be62cefc29"
+      },
+      "catalogue_sha256": "6f00feb6bd5908273bb4aec382f23dc783527bb21c622eb5100da6fe783199ca",
+      "data_hashes": {
+        "periodic-keyword-alphabets.json": "6647a7167bfea2658290b16308813a9c3fa487b68f2f82e28a44a6dd7325c1be",
+        "k4.json": "b97e7188936ee2b3725923dc59cf971b2976161b117a9c9f52709542e6ee8263",
+        "english-words.json": "01070124c94bd7d8c6c0a40ddd40cdc0ec8e0863435e0a4bb3aeb2b305357cba",
+        "english-fourgrams.txt": "7f27b05252b50f8dc0a701ab887a462c8ab0e553916d4877cb3430d4900faf31",
+        "period26-bound-pilot.json": "027a97892006545e4bad58529b3aa6a9a52e1c23f439a3c306e5901baa961f29"
+      },
+      "full_pairs": 265330418,
+      "orbit_certificate": {
+        "alphabet_count": 77744,
+        "reverse_alphabet_ids_sha256": "21856d2f8f2f9897b6a7cb66cc381f6c2bb7badca0359d2d1a2d69b1e53cdbeb",
+        "full_pairs": 265330418,
+        "canonical_pairs": 132665209,
+        "orbit_size": 2,
+        "fixed_group": 12,
+        "fixed_alphabets": 0,
+        "group_partners": [
+          24,
+          23,
+          22,
+          21,
+          20,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "groups": [
+          {
+            "group": 0,
+            "reverse_group": 24,
+            "plaintext_members": 2637,
+            "ciphertext_members": 96,
+            "original_start": 0,
+            "labelled_pairs": 253152,
+            "canonical_plaintext_members": 2637,
+            "canonical_pairs": 253152,
+            "canonical_plaintext_slots_sha256": "a94ee820e24e3710f61e5d118223c8705121ce26936bcce95d321f70fc956304"
+          },
+          {
+            "group": 1,
+            "reverse_group": 23,
+            "plaintext_members": 3397,
+            "ciphertext_members": 701,
+            "original_start": 253152,
+            "labelled_pairs": 2381297,
+            "canonical_plaintext_members": 3397,
+            "canonical_pairs": 2381297,
+            "canonical_plaintext_slots_sha256": "106df606432d249002a72df7af266745d06d5cb59c45afdef248ffcc09fa8946"
+          },
+          {
+            "group": 2,
+            "reverse_group": 22,
+            "plaintext_members": 2254,
+            "ciphertext_members": 3536,
+            "original_start": 2634449,
+            "labelled_pairs": 7970144,
+            "canonical_plaintext_members": 2254,
+            "canonical_pairs": 7970144,
+            "canonical_plaintext_slots_sha256": "a82516d9ed853b681170f9a5ae0760008d9edd48c9f021e8f999af837070cd3f"
+          },
+          {
+            "group": 3,
+            "reverse_group": 21,
+            "plaintext_members": 3473,
+            "ciphertext_members": 7686,
+            "original_start": 10604593,
+            "labelled_pairs": 26693478,
+            "canonical_plaintext_members": 3473,
+            "canonical_pairs": 26693478,
+            "canonical_plaintext_slots_sha256": "5db6bd5856f6aa2161bc3a1a205f5accd442bb60396d8c4b2c9d9bc80fa56325"
+          },
+          {
+            "group": 4,
+            "reverse_group": 20,
+            "plaintext_members": 4348,
+            "ciphertext_members": 6546,
+            "original_start": 37298071,
+            "labelled_pairs": 28462008,
+            "canonical_plaintext_members": 4348,
+            "canonical_pairs": 28462008,
+            "canonical_plaintext_slots_sha256": "f416a7b3fcdb6a9c4d08725e870451c54d97db9852bd7b49ccc797916233c9e6"
+          },
+          {
+            "group": 5,
+            "reverse_group": 19,
+            "plaintext_members": 3796,
+            "ciphertext_members": 2285,
+            "original_start": 65760079,
+            "labelled_pairs": 8673860,
+            "canonical_plaintext_members": 3796,
+            "canonical_pairs": 8673860,
+            "canonical_plaintext_slots_sha256": "f3523a0e8fe68a8d9c0db86aa973a14d0bb7f565ff01bd524061146bfcd330f1"
+          },
+          {
+            "group": 6,
+            "reverse_group": 18,
+            "plaintext_members": 2986,
+            "ciphertext_members": 4023,
+            "original_start": 74433939,
+            "labelled_pairs": 12012678,
+            "canonical_plaintext_members": 2986,
+            "canonical_pairs": 12012678,
+            "canonical_plaintext_slots_sha256": "2f87e8c6603c9a1592c3ce5d79d3eadceb97f15f7ca1d23d84820507fe629464"
+          },
+          {
+            "group": 7,
+            "reverse_group": 17,
+            "plaintext_members": 3805,
+            "ciphertext_members": 4775,
+            "original_start": 86446617,
+            "labelled_pairs": 18168875,
+            "canonical_plaintext_members": 3805,
+            "canonical_pairs": 18168875,
+            "canonical_plaintext_slots_sha256": "51e0e3715f034e66199a4d845a9d724d1e01997f2fe8fad85d223c5eb528ecdb"
+          },
+          {
+            "group": 8,
+            "reverse_group": 16,
+            "plaintext_members": 3689,
+            "ciphertext_members": 4099,
+            "original_start": 104615492,
+            "labelled_pairs": 15121211,
+            "canonical_plaintext_members": 3689,
+            "canonical_pairs": 15121211,
+            "canonical_plaintext_slots_sha256": "195a108e06a4062ea444de15a1fef403fa7292d565e67d6b4311264dbe31efeb"
+          },
+          {
+            "group": 9,
+            "reverse_group": 15,
+            "plaintext_members": 2756,
+            "ciphertext_members": 2550,
+            "original_start": 119736703,
+            "labelled_pairs": 7027800,
+            "canonical_plaintext_members": 2756,
+            "canonical_pairs": 7027800,
+            "canonical_plaintext_slots_sha256": "23489821ed85cc636fb869d0a4fddb2ec2634497ed70882828129a89a2d332cf"
+          },
+          {
+            "group": 10,
+            "reverse_group": 14,
+            "plaintext_members": 2282,
+            "ciphertext_members": 1238,
+            "original_start": 126764503,
+            "labelled_pairs": 2825116,
+            "canonical_plaintext_members": 2282,
+            "canonical_pairs": 2825116,
+            "canonical_plaintext_slots_sha256": "d9fc7ab09ab61bc4573456e17868cd915b8e3b2ecd3366e753218d15b14d432a"
+          },
+          {
+            "group": 11,
+            "reverse_group": 13,
+            "plaintext_members": 2250,
+            "ciphertext_members": 882,
+            "original_start": 129589619,
+            "labelled_pairs": 1984500,
+            "canonical_plaintext_members": 2250,
+            "canonical_pairs": 1984500,
+            "canonical_plaintext_slots_sha256": "e930699b06f6a298aecac8f49c5f89ac48a050d288d695d5be4aef281a1e3f39"
+          },
+          {
+            "group": 12,
+            "reverse_group": 12,
+            "plaintext_members": 2398,
+            "ciphertext_members": 910,
+            "original_start": 131574119,
+            "labelled_pairs": 2182180,
+            "canonical_plaintext_members": 1199,
+            "canonical_pairs": 1091090,
+            "canonical_plaintext_slots_sha256": "239249a44911fc1fad858c090adcbb9018a6ded696534a2df728638e3335202d"
+          },
+          {
+            "group": 13,
+            "reverse_group": 11,
+            "plaintext_members": 2250,
+            "ciphertext_members": 882,
+            "original_start": 133756299,
+            "labelled_pairs": 1984500,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 14,
+            "reverse_group": 10,
+            "plaintext_members": 2282,
+            "ciphertext_members": 1238,
+            "original_start": 135740799,
+            "labelled_pairs": 2825116,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 15,
+            "reverse_group": 9,
+            "plaintext_members": 2756,
+            "ciphertext_members": 2550,
+            "original_start": 138565915,
+            "labelled_pairs": 7027800,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 16,
+            "reverse_group": 8,
+            "plaintext_members": 3689,
+            "ciphertext_members": 4099,
+            "original_start": 145593715,
+            "labelled_pairs": 15121211,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 17,
+            "reverse_group": 7,
+            "plaintext_members": 3805,
+            "ciphertext_members": 4775,
+            "original_start": 160714926,
+            "labelled_pairs": 18168875,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 18,
+            "reverse_group": 6,
+            "plaintext_members": 2986,
+            "ciphertext_members": 4023,
+            "original_start": 178883801,
+            "labelled_pairs": 12012678,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 19,
+            "reverse_group": 5,
+            "plaintext_members": 3796,
+            "ciphertext_members": 2285,
+            "original_start": 190896479,
+            "labelled_pairs": 8673860,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 20,
+            "reverse_group": 4,
+            "plaintext_members": 4348,
+            "ciphertext_members": 6546,
+            "original_start": 199570339,
+            "labelled_pairs": 28462008,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 21,
+            "reverse_group": 3,
+            "plaintext_members": 3473,
+            "ciphertext_members": 7686,
+            "original_start": 228032347,
+            "labelled_pairs": 26693478,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 22,
+            "reverse_group": 2,
+            "plaintext_members": 2254,
+            "ciphertext_members": 3536,
+            "original_start": 254725825,
+            "labelled_pairs": 7970144,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 23,
+            "reverse_group": 1,
+            "plaintext_members": 3397,
+            "ciphertext_members": 701,
+            "original_start": 262695969,
+            "labelled_pairs": 2381297,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          },
+          {
+            "group": 24,
+            "reverse_group": 0,
+            "plaintext_members": 2637,
+            "ciphertext_members": 96,
+            "original_start": 265077266,
+            "labelled_pairs": 253152,
+            "canonical_plaintext_members": 0,
+            "canonical_pairs": 0,
+            "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+          }
+        ]
+      }
+    },
+    "snapshot": {
+      "file_sha256": {
+        "canonical-input.txt": "10355c7a2d8060aa2b6c4cb1920c95d331b92546b0133779d41436474e484396",
+        "old-run-plan.json": "eabdebd1600843e6e6bf6deb71046f75040ff2a4f654de30dcc518e2646001d1",
+        "prefixes/range-0.json": "2d9904d99915b6b24328279be9bcb6cc2b568a843760573699d1cf804d90583f",
+        "prefixes/range-1.json": "a47a76d95e282f495919e76d492a7fe9ddd96e001b55aa0ac8f7ee98c722783b",
+        "prefixes/range-2.json": "e226cbc6253d11495b6cf33ffe6bdbe295fcd6f4e33eaa1e2484f9276b9b0490",
+        "prefixes/range-3.json": "5ca0a5e0ae11eab04f6ba95aa634172ae9f725bbd9a20ce808385231c8360742",
+        "prefixes/range-4.json": "95bc72eb43b9dc10cc7ecda53c7308fa9b4c68c0d2d2a38929e0aa6728b15196",
+        "prefixes/range-5.json": "30e080d50aba545ad4cac72bc9f943677f01e945efa1a43d4d223b2f43c7926b"
+      },
+      "kind": "pilot",
+      "next_ordinals": [
+        32,
+        26533048,
+        53066064,
+        79599080,
+        106132096,
+        132665113
+      ],
+      "old_manifest": {
+        "catalogue_sha256": "6f00feb6bd5908273bb4aec382f23dc783527bb21c622eb5100da6fe783199ca",
+        "data_hashes": {
+          "english-fourgrams.txt": "7f27b05252b50f8dc0a701ab887a462c8ab0e553916d4877cb3430d4900faf31",
+          "english-words.json": "01070124c94bd7d8c6c0a40ddd40cdc0ec8e0863435e0a4bb3aeb2b305357cba",
+          "k4.json": "b97e7188936ee2b3725923dc59cf971b2976161b117a9c9f52709542e6ee8263",
+          "period26-bound-pilot.json": "027a97892006545e4bad58529b3aa6a9a52e1c23f439a3c306e5901baa961f29",
+          "periodic-keyword-alphabets.json": "6647a7167bfea2658290b16308813a9c3fa487b68f2f82e28a44a6dd7325c1be"
+        },
+        "full_pairs": 265330418,
+        "input_sha256": "10355c7a2d8060aa2b6c4cb1920c95d331b92546b0133779d41436474e484396",
+        "orbit_certificate": {
+          "alphabet_count": 77744,
+          "canonical_pairs": 132665209,
+          "fixed_alphabets": 0,
+          "fixed_group": 12,
+          "full_pairs": 265330418,
+          "group_partners": [
+            24,
+            23,
+            22,
+            21,
+            20,
+            19,
+            18,
+            17,
+            16,
+            15,
+            14,
+            13,
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "groups": [
+            {
+              "canonical_pairs": 253152,
+              "canonical_plaintext_members": 2637,
+              "canonical_plaintext_slots_sha256": "a94ee820e24e3710f61e5d118223c8705121ce26936bcce95d321f70fc956304",
+              "ciphertext_members": 96,
+              "group": 0,
+              "labelled_pairs": 253152,
+              "original_start": 0,
+              "plaintext_members": 2637,
+              "reverse_group": 24
+            },
+            {
+              "canonical_pairs": 2381297,
+              "canonical_plaintext_members": 3397,
+              "canonical_plaintext_slots_sha256": "106df606432d249002a72df7af266745d06d5cb59c45afdef248ffcc09fa8946",
+              "ciphertext_members": 701,
+              "group": 1,
+              "labelled_pairs": 2381297,
+              "original_start": 253152,
+              "plaintext_members": 3397,
+              "reverse_group": 23
+            },
+            {
+              "canonical_pairs": 7970144,
+              "canonical_plaintext_members": 2254,
+              "canonical_plaintext_slots_sha256": "a82516d9ed853b681170f9a5ae0760008d9edd48c9f021e8f999af837070cd3f",
+              "ciphertext_members": 3536,
+              "group": 2,
+              "labelled_pairs": 7970144,
+              "original_start": 2634449,
+              "plaintext_members": 2254,
+              "reverse_group": 22
+            },
+            {
+              "canonical_pairs": 26693478,
+              "canonical_plaintext_members": 3473,
+              "canonical_plaintext_slots_sha256": "5db6bd5856f6aa2161bc3a1a205f5accd442bb60396d8c4b2c9d9bc80fa56325",
+              "ciphertext_members": 7686,
+              "group": 3,
+              "labelled_pairs": 26693478,
+              "original_start": 10604593,
+              "plaintext_members": 3473,
+              "reverse_group": 21
+            },
+            {
+              "canonical_pairs": 28462008,
+              "canonical_plaintext_members": 4348,
+              "canonical_plaintext_slots_sha256": "f416a7b3fcdb6a9c4d08725e870451c54d97db9852bd7b49ccc797916233c9e6",
+              "ciphertext_members": 6546,
+              "group": 4,
+              "labelled_pairs": 28462008,
+              "original_start": 37298071,
+              "plaintext_members": 4348,
+              "reverse_group": 20
+            },
+            {
+              "canonical_pairs": 8673860,
+              "canonical_plaintext_members": 3796,
+              "canonical_plaintext_slots_sha256": "f3523a0e8fe68a8d9c0db86aa973a14d0bb7f565ff01bd524061146bfcd330f1",
+              "ciphertext_members": 2285,
+              "group": 5,
+              "labelled_pairs": 8673860,
+              "original_start": 65760079,
+              "plaintext_members": 3796,
+              "reverse_group": 19
+            },
+            {
+              "canonical_pairs": 12012678,
+              "canonical_plaintext_members": 2986,
+              "canonical_plaintext_slots_sha256": "2f87e8c6603c9a1592c3ce5d79d3eadceb97f15f7ca1d23d84820507fe629464",
+              "ciphertext_members": 4023,
+              "group": 6,
+              "labelled_pairs": 12012678,
+              "original_start": 74433939,
+              "plaintext_members": 2986,
+              "reverse_group": 18
+            },
+            {
+              "canonical_pairs": 18168875,
+              "canonical_plaintext_members": 3805,
+              "canonical_plaintext_slots_sha256": "51e0e3715f034e66199a4d845a9d724d1e01997f2fe8fad85d223c5eb528ecdb",
+              "ciphertext_members": 4775,
+              "group": 7,
+              "labelled_pairs": 18168875,
+              "original_start": 86446617,
+              "plaintext_members": 3805,
+              "reverse_group": 17
+            },
+            {
+              "canonical_pairs": 15121211,
+              "canonical_plaintext_members": 3689,
+              "canonical_plaintext_slots_sha256": "195a108e06a4062ea444de15a1fef403fa7292d565e67d6b4311264dbe31efeb",
+              "ciphertext_members": 4099,
+              "group": 8,
+              "labelled_pairs": 15121211,
+              "original_start": 104615492,
+              "plaintext_members": 3689,
+              "reverse_group": 16
+            },
+            {
+              "canonical_pairs": 7027800,
+              "canonical_plaintext_members": 2756,
+              "canonical_plaintext_slots_sha256": "23489821ed85cc636fb869d0a4fddb2ec2634497ed70882828129a89a2d332cf",
+              "ciphertext_members": 2550,
+              "group": 9,
+              "labelled_pairs": 7027800,
+              "original_start": 119736703,
+              "plaintext_members": 2756,
+              "reverse_group": 15
+            },
+            {
+              "canonical_pairs": 2825116,
+              "canonical_plaintext_members": 2282,
+              "canonical_plaintext_slots_sha256": "d9fc7ab09ab61bc4573456e17868cd915b8e3b2ecd3366e753218d15b14d432a",
+              "ciphertext_members": 1238,
+              "group": 10,
+              "labelled_pairs": 2825116,
+              "original_start": 126764503,
+              "plaintext_members": 2282,
+              "reverse_group": 14
+            },
+            {
+              "canonical_pairs": 1984500,
+              "canonical_plaintext_members": 2250,
+              "canonical_plaintext_slots_sha256": "e930699b06f6a298aecac8f49c5f89ac48a050d288d695d5be4aef281a1e3f39",
+              "ciphertext_members": 882,
+              "group": 11,
+              "labelled_pairs": 1984500,
+              "original_start": 129589619,
+              "plaintext_members": 2250,
+              "reverse_group": 13
+            },
+            {
+              "canonical_pairs": 1091090,
+              "canonical_plaintext_members": 1199,
+              "canonical_plaintext_slots_sha256": "239249a44911fc1fad858c090adcbb9018a6ded696534a2df728638e3335202d",
+              "ciphertext_members": 910,
+              "group": 12,
+              "labelled_pairs": 2182180,
+              "original_start": 131574119,
+              "plaintext_members": 2398,
+              "reverse_group": 12
+            },
+            {
+              "canonical_pairs": 0,
+              "canonical_plaintext_members": 0,
+              "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+              "ciphertext_members": 882,
+              "group": 13,
+              "labelled_pairs": 1984500,
+              "original_start": 133756299,
+              "plaintext_members": 2250,
+              "reverse_group": 11
+            },
+            {
+              "canonical_pairs": 0,
+              "canonical_plaintext_members": 0,
+              "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+              "ciphertext_members": 1238,
+              "group": 14,
+              "labelled_pairs": 2825116,
+              "original_start": 135740799,
+              "plaintext_members": 2282,
+              "reverse_group": 10
+            },
+            {
+              "canonical_pairs": 0,
+              "canonical_plaintext_members": 0,
+              "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+              "ciphertext_members": 2550,
+              "group": 15,
+              "labelled_pairs": 7027800,
+              "original_start": 138565915,
+              "plaintext_members": 2756,
+              "reverse_group": 9
+            },
+            {
+              "canonical_pairs": 0,
+              "canonical_plaintext_members": 0,
+              "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+              "ciphertext_members": 4099,
+              "group": 16,
+              "labelled_pairs": 15121211,
+              "original_start": 145593715,
+              "plaintext_members": 3689,
+              "reverse_group": 8
+            },
+            {
+              "canonical_pairs": 0,
+              "canonical_plaintext_members": 0,
+              "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+              "ciphertext_members": 4775,
+              "group": 17,
+              "labelled_pairs": 18168875,
+              "original_start": 160714926,
+              "plaintext_members": 3805,
+              "reverse_group": 7
+            },
+            {
+              "canonical_pairs": 0,
+              "canonical_plaintext_members": 0,
+              "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+              "ciphertext_members": 4023,
+              "group": 18,
+              "labelled_pairs": 12012678,
+              "original_start": 178883801,
+              "plaintext_members": 2986,
+              "reverse_group": 6
+            },
+            {
+              "canonical_pairs": 0,
+              "canonical_plaintext_members": 0,
+              "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+              "ciphertext_members": 2285,
+              "group": 19,
+              "labelled_pairs": 8673860,
+              "original_start": 190896479,
+              "plaintext_members": 3796,
+              "reverse_group": 5
+            },
+            {
+              "canonical_pairs": 0,
+              "canonical_plaintext_members": 0,
+              "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+              "ciphertext_members": 6546,
+              "group": 20,
+              "labelled_pairs": 28462008,
+              "original_start": 199570339,
+              "plaintext_members": 4348,
+              "reverse_group": 4
+            },
+            {
+              "canonical_pairs": 0,
+              "canonical_plaintext_members": 0,
+              "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+              "ciphertext_members": 7686,
+              "group": 21,
+              "labelled_pairs": 26693478,
+              "original_start": 228032347,
+              "plaintext_members": 3473,
+              "reverse_group": 3
+            },
+            {
+              "canonical_pairs": 0,
+              "canonical_plaintext_members": 0,
+              "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+              "ciphertext_members": 3536,
+              "group": 22,
+              "labelled_pairs": 7970144,
+              "original_start": 254725825,
+              "plaintext_members": 2254,
+              "reverse_group": 2
+            },
+            {
+              "canonical_pairs": 0,
+              "canonical_plaintext_members": 0,
+              "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+              "ciphertext_members": 701,
+              "group": 23,
+              "labelled_pairs": 2381297,
+              "original_start": 262695969,
+              "plaintext_members": 3397,
+              "reverse_group": 1
+            },
+            {
+              "canonical_pairs": 0,
+              "canonical_plaintext_members": 0,
+              "canonical_plaintext_slots_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+              "ciphertext_members": 96,
+              "group": 24,
+              "labelled_pairs": 253152,
+              "original_start": 265077266,
+              "plaintext_members": 2637,
+              "reverse_group": 0
+            }
+          ],
+          "orbit_size": 2,
+          "reverse_alphabet_ids_sha256": "21856d2f8f2f9897b6a7cb66cc381f6c2bb7badca0359d2d1a2d69b1e53cdbeb"
+        },
+        "seed": {
+          "assignment_index": 5636,
+          "ciphertext_id": 12286,
+          "ordinal": 26221,
+          "plaintext_id": 7760,
+          "score": -238603
+        },
+        "source_hashes": {
+          "english_model.py": "aaef6cfdb899a088b0cafb563bbfe4247b3288f7a7f4cd7d12fb6f590ae70671",
+          "fourgram_model.py": "6d738e2dc95c354724c04ca4d7dd7dd3e84d0198dc030d2bb8d0d2dc1106681b",
+          "keyword_wheels.py": "1cbe125e5a93ed851e6c68ab0859bbdf5b1e4244079658e7cf0b2a3bdc02a657",
+          "period24_keyword_completion.py": "dcb692777f20a631e363716e0cce07c4dec5f26d8a88d03285a3222980b9c9ca",
+          "period26_bound.py": "a7008994c1b1d0be30ac396ea582804d0035e60c14a5c626618cca4e2aa0aa14",
+          "period26_canonical.cpp": "77435736f2771a5d0e7b34322bf71598765ad675b1014ed3966b7d653dcdd1fc",
+          "period26_canonical.py": "d6624920edb9001f7fa5f8cbd87cf5bc18300c0b6110abc5ee1ddeae54b6e310",
+          "period26_orbits.py": "fbfcd86b6bb519a6d979acd8a54b650600da8047ca41de2a6f49b4be62cefc29",
+          "period26_ranges.cpp": "c6c07b8018a1a9c2696ead0fb1928c34baf05638a15625f54daf9ff379c7c1ff",
+          "period26_ranges.py": "9304a5b3c6c49a0edf16ec9e084d8b5ae2f3cde6c37535a13e40511a9904ad36",
+          "period26_shared_bound.py": "3b01130e164f4b9987b39d71f7d8eee40070b4e3af456f2c7ab2204130df610d",
+          "periodic_keyword_alphabets.py": "cf57d4cc0c4fa8d05f5b1b4724cab17cf13c6b8c9e7115f0e40af6403ca8ee99",
+          "periods.py": "3e3890d55060ccc4d7bb24ddd0c9e214427dc50a8fc8870917bc8cae9bb00b7c"
+        },
+        "total_pairs": 132665209,
+        "version": 61
+      },
+      "ranges": [
+        [
+          0,
+          128
+        ],
+        [
+          26533016,
+          26533144
+        ],
+        [
+          53066032,
+          53066160
+        ],
+        [
+          79599048,
+          79599176
+        ],
+        [
+          106132064,
+          106132192
+        ],
+        [
+          132665081,
+          132665209
+        ]
+      ],
+      "scope_size": 768,
+      "version": 66
+    },
+    "snapshot_file_sha256": "7e90b60b3081f4b16da9a6bec1af37ebbb093dc847db21f9d7246c738fac0618",
+    "input_sha256": "10355c7a2d8060aa2b6c4cb1920c95d331b92546b0133779d41436474e484396",
+    "seed": {
+      "ordinal": 26221,
+      "plaintext_id": 7760,
+      "ciphertext_id": 12286,
+      "assignment_index": 5636,
+      "score": -238603
+    },
+    "total_pairs": 132665209,
+    "source_hashes": {
+      "period26_tail.py": "e978f37f2ada5d51b251e6296690ac3f845bb4d76412ec3dc0d5b68cd487abea",
+      "period26_tail.cpp": "a1cdedb0949879159c29b67ab14dbec66ca593203b332f45793e4f5642d29bdb",
+      "period26_unary_bound.py": "771f98965d9c305e9272e00e0937de9ba93b1863f40598a30b35fb2ff50cdf34",
+      "period26_unary_bound.cpp": "7ca9dec3cf4d57bb052ddf1717deee3c040f576b6ed8d4ad400c2f52cd73b002"
+    }
+  },
+  "result": {
+    "scope_complete": true,
+    "complete_full_census": false,
+    "covered_canonical_pairs": 768,
+    "scope_size": 768,
+    "total_canonical_pairs": 132665209,
+    "next_ordinals": [
+      128,
+      26533144,
+      53066160,
+      79599176,
+      106132192,
+      132665209
+    ],
+    "old_prefix_counters": {
+      "visited": 192,
+      "old_pruned": 0,
+      "shared_pruned": 186,
+      "completed": 6,
+      "shared_lookups": 2126592,
+      "exact_lookups": 877656
+    },
+    "new_tail_counters": {
+      "visited": 576,
+      "old_pruned": 1,
+      "unary_pruned": 201,
+      "shared_pruned": 362,
+      "completed": 12,
+      "unary_lookups": 1166100,
+      "shared_lookups": 4142424,
+      "exact_lookups": 1755312
+    },
+    "best": {
+      "ordinal": 26221,
+      "plaintext_id": 7760,
+      "ciphertext_id": 12286,
+      "assignment_index": 5636,
+      "score": -238603
+    },
+    "verified_best": {
+      "ordinal": 26221,
+      "plaintext_id": 7760,
+      "ciphertext_id": 12286,
+      "assignment_index": 5636,
+      "score": -238603,
+      "reading": "JTPBAHVPTSOSAYKSGUKCBEASTNORTHEASTOBEILYFOURPRRZYHNJDVWSJJUZDUMBERLINCLOCKYMXEPNCFHMBFVGVRSJADDEW",
+      "key": [
+        19,
+        5,
+        24,
+        5,
+        12,
+        21,
+        2,
+        3,
+        8,
+        8,
+        20,
+        19,
+        3,
+        5,
+        5,
+        19,
+        15,
+        8,
+        8,
+        2,
+        23,
+        0,
+        18,
+        23,
+        15,
+        1
+      ],
+      "plain_alphabet": "BOREKYPTSACDFGHIJLMNQUVWXZ",
+      "cipher_alphabet": "CLIFKRYPTOSABDEGHJMNQUVWXZ"
+    },
+    "manifest_sha256": "fcee3f059f3fdc95e4f255ef07e225f957953150fbf5fbbf1801e7fb30b635ed",
+    "wall_seconds": 2.667620778996934,
+    "execution_budget_seconds": 60
+  },
+  "old_tail_reference": [
+    {
+      "start": 32,
+      "end": 128,
+      "visited": 96,
+      "old_pruned": 0,
+      "shared_pruned": 93,
+      "completed": 3,
+      "shared_lookups": 1063296,
+      "exact_lookups": 438828,
+      "ordinal": 26221,
+      "plaintext_id": 7760,
+      "ciphertext_id": 12286,
+      "assignment_index": 5636,
+      "score": -238603,
+      "setup_seconds": 0.472348266,
+      "scan_seconds": 0.106047772,
+      "native_seconds": 0.578396038
+    },
+    {
+      "start": 26533048,
+      "end": 26533144,
+      "visited": 96,
+      "old_pruned": 1,
+      "shared_pruned": 94,
+      "completed": 1,
+      "shared_lookups": 1052220,
+      "exact_lookups": 146276,
+      "ordinal": 26221,
+      "plaintext_id": 7760,
+      "ciphertext_id": 12286,
+      "assignment_index": 5636,
+      "score": -238603,
+      "setup_seconds": 0.364022353,
+      "scan_seconds": 0.068034925,
+      "native_seconds": 0.432057278
+    },
+    {
+      "start": 53066064,
+      "end": 53066160,
+      "visited": 96,
+      "old_pruned": 0,
+      "shared_pruned": 93,
+      "completed": 3,
+      "shared_lookups": 1063296,
+      "exact_lookups": 438828,
+      "ordinal": 26221,
+      "plaintext_id": 7760,
+      "ciphertext_id": 12286,
+      "assignment_index": 5636,
+      "score": -238603,
+      "setup_seconds": 0.311477462,
+      "scan_seconds": 0.073460147,
+      "native_seconds": 0.384937609
+    },
+    {
+      "start": 79599080,
+      "end": 79599176,
+      "visited": 96,
+      "old_pruned": 0,
+      "shared_pruned": 95,
+      "completed": 1,
+      "shared_lookups": 1063296,
+      "exact_lookups": 146276,
+      "ordinal": 26221,
+      "plaintext_id": 7760,
+      "ciphertext_id": 12286,
+      "assignment_index": 5636,
+      "score": -238603,
+      "setup_seconds": 0.31341262,
+      "scan_seconds": 0.077989778,
+      "native_seconds": 0.391402398
+    },
+    {
+      "start": 106132096,
+      "end": 106132192,
+      "visited": 96,
+      "old_pruned": 0,
+      "shared_pruned": 92,
+      "completed": 4,
+      "shared_lookups": 1063296,
+      "exact_lookups": 585104,
+      "ordinal": 26221,
+      "plaintext_id": 7760,
+      "ciphertext_id": 12286,
+      "assignment_index": 5636,
+      "score": -238603,
+      "setup_seconds": 0.320348117,
+      "scan_seconds": 0.088362148,
+      "native_seconds": 0.408710265
+    },
+    {
+      "start": 132665113,
+      "end": 132665209,
+      "visited": 96,
+      "old_pruned": 0,
+      "shared_pruned": 96,
+      "completed": 0,
+      "shared_lookups": 1063296,
+      "exact_lookups": 0,
+      "ordinal": 26221,
+      "plaintext_id": 7760,
+      "ciphertext_id": 12286,
+      "assignment_index": 5636,
+      "score": -238603,
+      "setup_seconds": 0.333561635,
+      "scan_seconds": 0.06433946,
+      "native_seconds": 0.397901095
+    }
+  ],
+  "source_files_unchanged": true,
+  "seconds": 41.49296800100274
+}
