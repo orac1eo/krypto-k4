@@ -334,6 +334,15 @@ reading scoring above truth. Screening sensitivity and objective validity
 remain separate research problems.
 [Search](placement-search.md) · [Controls](placement-recovery.md)
 
+## Stage 23 and native search
+
+A compiled inner loop makes a full budget at every observed placement
+practical. The measured 90,000-proposal batch is about 19.8 times faster
+than Python including verification and excluding compilation. The two
+planted all-placement runs recover one full message and retain the other
+true placement near the top, exposing its remaining within-placement
+optimization gap. [Native implementation](native-wheel-search.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

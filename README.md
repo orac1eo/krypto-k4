@@ -307,9 +307,21 @@ screen rank 235. The first other-author trial retains its true placement
 at rank one among 24,531, yet returns a five-letter error preferred by the
 score. [K4 search](notes/placement-search.md) · [Recovery and failure cases](notes/placement-recovery.md)
 
+## Stage 23 — Can native search remove the screening cutoff?
+
+A C++ kernel runs fixed-placement fourgram annealing while Python verifies
+every returned score, crib and ciphertext. A matched 90,000-proposal job
+took 0.248 seconds through the native wrapper versus 4.901 seconds in
+Python, excluding a separately measured 3.509-second compilation.
+Different random generators produce different trajectories. Giving every
+placement a full budget recovers the first plant and ranks the second
+plant's true placement second, with recovery still incomplete.
+[Kernel and timing](notes/native-wheel-search.md) · [Full-budget controls](notes/native-placement-recovery.md)
+
 ## Reproduce
 
-From the repository root, with Python 3.8 or later and its standard library:
+From the repository root, use Python 3.8 or later. Native experiments also
+require `g++` with C++17 support. Their tests skip when the compiler is absent.
 
 ```sh
 python3 experiments/periods.py
@@ -377,5 +389,6 @@ python3 experiments/fourgram_recovery.py
 python3 experiments/k4_component_connectivity.py
 python3 experiments/placement_search.py
 python3 experiments/placement_recovery.py
+python3 experiments/native_placement_recovery.py
 python3 -m unittest discover -s experiments
 ```

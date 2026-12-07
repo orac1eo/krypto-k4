@@ -1,0 +1,939 @@
+{
+  "seed_base": 23013,
+  "restarts": 3,
+  "proposals": 3000,
+  "score_order": 4,
+  "warm_start": false,
+  "trials": [
+    {
+      "trial": 0,
+      "sample": "carroll-alice@13443",
+      "truth": "ASTYOUFINDANUMBEROFBATHINGMACHINESINTHESEASOMECHILDRENDIGGINGINTHESANDWITHWOODENSPADESTHENAROWOFL",
+      "ciphertext": "DIDVKRUQTQLKAUHOVAPYMNCNVZOBMPLRXOTTVIYLOTGOMHFCPJFWTHALJMGFDTUVIYLFSMPIYEHIRFFJISPCKYPMDUIQWQPWT",
+      "cribs": [
+        [
+          22,
+          "T"
+        ],
+        [
+          23,
+          "H"
+        ],
+        [
+          24,
+          "I"
+        ],
+        [
+          25,
+          "N"
+        ],
+        [
+          26,
+          "G"
+        ],
+        [
+          27,
+          "M"
+        ],
+        [
+          28,
+          "A"
+        ],
+        [
+          29,
+          "C"
+        ],
+        [
+          30,
+          "H"
+        ],
+        [
+          31,
+          "I"
+        ],
+        [
+          32,
+          "N"
+        ],
+        [
+          33,
+          "E"
+        ],
+        [
+          34,
+          "S"
+        ],
+        [
+          64,
+          "T"
+        ],
+        [
+          65,
+          "H"
+        ],
+        [
+          66,
+          "E"
+        ],
+        [
+          67,
+          "S"
+        ],
+        [
+          68,
+          "A"
+        ],
+        [
+          69,
+          "N"
+        ],
+        [
+          70,
+          "D"
+        ],
+        [
+          71,
+          "W"
+        ],
+        [
+          72,
+          "I"
+        ],
+        [
+          73,
+          "T"
+        ],
+        [
+          74,
+          "H"
+        ]
+      ],
+      "true_alphabets": [
+        "EPZIJGSRBHULDTYNWKQMVOCAXF",
+        "TMWAGZXYEQVINCBJRUSPHFKDOL"
+      ],
+      "setting": [
+        3,
+        7,
+        5,
+        7,
+        9
+      ],
+      "placements": 185,
+      "true_placement": [
+        10,
+        9,
+        18
+      ],
+      "true_placement_rank": 1,
+      "truth_score": -156322,
+      "exact": true,
+      "hidden_correct": 73,
+      "seconds_including_verification": 2.0029230909985927,
+      "top": [
+        {
+          "score": -156322,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TYNWJVMXOCAKFEPZIQGSRBHULD",
+            "CBJRUSPHFKDOLTMWAGZXYEQVIN"
+          ],
+          "reading": "ASTYOUFINDANUMBEROFBATHINGMACHINESINTHESEASOMECHILDRENDIGGINGINTHESANDWITHWOODENSPADESTHENAROWOFL",
+          "seed": 23036,
+          "placement": [
+            10,
+            9,
+            18
+          ]
+        },
+        {
+          "score": -182381,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TYNWGXMZOCAJUEFKIQPSVRHBLD",
+            "CBJRZSPHFKDOLTMWUGAXYEQVIN"
+          ],
+          "reading": "ASTYOBLINDANDPREVAURATHINGMACHINESINTHESEASOMECHILDVENYIPPINPIFTHESANDWITHWOODENSFADESTHEFAVOWOUL",
+          "seed": 23032,
+          "placement": [
+            10,
+            9,
+            4
+          ]
+        },
+        {
+          "score": -182386,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TJNWBXMQOCAUKEPGIZFSVRHYLD",
+            "CBJRUSPHFKDOLTMZWGAXYEQVIN"
+          ],
+          "reading": "ASTJOYKINDANDMREVAKRATHINGMACHINESINTHESEASOMECHILDRENJIFFINFINTHESANDWITHWOODENSPADESTHENAVCWOEL",
+          "seed": 23034,
+          "placement": [
+            10,
+            9,
+            15
+          ]
+        },
+        {
+          "score": -191022,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TXNWJBMDRGAPKEUQICFSZOHVYL",
+            "CBWRUSPQFZJOLTGHAKDXYEMVIN"
+          ],
+          "reading": "FSRXIVKXNAAAVMWEZRKOFTHINGMACHINESINTHESEAIRUOGHIMLDEALITTENTINTHESANDWITHPRRLEASUALOSTJONABOURLY",
+          "seed": 23045,
+          "placement": [
+            10,
+            17,
+            9
+          ]
+        },
+        {
+          "score": -194158,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TYNWJVMKOCAZUEFQIGXSRPHBLD",
+            "CBJRHSPDFKAOLTMWUZGXYEQVIN"
+          ],
+          "reading": "KSBYOBLINDANGXXERNUPATHINGMACHINESINTHESEAROMACHILDREDSIXXGNQIFTHESANDWITHTOODENSFADESTHAFAROWOUL",
+          "seed": 23035,
+          "placement": [
+            10,
+            9,
+            17
+          ]
+        },
+        {
+          "score": -194244,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TDNWPQMVZXACYEUGIJKSRBHFOL",
+            "CBARUSPDFKWOLTJZMGHXYEQVIN"
+          ],
+          "reading": "VSFDZFYINLANXMMERRYBYTHINGMACHINESINTHESEASZZOXHIALGEECIPRINGINTHESANDWITHUZZLEUSUALESTOANARWWZVO",
+          "seed": 23041,
+          "placement": [
+            10,
+            11,
+            15
+          ]
+        },
+        {
+          "score": -195541,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TBNWVZMGUCALYEPKIJXSQFHROD",
+            "CBHRUSPZFKDOLTMJQWAXYEGVIN"
+          ],
+          "reading": "ASTBURYANSANDMIEQAYFATHINGMACHINESINTHESEAOUMUCHILDHERBIZXFNXINTHESANDWITHOUUDEKSPADESTHENAPARUPO",
+          "seed": 23033,
+          "placement": [
+            10,
+            9,
+            7
+          ]
+        },
+        {
+          "score": -196301,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TRNWPXMQKBAVOEFDIZGSYUHLJC",
+            "CBURMSPDFKJOLTAHQGZXYEWVIN"
+          ],
+          "reading": "QSLRKLAANSANUPWEYMOUTTHINGMACHINESINTHESEASKHUBHIMCREALITKINDITTHESANDWITHVKKCEASFACESTOATAFDLKSJ",
+          "seed": 23053,
+          "placement": [
+            10,
+            25,
+            18
+          ]
+        },
+        {
+          "score": -197012,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TJNWXCMGOQAFYEPZIVBSKDHLUR",
+            "CBWRQSPZFKMOLTAUJGHXYEDVIN"
+          ],
+          "reading": "HSYJOLLUNGANDVMEKMYDMTHINGMACHINESINTHESEASONUQHIYRGEELIMPINXIETHESANDWITHPOOREISPARESTBREANDFORU",
+          "seed": 23019,
+          "placement": [
+            10,
+            5,
+            7
+          ]
+        },
+        {
+          "score": -198998,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TVNWZCMYOPABQELGIJFSRDHXUK",
+            "CBJRUSPDFKMOLTWZAGHXYEQVIN"
+          ],
+          "reading": "YSXVOXQINKANXMMEROQDMTHINGMACHINESINTHESEASONUPHIUKSEEKIFLINGINTHESANDWITHLOOKENSLAKESTFANARYWOBU",
+          "seed": 23022,
+          "placement": [
+            10,
+            5,
+            15
+          ]
+        },
+        {
+          "score": -199599,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TFNWUQMDOYAPBEGZICKSXRHVJL",
+            "CBQRUSPWFKJOLTZHAGDXYEMVIN"
+          ],
+          "reading": "KSOFOVBHNQANVMWEXOBRKTHINGMACHINESINTHESEASOGRYHIMLBEALITTINTINTHESANDWITHPOOLEASGALESTURNATTYOUJ",
+          "seed": 23046,
+          "placement": [
+            10,
+            17,
+            14
+          ]
+        },
+        {
+          "score": -199650,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TPNWUJMDOBXZYEQGICASRFHKLV",
+            "CWJRUSPHKBQOLTGZFADXYEMVIN"
+          ],
+          "reading": "ASOPDKYUNEXPLMFERBYFATHINGMACHINESINTHESEXIOQECHILDMENTIATEXTINTHESANDWITHWOODFNSQXVYSTUFNXORCOLL",
+          "seed": 23153,
+          "placement": [
+            18,
+            17,
+            15
+          ]
+        },
+        {
+          "score": -199752,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TPNWQZMGYRAKBEFDIXUSLOHVJC",
+            "CBURMSPZFKJOLTHDAGWXYEQVIN"
+          ],
+          "reading": "DSZPYVAINCANVQNELYBOTTHINGMACHINESINTHESEASYHLRHIMCVERCITYINVITTHESANDWITHAYYCEASFACESTBUTALKWYDJ",
+          "seed": 23049,
+          "placement": [
+            10,
+            25,
+            7
+          ]
+        },
+        {
+          "score": -200156,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TBNWFVMDOYAPJEUKICGSQRHXZL",
+            "CBURQSPDFKJOLTWHAGZXYEMVIN"
+          ],
+          "reading": "DSXBOXAZNDANXFWEQOJRGTHINGMACHINESINTHESEASOURYHIMLSEALITTINKITTHESANDWITHPOOLEASUALESTFATANDPOPZ",
+          "seed": 23048,
+          "placement": [
+            10,
+            17,
+            18
+          ]
+        },
+        {
+          "score": -200203,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TQNWRVMDBKAJXEPGICFSUOHYZL",
+            "CBWRUSPHFKJOLTGZAQDXYEMVIN"
+          ],
+          "reading": "FSBQBYXJNUANYMOEUBXOFTHINGMACHINESINTHESEAIBPEKHIMLDENLITTENTINTHESANDWITHWBBLEASPALESTRONAGOZBLZ",
+          "seed": 23047,
+          "placement": [
+            10,
+            17,
+            15
+          ]
+        },
+        {
+          "score": -200204,
+          "setting": [
+            3,
+            7,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "TKNWCOMJPVAUQEFZIGXSDBHYRL",
+            "CBDRASPKFMJOLTHGQZWXYEUVIN"
+          ],
+          "reading": "NSXKMYCANSATURNEDHQBOTHINGMACHINESINTHESEAGPKDVHIMLYEVEITEFNAIDTHESANDWITHAPPLEASFALUSTGODAFUYPZR",
+          "seed": 23016,
+          "placement": [
+            10,
+            4,
+            17
+          ]
+        }
+      ],
+      "score_digest": "132d6b8350d8c8a20ba9c294944ba2dc1386c6182537c3517afaca0a39f1c164"
+    },
+    {
+      "trial": 1,
+      "sample": "carroll-alice@40329",
+      "truth": "LYLETMEALONESERPENTISAYAGAINREPEATEDTHEPIGEONBUTINAMORESUBDUEDTONEANDADDEDWITHAKINDOFSOBIVETRIEDE",
+      "ciphertext": "BMLQTNTHSYPOTSOWPVLDPEOALAWGKRLGCXVYJOJBTSRJFLDJPELBOMWJATJDOWEOTQKOFHQEUEOZBJMVIKCBETVJWHYLPFVYV",
+      "cribs": [
+        [
+          22,
+          "A"
+        ],
+        [
+          23,
+          "Y"
+        ],
+        [
+          24,
+          "A"
+        ],
+        [
+          25,
+          "G"
+        ],
+        [
+          26,
+          "A"
+        ],
+        [
+          27,
+          "I"
+        ],
+        [
+          28,
+          "N"
+        ],
+        [
+          29,
+          "R"
+        ],
+        [
+          30,
+          "E"
+        ],
+        [
+          31,
+          "P"
+        ],
+        [
+          32,
+          "E"
+        ],
+        [
+          33,
+          "A"
+        ],
+        [
+          34,
+          "T"
+        ],
+        [
+          64,
+          "O"
+        ],
+        [
+          65,
+          "N"
+        ],
+        [
+          66,
+          "E"
+        ],
+        [
+          67,
+          "A"
+        ],
+        [
+          68,
+          "N"
+        ],
+        [
+          69,
+          "D"
+        ],
+        [
+          70,
+          "A"
+        ],
+        [
+          71,
+          "D"
+        ],
+        [
+          72,
+          "D"
+        ],
+        [
+          73,
+          "E"
+        ],
+        [
+          74,
+          "D"
+        ]
+      ],
+      "true_alphabets": [
+        "OVFJQCKAYDWZXPSENHMRULBIGT",
+        "TKRIQLSZDEUPGMWOYVJAFBXHNC"
+      ],
+      "setting": [
+        4,
+        8,
+        5,
+        7,
+        9
+      ],
+      "placements": 408,
+      "true_placement": [
+        17,
+        16,
+        18
+      ],
+      "true_placement_rank": 2,
+      "truth_score": -168903,
+      "exact": false,
+      "hidden_correct": 51,
+      "seconds_including_verification": 3.2274312599984114,
+      "top": [
+        {
+          "score": -190551,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDWZJPTENHMRUVBIGSOLCQFXK",
+            "ZDEUXGMWOYVJAFBPHSCTKRIQLN"
+          ],
+          "reading": "VYVESOEAPOLETARPONSISAYAGAINREPEATEDSHEPINEONBUSYNAMORETUBDUEDSONEANDADDEDWISHAKINDOCTOBILESFIEDE",
+          "seed": 23265,
+          "placement": [
+            17,
+            16,
+            7
+          ]
+        },
+        {
+          "score": -193391,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDBKVPHENUCRQJMIGTOSWZFXL",
+            "ZNEUPGMWOYVJAFBXHSCTKRDQLI"
+          ],
+          "reading": "JYJETWEAPONEHARPENTCHAYAGAINREPEATEDTUEPINEONMETINACOREHQMDEEDTONEANDADDEDBITUALONDOWHOMISETRIEDE",
+          "seed": 23268,
+          "placement": [
+            17,
+            16,
+            18
+          ]
+        },
+        {
+          "score": -194279,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDUZVKMENHSRXPBIQTOWFJCLG",
+            "NIEUPGLWOYVJAFBXHSCTKRDQZM"
+          ],
+          "reading": "PWJETWEAKONEMARKENASMAYAGAINREPEATEDTHEKINEONCETINESOVEMXBDEEDTONEANDADDEDUPTHOGFNDOFMOBIWEARIEDE",
+          "seed": 23391,
+          "placement": [
+            25,
+            16,
+            18
+          ]
+        },
+        {
+          "score": -196432,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDWXVPCENHLRUQBIGSOMFJZKT",
+            "ZDEUPGIWOYVJAFBNHSCTKRXQLM"
+          ],
+          "reading": "QMQESNEAPONECARPENSICAYAGAINREPEATEDSHEPINEONBUSINALOVECUBDUEDSONEANDADDEDWISHOTANDOFCOBIMESRIEDE",
+          "seed": 23270,
+          "placement": [
+            17,
+            16,
+            25
+          ]
+        },
+        {
+          "score": -196851,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDBTUKMENHVRZPWIXSOFQCLJG",
+            "BXEUPGLWOYVJAFMDHSCTKRZQNI"
+          ],
+          "reading": "ANCESSEAKONEMARKENATMAYAGAINREPEATEDSHESINEONLYSINELOFEMZWDYEDSONEANDADDEDBRTHEGONDUQMOWIFEARIEDE",
+          "seed": 23387,
+          "placement": [
+            25,
+            16,
+            4
+          ]
+        },
+        {
+          "score": -201008,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDFXLPWENCVRQSUIGBOTJZMKH",
+            "MJEUPGIWOYVDAFNBHXCTKRZQLS"
+          ],
+          "reading": "UJSEBEEASONEWERPENBAWAYAGAINREPEATEDECKWIGENNUMEINAROPEMQUBMEDBONEANDADDEDFROATHANDTJWOLITEBRIEDE",
+          "seed": 23269,
+          "placement": [
+            17,
+            16,
+            20
+          ]
+        },
+        {
+          "score": -203060,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDWFQBTENHVRZPLIXSOKUCMJG",
+            "ZMEUXGLWOYVJAFBDHSCTKRPQNI"
+          ],
+          "reading": "PCCESSEABOYETARBANAFGAYAGAINREPEATEDSHEBINEONMYSENEVOTETZLDYEDSONEANDADDEDWISHUGONDOUTOLIKEAFIEDE",
+          "seed": 23388,
+          "placement": [
+            25,
+            16,
+            7
+          ]
+        },
+        {
+          "score": -203410,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDTZQKMENHSRXPVIUWOLFJCBG",
+            "XZEUPGLWOYVJAFBMHSCTKRDQNI"
+          ],
+          "reading": "PHJEWWEAKONEMARKENASMAYAGAINREPEATEDWHEKINEONCEWINESOFEMXVDEEDWONEANDADDEDTUWHNGONDOFMOVILEARIEDE",
+          "seed": 23386,
+          "placement": [
+            25,
+            16,
+            3
+          ]
+        },
+        {
+          "score": -205832,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDKSQPMENFCRXJBHGIOTLUZVW",
+            "JMEUNGSZOWVYAFBDHXCTKRPQLI"
+          ],
+          "reading": "JUJEIVEALLYEMBREANISWAYAGAINREPEATESMFZPHVEENBYMENACOMFUXBGYESIONEANDADDEDKZIWLWONDOLMOSITFISHESE",
+          "seed": 23277,
+          "placement": [
+            17,
+            18,
+            20
+          ]
+        },
+        {
+          "score": -205966,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDFTXPHENKCRUBLIGSOVWQMJZ",
+            "BXEUPGMWOYVJAFNDHICTKRZQLS"
+          ],
+          "reading": "AYBESEEABONEHERPENSTHAYAGAINREPEATEDSKESIGEONLYSINAMOREHULDYEDSONEANDADDEDFRTKAZCNDXWHOLIVESRIEDE",
+          "seed": 23264,
+          "placement": [
+            17,
+            16,
+            4
+          ]
+        },
+        {
+          "score": -206080,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDMVQPBENJHRZTXIGSOLUCFWK",
+            "MDEUNGIWOYVXAFBPHSCTKRZQLJ"
+          ],
+          "reading": "TUTESWEAPOLEBARPONSISAYAGAINREPEATEDPJCPINEBNXZPYNAHOPEUZXIZEDSONEANDADDEDMRSWLKANDOUBOMILESFIEDE",
+          "seed": 23267,
+          "placement": [
+            17,
+            16,
+            14
+          ]
+        },
+        {
+          "score": -207066,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDWTUKPENXMRSJBHVGOCLZIQF",
+            "BXEUPGMZOYVIAFWDHJCTKRSQNL"
+          ],
+          "reading": "AYBEGGEAMONEPURSENOTPAYAGAINREPEATEDQXJGHJEFNHYQHNYIORBSSBEYENGONEANDADDEDWITHAFUNDULPOLICEORHEDE",
+          "seed": 23345,
+          "placement": [
+            18,
+            23,
+            4
+          ]
+        },
+        {
+          "score": -207444,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDWKVCLENGMRXTZIUSOBFJQHP",
+            "ZDEUNGMWOJSXAFBPHLCTKRIQYV"
+          ],
+          "reading": "TYLESHEAPEBELORCOHMISAYAGAINREPEATQUIGCCIDEUNEXIYNOMOREVXZAXEDSONEANDADDEDWISEATINDOFLEXIBQMQIQUQ",
+          "seed": 23151,
+          "placement": [
+            10,
+            16,
+            14
+          ]
+        },
+        {
+          "score": -207626,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDBLQSPENHWRJUXITGOCFVMZK",
+            "JNEUPGIWOYVBAFXMHSCTKRDQZL"
+          ],
+          "reading": "WHXEGFEASONEPARSENOWPAYAGAINREPEATEDPHMBINEENIEPINYEOFEVJXTEEDGONEANDADDEDBUXKNKANDIFPOLICEORIEDE",
+          "seed": 23335,
+          "placement": [
+            18,
+            16,
+            17
+          ]
+        },
+        {
+          "score": -208303,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDTXKZVENGFRHLWUMSOJCQIBP",
+            "XBEUYGDIONZJAFWVHLCTKRPQMS"
+          ],
+          "reading": "YOVESTEALLYEVERHALFCPAYAGAINREPEATHISGEOUMEONESSENOBOXWVHWDSENSONEANDADDEDTAKGSXYNDZCVBWIJTFXUHIH",
+          "seed": 23166,
+          "placement": [
+            10,
+            23,
+            3
+          ]
+        },
+        {
+          "score": -208339,
+          "setting": [
+            4,
+            8,
+            5,
+            7,
+            9
+          ],
+          "alphabets": [
+            "AYDBQLVHENMURFPSKJTOCWXIZG",
+            "DJEUNGLPOYVZAFWXHBCTKRMQIS"
+          ],
+          "reading": "JJXETZEAPOREHERFUNASMAYAGAINREPEATEDEMZNKJENNIREONEPODSIFSTRENTONEANDADDEDBYWAKGTNDXWHOLICEASKEDE",
+          "seed": 23412,
+          "placement": [
+            25,
+            23,
+            18
+          ]
+        }
+      ],
+      "score_digest": "9df7b091de01ade41eb09b1f7602b23d655344630f50c3c01dc1d8780a05eb49"
+    }
+  ]
+}
