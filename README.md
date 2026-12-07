@@ -355,6 +355,15 @@ both full texts, including the truth absent from the earlier retained set.
 The experiment is motivated by a known development error and exhausts
 the same generic move set for every parent. [Neighborhood recovery](notes/lexical-neighbors.md)
 
+## Stage 28 — What does direct lexical optimization recover?
+
+Complete-neighborhood lexical ascent recovers the other-author placement
+finalist in three moves. Across twelve disclosed-rank diagnostics it
+recovers nine full passages, up from five. Two failures remain below truth
+and one single-letter error scores slightly above truth. Independent
+50- and 80-digit arithmetic confirms that small ranking error.
+[Refinement and numerical audit](notes/lexical-refinement.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -431,5 +440,7 @@ python3 experiments/lexical_model.py
 python3 experiments/native_placement_deeper.py
 python3 experiments/native_k4_search.py
 python3 experiments/lexical_neighbors.py
+python3 experiments/lexical_refinement.py
+python3 experiments/lexical_precision.py
 python3 -m unittest discover -s experiments
 ```

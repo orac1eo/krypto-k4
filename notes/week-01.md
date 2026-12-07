@@ -377,6 +377,14 @@ This establishes recovery for the selected neighborhoods and motivates
 new-sample evaluation of the unchanged lexical procedure.
 [Neighborhood experiment](lexical-neighbors.md)
 
+## Stage 28 and direct lexical optimization
+
+The first other-author placement case is recovered exactly after three
+legal swaps. Nine of twelve disclosed-rank diagnostics now recover in full.
+A one-letter error remains marginally above truth under the fixed lexical
+model, confirmed independently with high-precision arithmetic.
+[Refinement](lexical-refinement.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

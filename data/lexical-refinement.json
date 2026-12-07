@@ -1,0 +1,1999 @@
+{
+  "lexical_model": "data/english-words.json",
+  "max_steps": 20,
+  "sources": [
+    "data/placement-recovery-heldout.json",
+    "data/fourgram-recovery-readings.json"
+  ],
+  "selection": "strictly improving best single swap; retain current state on ties",
+  "placement_finalists": {
+    "trial": 4,
+    "sample": "edgeworth-parents@86675",
+    "setting": [
+      7,
+      11,
+      5,
+      7,
+      9
+    ],
+    "parents": 16,
+    "truth_lexical_score": -184.9923622826501,
+    "exact_endpoints": 1,
+    "endpoints": [
+      {
+        "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDOUCEURSINHERGIFTMANYAHANDFULOFCURRANTSMANYAHALFCUSTARDM",
+        "alphabets": [
+          "EHASURBOGDYICZNKQXFMPVLWTJ",
+          "FYEALSJHQINKWRZPBCXOUVDTGM"
+        ],
+        "lexical_score": -184.9923622826501,
+        "accepted_steps": 3,
+        "stop": "local optimum",
+        "labelled_evaluations": 460,
+        "distinct_readings_scored": 322,
+        "trajectory": [
+          {
+            "score": -219.57684991234842,
+            "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDAUCEJRSINHERWIFTMANRAHANDFULOFCURVANTSMANYAHALFCUSTARDM",
+            "move": null
+          },
+          {
+            "score": -200.1407676100502,
+            "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDAUCEJRSINHERWIFTMANRAHANDFULOFCURRANTSMANYAHALFCUSTARDM",
+            "move": [
+              1,
+              0,
+              10
+            ]
+          },
+          {
+            "score": -192.859694808131,
+            "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDOUCEURSINHERWIFTMANYAHANDFULOFCURRANTSMANYAHALFCUSTARDM",
+            "move": [
+              1,
+              0,
+              21
+            ]
+          },
+          {
+            "score": -184.9923622826501,
+            "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDOUCEURSINHERGIFTMANYAHANDFULOFCURRANTSMANYAHALFCUSTARDM",
+            "move": [
+              0,
+              8,
+              23
+            ]
+          }
+        ],
+        "parent_index": 0,
+        "exact": true,
+        "hidden_correct": 73
+      },
+      {
+        "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDUUCDHPSINHENGIFTRANOWHANDFULOFCUPCANTMRABYWHALFCUVIAPLR",
+        "alphabets": [
+          "EHASUPMOGDYICKNWVBFRZQLXTJ",
+          "CYEAVSJHQITKWRZPBNLOUXDFGM"
+        ],
+        "lexical_score": -236.00846746052343,
+        "accepted_steps": 3,
+        "stop": "local optimum",
+        "labelled_evaluations": 460,
+        "distinct_readings_scored": 399,
+        "trajectory": [
+          {
+            "score": -244.2295918041842,
+            "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDAUCDBKSINHENGIFTRANKWHANDFULOFCUKCANTGRARYWHALFCUVIAKLR",
+            "move": null
+          },
+          {
+            "score": -241.03567662950203,
+            "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDUUCDHKSINHENGIFTRANOWHANDFULOFCUKCANTMRAJYWHALFCUVIAKLR",
+            "move": [
+              1,
+              21,
+              23
+            ]
+          },
+          {
+            "score": -236.82557483333798,
+            "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDUUCDHPSINHENGIFTRANOWHANDFULOFCUPCANTMRAJYWHALFCUVIAPLR",
+            "move": [
+              0,
+              5,
+              13
+            ]
+          },
+          {
+            "score": -236.00846746052343,
+            "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDUUCDHPSINHENGIFTRANOWHANDFULOFCUPCANTMRABYWHALFCUVIAPLR",
+            "move": [
+              0,
+              17,
+              25
+            ]
+          }
+        ],
+        "parent_index": 2,
+        "exact": false,
+        "hidden_correct": 54
+      },
+      {
+        "reading": "IONFORHISASSISTANBECNDSHEHADMANYDEBICIOUSMPUCEXRSINHERVWFTMANEAHANDFULOFCURRANTSMANYAHABACUSTARDM",
+        "alphabets": [
+          "EHASURLOVDYICKNQGZFMXWBPTJ",
+          "BYEALSJHQINKWRZPFCXOUVDTGM"
+        ],
+        "lexical_score": -241.75795366020188,
+        "accepted_steps": 5,
+        "stop": "local optimum",
+        "labelled_evaluations": 690,
+        "distinct_readings_scored": 586,
+        "trajectory": [
+          {
+            "score": -270.36964100983903,
+            "reading": "IONFORHISASSISTANZECNDSHEHADMANYDEZICIOUSMAUCEJRSINHERGWFTMANRAHANDFULOFCURIANTSMANYAHAZACUSTARDM",
+            "move": null
+          },
+          {
+            "score": -251.23551275238717,
+            "reading": "IONFORHISASSISTANZECNDSHEHADMANYDEZICIOUSMAUCEJRSINHERGWFTMANRAHANDFULOFCURRANTSMANYAHAZACUSTARDM",
+            "move": [
+              1,
+              10,
+              16
+            ]
+          },
+          {
+            "score": -243.14661026038377,
+            "reading": "IONFORHISASSISTANBECNDSHEHADMANYDEBICIOUSMAUCEJRSINHERGWFTMANRAHANDFULOFCURRANTSMANYAHABACUSTARDM",
+            "move": [
+              0,
+              17,
+              22
+            ]
+          },
+          {
+            "score": -241.75868698428033,
+            "reading": "IONFORHISASSISTANBECNDSHEHADMANYDEBICIOUSMPUCEVRSINHERGWFTMANEAHANDFULOFCURRANTSMANYAHABACUSTARDM",
+            "move": [
+              1,
+              16,
+              21
+            ]
+          },
+          {
+            "score": -241.75802337479723,
+            "reading": "IONFORHISASSISTANBECNDSHEHADMANYDEBICIOUSMPUCEGRSINHERVWFTMANEAHANDFULOFCURRANTSMANYAHABACUSTARDM",
+            "move": [
+              0,
+              8,
+              20
+            ]
+          },
+          {
+            "score": -241.75795366020188,
+            "reading": "IONFORHISASSISTANBECNDSHEHADMANYDEBICIOUSMPUCEXRSINHERVWFTMANEAHANDFULOFCURRANTSMANYAHABACUSTARDM",
+            "move": [
+              0,
+              16,
+              20
+            ]
+          }
+        ],
+        "parent_index": 4,
+        "exact": false,
+        "hidden_correct": 62
+      },
+      {
+        "reading": "IOIFORHIEASSISTANCEANDSHEHADMANYDELICGOUSDOUDEURSINHERGIFTBANYSHANDFULOFCURRANTSBANYSHALFCUUWARYB",
+        "alphabets": [
+          "EHASURPOGDYICQNKVZFBMXLJTW",
+          "FYEALSJHQINKWRZPBCXOUGDVTM"
+        ],
+        "lexical_score": -256.58097810844134,
+        "accepted_steps": 5,
+        "stop": "local optimum",
+        "labelled_evaluations": 690,
+        "distinct_readings_scored": 536,
+        "trajectory": [
+          {
+            "score": -280.14458604634103,
+            "reading": "IOOFORHILASSISTANCEANDSHEHADMANYDELICUOUSDOURPURSINHETWIFTPANYSHANDFULOFCURVANTSPANYSHALFCUUXARYP",
+            "move": null
+          },
+          {
+            "score": -264.9739015325543,
+            "reading": "IOOFORHILASSISTANCEANDSHEHADMANYDELICUOUSDOURUURSINHEDWIFTPANYSHANDFULOFCURRANTSPANYSHALFCUUXARYP",
+            "move": [
+              1,
+              10,
+              21
+            ]
+          },
+          {
+            "score": -259.6268609405015,
+            "reading": "IOIFORHIEASSISTANCEANDSHEHADMANYDELICWOUSDOUDEURSINHERWIFTPANYSHANDFULOFCURRANTSPANYSHALFCUUXARYP",
+            "move": [
+              1,
+              17,
+              21
+            ]
+          },
+          {
+            "score": -257.0987236672559,
+            "reading": "IOIFORHIEASSISTANCEANDSHEHADMANYDELICGOUSDOUDEURSINHERGIFTPANYSHANDFULOFCURRANTSPANYSHALFCUUXARYP",
+            "move": [
+              0,
+              8,
+              21
+            ]
+          },
+          {
+            "score": -256.6844877066153,
+            "reading": "IOIFORHIEASSISTANCEANDSHEHADMANYDELICGOUSDOUDEURSINHERGIFTPANYSHANDFULOFCURRANTSPANYSHALFCUUWARYP",
+            "move": [
+              0,
+              21,
+              25
+            ]
+          },
+          {
+            "score": -256.58097810844134,
+            "reading": "IOIFORHIEASSISTANCEANDSHEHADMANYDELICGOUSDOUDEURSINHERGIFTBANYSHANDFULOFCURRANTSBANYSHALFCUUWARYB",
+            "move": [
+              0,
+              6,
+              19
+            ]
+          }
+        ],
+        "parent_index": 1,
+        "exact": false,
+        "hidden_correct": 61
+      },
+      {
+        "reading": "IONFORHISASSISTANVEBNDSHEHADMANYDEBICIOUSSPUCEKRSINHERXRFTMANEAHANDFULOFCURWANTSMANYAHABCCUSTARDM",
+        "alphabets": [
+          "EHASURVOXDYICQNGLZFMKWBPTJ",
+          "NYEALSJHQIBKWRZPFCXOUVDTGM"
+        ],
+        "lexical_score": -261.77722827542186,
+        "accepted_steps": 6,
+        "stop": "local optimum",
+        "labelled_evaluations": 805,
+        "distinct_readings_scored": 710,
+        "trajectory": [
+          {
+            "score": -275.0614638702498,
+            "reading": "IONFORHISASSISTANGEVNDSHEHADMANYDEVICIOUSSAUCEJRSINHERBRFTMANRAHANDFULOFCURIANTSMANYAHAVCCUSTARDM",
+            "move": null
+          },
+          {
+            "score": -268.59530418293593,
+            "reading": "IONFORHISASSISTANGEBNDSHEHADMANYDEBICIOUSSAUCEJRSINHERVRFTMANRAHANDFULOFCURIANTSMANYAHABCCUSTARDM",
+            "move": [
+              0,
+              8,
+              22
+            ]
+          },
+          {
+            "score": -262.45159651240175,
+            "reading": "IONFORHISASSISTANGEBNDSHEHADMANYDEBICIOUSSAUCEJRSINHERVRFTMANRAHANDFULOFCURWANTSMANYAHABCCUSTARDM",
+            "move": [
+              1,
+              0,
+              16
+            ]
+          },
+          {
+            "score": -261.9036459467013,
+            "reading": "IONFORHISASSISTANGEBNDSHEHADMANYDEBICIOUSSPUCEZRSINHERVRFTMANEAHANDFULOFCURWANTSMANYAHABCCUSTARDM",
+            "move": [
+              1,
+              16,
+              21
+            ]
+          },
+          {
+            "score": -261.7775620966002,
+            "reading": "IONFORHISASSISTANVEBNDSHEHADMANYDEBICIOUSSPUCEZRSINHERGRFTMANEAHANDFULOFCURWANTSMANYAHABCCUSTARDM",
+            "move": [
+              0,
+              6,
+              8
+            ]
+          },
+          {
+            "score": -261.7772291797854,
+            "reading": "IONFORHISASSISTANVEBNDSHEHADMANYDEBICIOUSSPUCEZRSINHERXRFTMANEAHANDFULOFCURWANTSMANYAHABCCUSTARDM",
+            "move": [
+              0,
+              8,
+              15
+            ]
+          },
+          {
+            "score": -261.77722827542186,
+            "reading": "IONFORHISASSISTANVEBNDSHEHADMANYDEBICIOUSSPUCEKRSINHERXRFTMANEAHANDFULOFCURWANTSMANYAHABCCUSTARDM",
+            "move": [
+              0,
+              17,
+              20
+            ]
+          }
+        ],
+        "parent_index": 3,
+        "exact": false,
+        "hidden_correct": 61
+      },
+      {
+        "reading": "IPSFPLHIFASSISGATCEANDSHEHADMANYDEVICEPUSDPUHEURSINHERGIFTBANYSHANDFULOFCURRANTSSANYSHALFCUUWARYB",
+        "alphabets": [
+          "EHASURVPGDYICQNZJOFBMXLKTW",
+          "FYEAVSJHQINKWGZPBCXOULDRTM"
+        ],
+        "lexical_score": -270.9555912471958,
+        "accepted_steps": 10,
+        "stop": "local optimum",
+        "labelled_evaluations": 1265,
+        "distinct_readings_scored": 1143,
+        "trajectory": [
+          {
+            "score": -289.13394289796923,
+            "reading": "IXXFXWHILASSISTAKCEANDSHEHADMANYDEVILUXUSDMURDORSINHENTIFTSANGSHANDFULOFCURRANKSSANYSHALFCUUJARYP",
+            "move": null
+          },
+          {
+            "score": -280.3795815032809,
+            "reading": "IXXFXWHILASSISKATCEANDSHEHADMANYDEVILUXUSDMURDORSINHENKIFKSANGSHANDFULOFCURRANTSSANYSHALFCUUJARYP",
+            "move": [
+              0,
+              8,
+              24
+            ]
+          },
+          {
+            "score": -277.849658580377,
+            "reading": "IXBFXWHIRASSISKATCEANDSHEHADMANYDEVILQXUSDMUNEORSINHERKIFKSANGSHANDFULOFCURRANTSSANYSHALFCUUJARYP",
+            "move": [
+              1,
+              0,
+              17
+            ]
+          },
+          {
+            "score": -276.1195170320464,
+            "reading": "IXSFXWHIFASSISKATCEANDSHEHADMANYDEVILEXUSDXUHEURSINHERKIFKSANYSHANDFULOFCURRANTSSANYSHALFCUUJARYP",
+            "move": [
+              1,
+              0,
+              13
+            ]
+          },
+          {
+            "score": -274.9909911670882,
+            "reading": "IPSFPWHIFASSISKATCEANDSHEHADMANYDEVILEPUSDPUHEURSINHERKIFKSANYSHANDFULOFCURRANTSSANYSHALFCUUJARYX",
+            "move": [
+              0,
+              7,
+              19
+            ]
+          },
+          {
+            "score": -274.29752790115015,
+            "reading": "IPSFPRHIFASSISKATCEANDSHEHADMANYDEVICEPUSDPUHEURSINHERKIFTXANYSHANDFULOFCURRANTSSANYSHALFCUUJARYX",
+            "move": [
+              1,
+              4,
+              20
+            ]
+          },
+          {
+            "score": -271.76883638418303,
+            "reading": "IPSFPRHIFASSISGATCEANDSHEHADMANYDEVICEPUSDPUHEURSINHERGIFTXANYSHANDFULOFCURRANTSSANYSHALFCUUJARYX",
+            "move": [
+              0,
+              8,
+              23
+            ]
+          },
+          {
+            "score": -271.3411248221435,
+            "reading": "IPSFPRHIFASSISGATCEANDSHEHADMANYDEVICEPUSDPUHEURSINHERGIFTWANYSHANDFULOFCURRANTSSANYSHALFCUUJARYW",
+            "move": [
+              0,
+              19,
+              21
+            ]
+          },
+          {
+            "score": -271.33777106198863,
+            "reading": "IPSFPRHIFASSISGATCEANDSHEHADMANYDEVICEPUSDPUHEURSINHERGIFTWANYSHANDFULOFCURRANTSSANYSHALFCUUBARYW",
+            "move": [
+              0,
+              16,
+              25
+            ]
+          },
+          {
+            "score": -270.9555926166109,
+            "reading": "IPSFPRHIFASSISGATCEANDSHEHADMANYDEVICEPUSDPUHEURSINHERGIFTBANYSHANDFULOFCURRANTSSANYSHALFCUUWARYB",
+            "move": [
+              0,
+              19,
+              25
+            ]
+          },
+          {
+            "score": -270.9555912471958,
+            "reading": "IPSFPLHIFASSISGATCEANDSHEHADMANYDEVICEPUSDPUHEURSINHERGIFTBANYSHANDFULOFCURRANTSSANYSHALFCUUWARYB",
+            "move": [
+              1,
+              4,
+              21
+            ]
+          }
+        ],
+        "parent_index": 6,
+        "exact": false,
+        "hidden_correct": 53
+      },
+      {
+        "reading": "IONFORHISASSISTANBESNDSHEHADMANYDEWIPIOUSYOUCSURSINHEXXCFHWANYPHANDFULOFCURBANTHGACYPHAWGCUVIARWG",
+        "alphabets": [
+          "EHASURMOXDYICBNPVQFGKJWLTZ",
+          "FYEALSJHQITKWRZPXBNOCVDUGM"
+        ],
+        "lexical_score": -277.83703321427356,
+        "accepted_steps": 10,
+        "stop": "local optimum",
+        "labelled_evaluations": 1265,
+        "distinct_readings_scored": 1190,
+        "trajectory": [
+          {
+            "score": -297.46386150868904,
+            "reading": "IONFORHISASSISPANGESNDSHEHADMANYDEVICIOUSYOUCHURSINHEMWCFPQANYTHANDFULOFCURIANPMQABYTHAVQCUJIARVQ",
+            "move": null
+          },
+          {
+            "score": -291.9772918771126,
+            "reading": "IONFORHISASSISTANGESNDSHEHADMANYDEVICIOUSYOUCHURSINHEMWCFTQANYPHANDFULOFCURIANTMQABYPHAVQCUJIARVQ",
+            "move": [
+              0,
+              15,
+              24
+            ]
+          },
+          {
+            "score": -285.6675220514589,
+            "reading": "IONFORHISASSISTANGESNDSHEHADMANYDEVIPIOUSYOUCHURSINHEMWCFHVANYPHANDFULOFCURIANTMQABYPHAVQCUJIARVQ",
+            "move": [
+              1,
+              20,
+              23
+            ]
+          },
+          {
+            "score": -282.788309057498,
+            "reading": "IONFORHISASSISTANGESNDSHEHADMANYDEWIPIOUSYOUCHURSINHEMVCFHWANYPHANDFULOFCURIANTMQABYPHAWQCUJIARWQ",
+            "move": [
+              0,
+              8,
+              22
+            ]
+          },
+          {
+            "score": -280.66126551924367,
+            "reading": "IONFORHISASSISTANBESNDSHEHADMANYDEWIPIOUSYOUCHURSINHEMVCFHWANYPHANDFULOFCURIANTMQAGYPHAWQCUJIARWQ",
+            "move": [
+              0,
+              13,
+              17
+            ]
+          },
+          {
+            "score": -277.96657431397875,
+            "reading": "IONFORHISASSISTANBESNDSHEHADMANYDEWIPIOUSYOUCZURSINHEUVCFHWANYPHANDFULOFCURBANTMQAGYPHAWQCUJIARWQ",
+            "move": [
+              1,
+              16,
+              18
+            ]
+          },
+          {
+            "score": -277.87136189002575,
+            "reading": "IONFORHISASSISTANBESNDSHEHADMANYDEWIPIOUSYOUCZURSINHEUVCFHWANYPHANDFULOFCURBANTMGAQYPHAWGCUJIARWG",
+            "move": [
+              0,
+              17,
+              19
+            ]
+          },
+          {
+            "score": -277.84551585373396,
+            "reading": "IONFORHISASSISTANBESNDSHEHADMANYDEWIPIOUSYOUCUURSINHEDVCFHWANYPHANDFULOFCURBANTHGACYPHAWGCUJIARWG",
+            "move": [
+              1,
+              16,
+              21
+            ]
+          },
+          {
+            "score": -277.8372261092164,
+            "reading": "IONFORHISASSISTANBESNDSHEHADMANYDEWIPIOUSYOUCSURSINHEVVCFHWANYPHANDFULOFCURBANTHGACYPHAWGCUJIARWG",
+            "move": [
+              1,
+              20,
+              21
+            ]
+          },
+          {
+            "score": -277.8371400341675,
+            "reading": "IONFORHISASSISTANBESNDSHEHADMANYDEWIPIOUSYOUCSURSINHEJJCFHWANYPHANDFULOFCURBANTHGACYPHAWGCUVIARWG",
+            "move": [
+              0,
+              8,
+              16
+            ]
+          },
+          {
+            "score": -277.83703321427356,
+            "reading": "IONFORHISASSISTANBESNDSHEHADMANYDEWIPIOUSYOUCSURSINHEXXCFHWANYPHANDFULOFCURBANTHGACYPHAWGCUVIARWG",
+            "move": [
+              0,
+              8,
+              21
+            ]
+          }
+        ],
+        "parent_index": 5,
+        "exact": false,
+        "hidden_correct": 50
+      },
+      {
+        "reading": "IPSFPOHIFASSISTARCEANDSHEHADMANYDEVICEPUSDRUHEARSINHERBIFOWANBEHANDFULOFCURRANOSYANYEHALFCUHLARPW",
+        "alphabets": [
+          "EHASURKPBDYICVNTJMFWZGLXOQ",
+          "VYEARSJHQINKWGZPBCXOUTDLFM"
+        ],
+        "lexical_score": -279.48383096561815,
+        "accepted_steps": 5,
+        "stop": "local optimum",
+        "labelled_evaluations": 690,
+        "distinct_readings_scored": 611,
+        "trajectory": [
+          {
+            "score": -290.9168325420088,
+            "reading": "IGYFGHHIWASSISTARCEANDSHEHADMANYDEVIRGGUSDRUBEARSINHERBIFMCANBEHANDFULOFCURVANOPYAKYEHALFCUHLARGQ",
+            "move": null
+          },
+          {
+            "score": -282.7875762291999,
+            "reading": "IGSFGHHIFASSISTARCEANDSHEHADMANYDEVICEGUSDRUHEARSINHERBIFOQANBEHANDFULOFCURVANOPYAKYEHALFCUHLARGQ",
+            "move": [
+              1,
+              13,
+              20
+            ]
+          },
+          {
+            "score": -281.5165556510315,
+            "reading": "IPSFPHHIFASSISTARCEANDSHEHADMANYDEVICEPUSDRUHEARSINHERBIFOQANBEHANDFULOFCURVANOGYAKYEHALFCUHLARPQ",
+            "move": [
+              0,
+              7,
+              21
+            ]
+          },
+          {
+            "score": -280.47997763238845,
+            "reading": "IPSFPHHIFASSISTARCEANDSHEHADMANYDEVICEPUSDRUHEARSINHERBIFOQANBEHANDFULOFCURRANOSYANYEHALFCUHLARPQ",
+            "move": [
+              1,
+              10,
+              18
+            ]
+          },
+          {
+            "score": -279.9525907108023,
+            "reading": "IPSFPOHIFASSISTARCEANDSHEHADMANYDEVICEPUSDRUHEARSINHERBIFOQANBEHANDFULOFCURRANOSYANYEHALFCUHLARPQ",
+            "move": [
+              1,
+              0,
+              23
+            ]
+          },
+          {
+            "score": -279.48383096561815,
+            "reading": "IPSFPOHIFASSISTARCEANDSHEHADMANYDEVICEPUSDRUHEARSINHERBIFOWANBEHANDFULOFCURRANOSYANYEHALFCUHLARPW",
+            "move": [
+              0,
+              19,
+              25
+            ]
+          }
+        ],
+        "parent_index": 9,
+        "exact": false,
+        "hidden_correct": 49
+      },
+      {
+        "reading": "IOXFORHISATSITPUNCEANDSHEHADMANYDELICKOUTDTUNRESTINHEPVIFPRANGEHANDFULOFCUSCANPWRAEYEHALFCUHLASOR",
+        "alphabets": [
+          "EHATUSGOVDYICKNWXMFRJQLZPB",
+          "GYEAXSJHQICKWRZPBNLOUTFVDM"
+        ],
+        "lexical_score": -279.81113248748557,
+        "accepted_steps": 4,
+        "stop": "local optimum",
+        "labelled_evaluations": 575,
+        "distinct_readings_scored": 514,
+        "trajectory": [
+          {
+            "score": -289.13602643269206,
+            "reading": "IOWFORHISATSITPUNCEANDSHEHADMANYDELICKOUTDTUNGESTINHEIVIFPRANGEHANDFULOFCUSBANPARAKYEHALFCUHLASOR",
+            "move": null
+          },
+          {
+            "score": -282.8761099872343,
+            "reading": "IOWFORHISATSITPUNCEANDSHEHADMANYDELICKOUTDTUNRESTINHEPVIFPRANGEHANDFULOFCUSBANPARAKYEHALFCUHLASOR",
+            "move": [
+              1,
+              10,
+              23
+            ]
+          },
+          {
+            "score": -280.2702404774091,
+            "reading": "IOWFORHISATSITPUNCEANDSHEHADMANYDELICKOUTDTUNRESTINHEPVIFPRANGEHANDFULOFCUSCANPZRAEYEHALFCUHLASOR",
+            "move": [
+              1,
+              4,
+              17
+            ]
+          },
+          {
+            "score": -279.81113365801355,
+            "reading": "IOXFORHISATSITPUNCEANDSHEHADMANYDELICKOUTDTUNRESTINHEPVIFPRANGEHANDFULOFCUSCANPZRAEYEHALFCUHLASOR",
+            "move": [
+              0,
+              16,
+              23
+            ]
+          },
+          {
+            "score": -279.81113248748557,
+            "reading": "IOXFORHISATSITPUNCEANDSHEHADMANYDELICKOUTDTUNRESTINHEPVIFPRANGEHANDFULOFCUSCANPWRAEYEHALFCUHLASOR",
+            "move": [
+              0,
+              15,
+              23
+            ]
+          }
+        ],
+        "parent_index": 8,
+        "exact": false,
+        "hidden_correct": 42
+      },
+      {
+        "reading": "IONFOTHISASSISLANNEUNDSHEHADMANYDEMIPIOUSIUUCRHTSINHELPKFXVANOTHANDFULOFCUTCANLWRABYTHAMXCUWHATCR",
+        "alphabets": [
+          "EHASUTWOPDYICKNVJBFRXQMZLG",
+          "TYEALSJHQICKWRZPUNBOVXDFGM"
+        ],
+        "lexical_score": -279.9418379066895,
+        "accepted_steps": 10,
+        "stop": "local optimum",
+        "labelled_evaluations": 1265,
+        "distinct_readings_scored": 1150,
+        "trajectory": [
+          {
+            "score": -298.23412039776275,
+            "reading": "IONFOTHISASSISLANNEUNDSHEHADMANYDEMICIOUSIAUCEPTSINHETGQFLRANTTHANDFULOFCUTIANLGRARYTHAMBCUWHATCR",
+            "move": null
+          },
+          {
+            "score": -292.0628104331127,
+            "reading": "IONFOTHISASSISLANNEUNDSHEHADMANYDEMICIOUSIUUCEHTSINHETGQFLRANOTHANDFULOFCUTIANLWRAVYTHAMBCUWHATCR",
+            "move": [
+              1,
+              21,
+              23
+            ]
+          },
+          {
+            "score": -289.3397280373218,
+            "reading": "IONFOTHISASSISLANNEUNDSHEHADMANYDEMICIOUSIUUCPHTSINHEUGQFLRANOTHANDFULOFCUTCANLWRAVYTHAMBCUWHATCR",
+            "move": [
+              1,
+              16,
+              17
+            ]
+          },
+          {
+            "score": -288.60913682117433,
+            "reading": "IONFOTHISASSISLANNEUNDSHEHADMANYDEMICIOUSIUUCGHTSINHEUPQFLRANOTHANDFULOFCUTCANLWRAVYTHAMBCUWHATCR",
+            "move": [
+              0,
+              8,
+              25
+            ]
+          },
+          {
+            "score": -282.4436561541838,
+            "reading": "IONFOTHISASSISLANNEUNDSHEHADMANYDEMIPIOUSIUUCSHTSINHEPPQFBJANOTHANDFULOFCUTCANLWRAVYTHAMBCUWHATCR",
+            "move": [
+              1,
+              16,
+              20
+            ]
+          },
+          {
+            "score": -279.97662135687847,
+            "reading": "IONFOTHISASSISLANNEUNDSHEHADMANYDEMIPIOUSIUUCRHTSINHELPQFBJANOTHANDFULOFCUTCANLWRAVYTHAMBCUWHATCR",
+            "move": [
+              1,
+              10,
+              20
+            ]
+          },
+          {
+            "score": -279.9455006574722,
+            "reading": "IONFOTHISASSISLANNEUNDSHEHADMANYDEMIPIOUSIUUCRHTSINHELPQFVJANOTHANDFULOFCUTCANLWRABYTHAMVCUWHATCR",
+            "move": [
+              0,
+              17,
+              20
+            ]
+          },
+          {
+            "score": -279.94406916422616,
+            "reading": "IONFOTHISASSISLANNEUNDSHEHADMANYDEMIPIOUSIUUCRHTSINHELPQFVKANOTHANDFULOFCUTCANLWRABYTHAMVCUWHATCR",
+            "move": [
+              0,
+              15,
+              16
+            ]
+          },
+          {
+            "score": -279.9433379826803,
+            "reading": "IONFOTHISASSISLANNEUNDSHEHADMANYDEMIPIOUSIUUCRHTSINHELPVFQKANOTHANDFULOFCUTCANLWRABYTHAMQCUWHATCR",
+            "move": [
+              0,
+              13,
+              20
+            ]
+          },
+          {
+            "score": -279.9433317059276,
+            "reading": "IONFOTHISASSISLANNEUNDSHEHADMANYDEMIPIOUSIUUCRHTSINHELPVFXKANOTHANDFULOFCUTCANLWRABYTHAMXCUWHATCR",
+            "move": [
+              0,
+              20,
+              21
+            ]
+          },
+          {
+            "score": -279.9418379066895,
+            "reading": "IONFOTHISASSISLANNEUNDSHEHADMANYDEMIPIOUSIUUCRHTSINHELPKFXVANOTHANDFULOFCUTCANLWRABYTHAMXCUWHATCR",
+            "move": [
+              0,
+              13,
+              15
+            ]
+          }
+        ],
+        "parent_index": 13,
+        "exact": false,
+        "hidden_correct": 41
+      },
+      {
+        "reading": "IONFORHISASSITLANNEUNDSHEHADMANYDEVILIOUSITUCMXWSINHELPZFYRANEAHANDFULOFCURBANLAMAZYAHABXCUSLVRDM",
+        "alphabets": [
+          "EHASURGOPDYICZNJBKFMXQVTLW",
+          "JYEALSUHQICKWRZPFXBOVNDTGM"
+        ],
+        "lexical_score": -281.4908952315874,
+        "accepted_steps": 3,
+        "stop": "local optimum",
+        "labelled_evaluations": 460,
+        "distinct_readings_scored": 420,
+        "trajectory": [
+          {
+            "score": -294.2869779402378,
+            "reading": "IONFORHISASSITLANNEUNDSHEHADMANYDEVICIOUSIAUCMKKSINHELPZFLMANRAHANDFULOFCURIANLAMAZYAHABXCUSLVRDM",
+            "move": null
+          },
+          {
+            "score": -285.50489560908807,
+            "reading": "IONFORHISASSITLANNEUNDSHEHADMANYDEVILIOUSIAUCMKKSINHELPZFYRANRAHANDFULOFCURIANLAMAZYAHABXCUSLVRDM",
+            "move": [
+              1,
+              6,
+              20
+            ]
+          },
+          {
+            "score": -281.49091001897364,
+            "reading": "IONFORHISASSITLANNEUNDSHEHADMANYDEVILIOUSITUCMXKSINHELPZFYRANEAHANDFULOFCURBANLAMAZYAHABXCUSLVRDM",
+            "move": [
+              1,
+              16,
+              21
+            ]
+          },
+          {
+            "score": -281.4908952315874,
+            "reading": "IONFORHISASSITLANNEUNDSHEHADMANYDEVILIOUSITUCMXWSINHELPZFYRANEAHANDFULOFCURBANLAMAZYAHABXCUSLVRDM",
+            "move": [
+              0,
+              17,
+              25
+            ]
+          }
+        ],
+        "parent_index": 12,
+        "exact": false,
+        "hidden_correct": 48
+      },
+      {
+        "reading": "IRPFRNHIWASSISVATCEANDSHEHADMANYDEXIXTRUSDRUGBUTSINHEOPIFKMANYSHANDFULOFCUTCANOPYABYSHALFCUUKATYB",
+        "alphabets": [
+          "EHASUTGRPDYICXNVZQFBMJLWOK",
+          "FYEARSJHQICKWLZPBNGOVUDXTM"
+        ],
+        "lexical_score": -281.83446343193486,
+        "accepted_steps": 8,
+        "stop": "local optimum",
+        "labelled_evaluations": 1035,
+        "distinct_readings_scored": 991,
+        "trajectory": [
+          {
+            "score": -298.11175489643443,
+            "reading": "IZPFZJHIWASSISTARCEANDSHEHADMANYDEVIVRZUSDZUQEURSINHERPIFXMANYSHANDFULOFCURRANOPYABYSHALFCUUXARYB",
+            "move": null
+          },
+          {
+            "score": -292.71303940541975,
+            "reading": "IZPFZJHIWASSISTARCEANDSHEHADMANYDEVIVRZUSDZUQBURSINHEOPIFXMANYSHANDFULOFCURCANOPYABYSHALFCUUXARYB",
+            "move": [
+              1,
+              10,
+              17
+            ]
+          },
+          {
+            "score": -285.0451805777724,
+            "reading": "IZPFZJHIWASSISRATCEANDSHEHADMANYDEVIVTZUSDZUQBUTSINHEOPIFXMANYSHANDFULOFCUTCANOPYABYSHALFCUUXATYB",
+            "move": [
+              0,
+              5,
+              15
+            ]
+          },
+          {
+            "score": -284.4958078038215,
+            "reading": "IRPFRJHIWASSISZATCEANDSHEHADMANYDEVIVTRUSDRUQBUTSINHEOPIFXMANYSHANDFULOFCUTCANOPYABYSHALFCUUXATYB",
+            "move": [
+              0,
+              7,
+              15
+            ]
+          },
+          {
+            "score": -281.8876863951534,
+            "reading": "IRPFRJHIWASSISZATCEANDSHEHADMANYDEVIVTRUSDRUGBUTSINHEOPIFXMANYSHANDFULOFCUTCANOPYABYSHALFCUUXATYB",
+            "move": [
+              0,
+              6,
+              17
+            ]
+          },
+          {
+            "score": -281.84307778185354,
+            "reading": "IRPFRJHIWASSISVATCEANDSHEHADMANYDEZIZTRUSDRUGBUTSINHEOPIFXMANYSHANDFULOFCUTCANOPYABYSHALFCUUXATYB",
+            "move": [
+              0,
+              13,
+              15
+            ]
+          },
+          {
+            "score": -281.83554951942443,
+            "reading": "IRPFRJHIWASSISVATCEANDSHEHADMANYDEXIXTRUSDRUGBUTSINHEOPIFZMANYSHANDFULOFCUTCANOPYABYSHALFCUUZATYB",
+            "move": [
+              0,
+              13,
+              25
+            ]
+          },
+          {
+            "score": -281.834464578319,
+            "reading": "IRPFRJHIWASSISVATCEANDSHEHADMANYDEXIXTRUSDRUGBUTSINHEOPIFKMANYSHANDFULOFCUTCANOPYABYSHALFCUUKATYB",
+            "move": [
+              0,
+              16,
+              25
+            ]
+          },
+          {
+            "score": -281.83446343193486,
+            "reading": "IRPFRNHIWASSISVATCEANDSHEHADMANYDEXIXTRUSDRUGBUTSINHEOPIFKMANYSHANDFULOFCUTCANOPYABYSHALFCUUKATYB",
+            "move": [
+              1,
+              13,
+              20
+            ]
+          }
+        ],
+        "parent_index": 7,
+        "exact": false,
+        "hidden_correct": 42
+      },
+      {
+        "reading": "IONFORHITATSITSXNCEANDSHEHADMANYDELINIOUTDAUCMJKTINHEIWIFERANKVHANDFULOFCUKRANSTBANYVHALFCUPIAKLB",
+        "alphabets": [
+          "EHATUKMOWDYICZNVPGFBQRLXSJ",
+          "NYEAVSJHQITKWRZPBDXOLFUCGM"
+        ],
+        "lexical_score": -283.32506979615073,
+        "accepted_steps": 10,
+        "stop": "local optimum",
+        "labelled_evaluations": 1265,
+        "distinct_readings_scored": 1191,
+        "trajectory": [
+          {
+            "score": -300.3065440974082,
+            "reading": "IOKFORHIDAJSIJSBNCEANDSHEHADMANYDELINGOUJDUUFUHXJINHEDWIFERANOTHANDFULOFCUXPANSJPANYTHALFCUVIAXLP",
+            "move": null
+          },
+          {
+            "score": -293.1952817930681,
+            "reading": "IONFORHIJAJSIJSBNCEANDSHEHADMANYDELINIOUJDUUCUHXJINHEDWIFERANOTHANDFULOFCUXQANSJPANYTHALFCUVIAXLP",
+            "move": [
+              1,
+              4,
+              24
+            ]
+          },
+          {
+            "score": -289.8941637734583,
+            "reading": "IONFORHITATSITSBNCEANDSHEHADMANYDELINIOUTDUUCUHXTINHEDWIFERANOJHANDFULOFCUXQANSTPANYJHALFCUVIAXLP",
+            "move": [
+              0,
+              3,
+              15
+            ]
+          },
+          {
+            "score": -286.5326218474578,
+            "reading": "IONFORHITATSITSBNCEANDSHEHADMANYDELINIOUTDAUCMQXTINHEIWIFERANXJHANDFULOFCUXQANSTPANYJHALFCUVIAXLP",
+            "move": [
+              1,
+              21,
+              23
+            ]
+          },
+          {
+            "score": -284.2951367858956,
+            "reading": "IONFORHITATSITSBNCEANDSHEHADMANYDELINIOUTDAUCMQKTINHEIWIFERANKJHANDFULOFCUKQANSTPANYJHALFCUVIAKLP",
+            "move": [
+              0,
+              5,
+              20
+            ]
+          },
+          {
+            "score": -283.7789501779328,
+            "reading": "IONFORHITATSITSBNCEANDSHEHADMANYDELINIOUTDAUCMQKTINHEIWIFERANKJHANDFULOFCUKQANSTVANYJHALFCUPIAKLV",
+            "move": [
+              0,
+              16,
+              19
+            ]
+          },
+          {
+            "score": -283.5071798941431,
+            "reading": "IONFORHITATSITSVNCEANDSHEHADMANYDELINIOUTDAUCMQKTINHEIWIFERANKJHANDFULOFCUKQANSTBANYJHALFCUPIAKLB",
+            "move": [
+              0,
+              19,
+              23
+            ]
+          },
+          {
+            "score": -283.34733836262126,
+            "reading": "IONFORHITATSITSJNCEANDSHEHADMANYDELINIOUTDAUCMQKTINHEIWIFERANKVHANDFULOFCUKQANSTBANYVHALFCUPIAKLB",
+            "move": [
+              0,
+              15,
+              23
+            ]
+          },
+          {
+            "score": -283.32518150201025,
+            "reading": "IONFORHITATSITSJNCEANDSHEHADMANYDELINIOUTDAUCMQKTINHEIWIFERANKVHANDFULOFCUKRANSTBANYVHALFCUPIAKLB",
+            "move": [
+              1,
+              0,
+              4
+            ]
+          },
+          {
+            "score": -283.32507069916363,
+            "reading": "IONFORHITATSITSXNCEANDSHEHADMANYDELINIOUTDAUCMQKTINHEIWIFERANKVHANDFULOFCUKRANSTBANYVHALFCUPIAKLB",
+            "move": [
+              0,
+              20,
+              23
+            ]
+          },
+          {
+            "score": -283.32506979615073,
+            "reading": "IONFORHITATSITSXNCEANDSHEHADMANYDELINIOUTDAUCMJKTINHEIWIFERANKVHANDFULOFCUKRANSTBANYVHALFCUPIAKLB",
+            "move": [
+              0,
+              20,
+              25
+            ]
+          }
+        ],
+        "parent_index": 14,
+        "exact": false,
+        "hidden_correct": 45
+      },
+      {
+        "reading": "OBCFBWHOHATSOYAXFCEANDSHEHADMANYDEEOLDBUTDBUYUUCTONHEDIOFITANYTHANDFULOFCUPHANGTVANYTHATFCUUJDPYR",
+        "alphabets": [
+          "EHATUPQBIDYOCZNKXSFRMWLVGJ",
+          "FYEAUSNHQIDKWJZPBRXOLCGVTM"
+        ],
+        "lexical_score": -287.2378662455819,
+        "accepted_steps": 8,
+        "stop": "local optimum",
+        "labelled_evaluations": 1035,
+        "distinct_readings_scored": 991,
+        "trajectory": [
+          {
+            "score": -301.23007402956796,
+            "reading": "OPCFPWHOHATSOMAKFCEANDSHEHADMANYDEEOLDPUTDPUYXULTONHEMIOFITANYTHANDFULOFCUVIANGTRANYTHABFCUUJZVYZ",
+            "move": null
+          },
+          {
+            "score": -293.14351798715694,
+            "reading": "OPCFPWHOHATSOYAKFCEANDSHEHADMANYDEEOLDPUTDPUYXUCTONHEMIOFITANYTHANDFULOFCUVFANGTRANYTHATFCUUJDVYZ",
+            "move": [
+              1,
+              13,
+              23
+            ]
+          },
+          {
+            "score": -290.4403405276234,
+            "reading": "OBCFBWHOHATSOYAKFCEANDSHEHADMANYDEEOLDBUTDBUYXUCTONHEMIOFITANYTHANDFULOFCUVFANGTRANYTHATFCUUJDVYZ",
+            "move": [
+              0,
+              7,
+              13
+            ]
+          },
+          {
+            "score": -288.69269582311205,
+            "reading": "OBCFBWHOHATSOYAKFCEANDSHEHADMANYDEEOLDBUTDBUYXUCTONHEMIOFITANYTHANDFULOFCUPFANGTRANYTHATFCUUJDPYZ",
+            "move": [
+              0,
+              5,
+              13
+            ]
+          },
+          {
+            "score": -287.6883449049573,
+            "reading": "OBCFBWHOHATSOYAKFCEANDSHEHADMANYDEEOLDBUTDBUYQUCTONHEOIOFITANYTHANDFULOFCUPHANGTRANYTHATFCUUJDPYZ",
+            "move": [
+              1,
+              6,
+              23
+            ]
+          },
+          {
+            "score": -287.32963664487175,
+            "reading": "OBCFBWHOHATSOYAKFCEANDSHEHADMANYDEEOLDBUTDBUYQUCTONHEOIOFITANYTHANDFULOFCUPHANGTZANYTHATFCUUJDPYR",
+            "move": [
+              0,
+              19,
+              23
+            ]
+          },
+          {
+            "score": -287.24944664361277,
+            "reading": "OBCFBWHOHATSOYAKFCEANDSHEHADMANYDEEOLDBUTDBUYUUCTONHEDIOFITANYTHANDFULOFCUPHANGTZANYTHATFCUUJDPYR",
+            "move": [
+              1,
+              21,
+              23
+            ]
+          },
+          {
+            "score": -287.237867027932,
+            "reading": "OBCFBWHOHATSOYAKFCEANDSHEHADMANYDEEOLDBUTDBUYUUCTONHEDIOFITANYTHANDFULOFCUPHANGTVANYTHATFCUUJDPYR",
+            "move": [
+              0,
+              13,
+              23
+            ]
+          },
+          {
+            "score": -287.2378662455819,
+            "reading": "OBCFBWHOHATSOYAXFCEANDSHEHADMANYDEEOLDBUTDBUYUUCTONHEDIOFITANYTHANDFULOFCUPHANGTVANYTHATFCUUJDPYR",
+            "move": [
+              0,
+              15,
+              16
+            ]
+          }
+        ],
+        "parent_index": 11,
+        "exact": false,
+        "hidden_correct": 29
+      },
+      {
+        "reading": "IBYFBWHIPASSISMALCEANDSHEHADMANYDEUIFBBUSDRUTEARSINHERTIFUPANTOHANDFULOFCURTANGOHAEYOHALFCUVIARLW",
+        "alphabets": [
+          "EHASURMBTDYICJNOVXFWKQLZGP",
+          "UYEAXSJHQITKWNZPBCLOGRDVFM"
+        ],
+        "lexical_score": -288.14893135745325,
+        "accepted_steps": 6,
+        "stop": "local optimum",
+        "labelled_evaluations": 805,
+        "distinct_readings_scored": 724,
+        "trajectory": [
+          {
+            "score": -293.50523573548486,
+            "reading": "IVTFVQHIPASSISMALCEANDSHEHADMANYDEUIFRVUSDRUMEARSINHERTIFUWANTOHANDFULOFCURTANGTHABYOHALFCUZIARLB",
+            "move": null
+          },
+          {
+            "score": -289.67226328637105,
+            "reading": "IVTFVQHIWASSISMALCEANDSHEHADMANYDEUIFRVUSDRUMEARSINHERTIFUPANTOHANDFULOFCURTANGTHABYOHALFCUZIARLB",
+            "move": [
+              0,
+              23,
+              25
+            ]
+          },
+          {
+            "score": -289.2468863267517,
+            "reading": "IVTFVQHIWASSISMALCEANDSHEHADMANYDEUIFRVUSDRUMEARSINHERTIFUPANTOHANDFULOFCURTANGOHAEYOHALFCUZIARLB",
+            "move": [
+              1,
+              4,
+              23
+            ]
+          },
+          {
+            "score": -288.8582498331151,
+            "reading": "IVYFVBHIPASSISMALCEANDSHEHADMANYDEUIFVVUSDRUTEARSINHERTIFUPANTOHANDFULOFCURTANGOHAEYOHALFCUZIARLB",
+            "move": [
+              1,
+              18,
+              20
+            ]
+          },
+          {
+            "score": -288.54317894985485,
+            "reading": "IVYFVWHIPASSISMALCEANDSHEHADMANYDEUIFVVUSDRUTEARSINHERTIFUPANTOHANDFULOFCURTANGOHAEYOHALFCUZIARLW",
+            "move": [
+              0,
+              19,
+              23
+            ]
+          },
+          {
+            "score": -288.1492677971947,
+            "reading": "IBYFBWHIPASSISMALCEANDSHEHADMANYDEUIFBBUSDRUTEARSINHERTIFUPANTOHANDFULOFCURTANGOHAEYOHALFCUZIARLW",
+            "move": [
+              0,
+              7,
+              23
+            ]
+          },
+          {
+            "score": -288.14893135745325,
+            "reading": "IBYFBWHIPASSISMALCEANDSHEHADMANYDEUIFBBUSDRUTEARSINHERTIFUPANTOHANDFULOFCURTANGOHAEYOHALFCUVIARLW",
+            "move": [
+              0,
+              16,
+              23
+            ]
+          }
+        ],
+        "parent_index": 15,
+        "exact": false,
+        "hidden_correct": 44
+      },
+      {
+        "reading": "WPCFPNHWHATSWHXCICEANDSHEHADMANYDEJWSDPUTDPUYBUTTWNHEIXWFVMANYTHANDFULOFCURSANIATASYTHAMFCUUVERYB",
+        "alphabets": [
+          "EHATURJPXDYWCSNKZOFBMGLQIV",
+          "FYEAJSDHQICKWLZPBXNOVUGRTM"
+        ],
+        "lexical_score": -293.11232865302316,
+        "accepted_steps": 5,
+        "stop": "local optimum",
+        "labelled_evaluations": 690,
+        "distinct_readings_scored": 653,
+        "trajectory": [
+          {
+            "score": -302.2151823234428,
+            "reading": "WPCFPGHWHATSWHICKCEANDSHEHADMANYDEJWYDPUTDPUYBUTTWNHEKIWFLOANYTHANDFULOFCURIANKATASYTHAMFCUUVERYB",
+            "move": null
+          },
+          {
+            "score": -299.0349449796508,
+            "reading": "WPCFPGHWHATSWHICKCEANDSHEHADMANYDEJWRDPUTDPUYBUTTWNHEKIWFOCANYTHANDFULOFCURSANKATASYTHAMFCUUVERYB",
+            "move": [
+              1,
+              13,
+              18
+            ]
+          },
+          {
+            "score": -295.36634058932896,
+            "reading": "WPCFPGHWHATSWHKCICEANDSHEHADMANYDEJWRDPUTDPUYBUTTWNHEIKWFOCANYTHANDFULOFCURSANIATASYTHAMFCUUVERYB",
+            "move": [
+              0,
+              8,
+              24
+            ]
+          },
+          {
+            "score": -293.1127231471975,
+            "reading": "WPCFPGHWHATSWHKCICEANDSHEHADMANYDEJWSDPUTDPUYBUTTWNHEIKWFVMANYTHANDFULOFCURSANIATASYTHAMFCUUVERYB",
+            "move": [
+              1,
+              13,
+              21
+            ]
+          },
+          {
+            "score": -293.11233060002314,
+            "reading": "WPCFPGHWHATSWHXCICEANDSHEHADMANYDEJWSDPUTDPUYBUTTWNHEIXWFVMANYTHANDFULOFCURSANIATASYTHAMFCUUVERYB",
+            "move": [
+              0,
+              8,
+              15
+            ]
+          },
+          {
+            "score": -293.11232865302316,
+            "reading": "WPCFPNHWHATSWHXCICEANDSHEHADMANYDEJWSDPUTDPUYBUTTWNHEIXWFVMANYTHANDFULOFCURSANIATASYTHAMFCUUVERYB",
+            "move": [
+              1,
+              13,
+              20
+            ]
+          }
+        ],
+        "parent_index": 10,
+        "exact": false,
+        "hidden_correct": 31
+      }
+    ]
+  },
+  "disclosed_rank_diagnostics": [
+    {
+      "trial": 0,
+      "sample": "carroll-alice@13443",
+      "setting": [
+        3,
+        7,
+        5,
+        7,
+        9
+      ],
+      "parents": 1,
+      "truth_lexical_score": -168.86742176991487,
+      "exact_endpoints": 1,
+      "endpoints": [
+        {
+          "reading": "ASTYOUFINDANUMBEROFBATHINGMACHINESINTHESEASOMECHILDRENDIGGINGINTHESANDWITHWOODENSPADESTHENAROWOFL",
+          "alphabets": [
+            "EPZIKGSRBHULDTYNWXQMVOCAJF",
+            "TMWAGZXYEQVINCBJRUSPHFKDOL"
+          ],
+          "lexical_score": -168.86742176991487,
+          "accepted_steps": 0,
+          "stop": "local optimum",
+          "labelled_evaluations": 137,
+          "distinct_readings_scored": 122,
+          "trajectory": [
+            {
+              "score": -168.86742176991487,
+              "reading": "ASTYOUFINDANUMBEROFBATHINGMACHINESINTHESEASOMECHILDRENDIGGINGINTHESANDWITHWOODENSPADESTHENAROWOFL",
+              "move": null
+            }
+          ],
+          "parent_index": 0,
+          "exact": true,
+          "hidden_correct": 73
+        }
+      ],
+      "group": "development"
+    },
+    {
+      "trial": 1,
+      "sample": "carroll-alice@40329",
+      "setting": [
+        4,
+        8,
+        5,
+        7,
+        9
+      ],
+      "parents": 1,
+      "truth_lexical_score": -189.75841940703262,
+      "exact_endpoints": 0,
+      "endpoints": [
+        {
+          "reading": "BYBETMEABONESERPENTMSAYAGAINREPEATEDTHEPIGEONLETINAMORESCLDEEDTONEANDADDEDWITHAVFNDOFSOLIKETRIEDE",
+          "alphabets": [
+            "OKFZQUVAYDWXJPSENHMRCBLIGT",
+            "TKRDQLSZIEUPGMWOYVJAFBXHNC"
+          ],
+          "lexical_score": -220.17869366502916,
+          "accepted_steps": 8,
+          "stop": "local optimum",
+          "labelled_evaluations": 1449,
+          "distinct_readings_scored": 1331,
+          "trajectory": [
+            {
+              "score": -257.6392417007201,
+              "reading": "BYBETOEAPONEWARPENTLWAYAGAINREPEATEDTHEPINEONLRTINAMOREWSLDREDTONEANDADDEDUGTHAVINDOFWOLIKETRIEDE",
+              "move": null
+            },
+            {
+              "score": -248.05950854809677,
+              "reading": "BYBETOEAPONEWARPENTMWAYAGAINREPEATEDTHEPINEONLETINAMOREWSLDEEDTONEANDADDEDUGTHAVKNDOFWOLIKETRIEDE",
+              "move": [
+                1,
+                3,
+                7
+              ]
+            },
+            {
+              "score": -245.5459123765775,
+              "reading": "BYBETOEAPONESARPENTMSAYAGAINREPEATEDTHEPINEONLETINAMORESWLDEEDTONEANDADDEDUGTHAVKNDOFSOLIKETRIEDE",
+              "move": [
+                0,
+                14,
+                20
+              ]
+            },
+            {
+              "score": -229.9799944363668,
+              "reading": "BYBETMEABONESERPENTMSAYAGAINREPEATEDTHEPIGEONLETINAMORESWLDEEDTONEANDADDEDUGTHAVKNDOFSOLIKETRIEDE",
+              "move": [
+                1,
+                6,
+                24
+              ]
+            },
+            {
+              "score": -229.88398022398243,
+              "reading": "BYBETMEABONESERPENTMSAYAGAINREPEATEDTHEPIGEONLETINAMORESVLDEEDTONEANDADDEDUGTHAWKNDOFSOLIKETRIEDE",
+              "move": [
+                0,
+                6,
+                20
+              ]
+            },
+            {
+              "score": -229.88346701922936,
+              "reading": "BYBETMEABONESERPENTMSAYAGAINREPEATEDTHEPIGEONLETINAMORESVLDEEDTONEANDADDEDCGTHAWKNDOFSOLIKETRIEDE",
+              "move": [
+                0,
+                5,
+                10
+              ]
+            },
+            {
+              "score": -229.88335281485743,
+              "reading": "BYBETMEABONESERPENTMSAYAGAINREPEATEDTHEPIGEONLETINAMORESCLDEEDTONEANDADDEDVGTHAWKNDOFSOLIKETRIEDE",
+              "move": [
+                0,
+                10,
+                20
+              ]
+            },
+            {
+              "score": -229.8534658148446,
+              "reading": "BYBETMEABONESERPENTMSAYAGAINREPEATEDTHEPIGEONLETINAMORESCLDEEDTONEANDADDEDVITHAWFNDOFSOLIKETRIEDE",
+              "move": [
+                1,
+                7,
+                8
+              ]
+            },
+            {
+              "score": -220.17869366502916,
+              "reading": "BYBETMEABONESERPENTMSAYAGAINREPEATEDTHEPIGEONLETINAMORESCLDEEDTONEANDADDEDWITHAVFNDOFSOLIKETRIEDE",
+              "move": [
+                0,
+                6,
+                10
+              ]
+            }
+          ],
+          "parent_index": 0,
+          "exact": false,
+          "hidden_correct": 60
+        }
+      ],
+      "group": "development"
+    },
+    {
+      "trial": 2,
+      "sample": "carroll-alice@67216",
+      "setting": [
+        5,
+        9,
+        5,
+        7,
+        9
+      ],
+      "parents": 1,
+      "truth_lexical_score": -202.10974639904836,
+      "exact_endpoints": 1,
+      "endpoints": [
+        {
+          "reading": "ERABBITWHOWASPEEPINGANXIOUSLYINTOHERFACEVERYSAIDALICEWHERESTHEDUCHESSHUSHHUSHSAIDTHERABBITINALOWH",
+          "alphabets": [
+            "JVYUKZIFSRLQMDAEHNOTWPBXGC",
+            "PIYBGWCTMVAZDXOKLJNFEQSHUR"
+          ],
+          "lexical_score": -202.10974639904836,
+          "accepted_steps": 0,
+          "stop": "local optimum",
+          "labelled_evaluations": 120,
+          "distinct_readings_scored": 110,
+          "trajectory": [
+            {
+              "score": -202.10974639904836,
+              "reading": "ERABBITWHOWASPEEPINGANXIOUSLYINTOHERFACEVERYSAIDALICEWHERESTHEDUCHESSHUSHHUSHSAIDTHERABBITINALOWH",
+              "move": null
+            }
+          ],
+          "parent_index": 0,
+          "exact": true,
+          "hidden_correct": 73
+        }
+      ],
+      "group": "development"
+    },
+    {
+      "trial": 3,
+      "sample": "carroll-alice@94102",
+      "setting": [
+        6,
+        10,
+        5,
+        7,
+        9
+      ],
+      "parents": 1,
+      "truth_lexical_score": -171.535713501694,
+      "exact_endpoints": 1,
+      "endpoints": [
+        {
+          "reading": "DTHEKINGWHENDIDYOUBEGINTHEHATTERLOOKEDATTHEMARCHHAREWHOHADFOLLOWEDHIMINTOTHECOURTARMINARMWITHTHED",
+          "alphabets": [
+            "HTODNKPZRECMQWULAGIVXJSYBF",
+            "ZDFLRONEYITUPAGMHQVXSKWBJC"
+          ],
+          "lexical_score": -171.535713501694,
+          "accepted_steps": 1,
+          "stop": "local optimum",
+          "labelled_evaluations": 240,
+          "distinct_readings_scored": 190,
+          "trajectory": [
+            {
+              "score": -181.92905696318493,
+              "reading": "DTHEKINGWHENDIDYOUVEGINTHEHATTERLOOKEDATTHEMARCHHAREWHOHADFOLLOWEDHIMINTOTHECOURTARMINARMWITHTHED",
+              "move": null
+            },
+            {
+              "score": -171.535713501694,
+              "reading": "DTHEKINGWHENDIDYOUBEGINTHEHATTERLOOKEDATTHEMARCHHAREWHOHADFOLLOWEDHIMINTOTHECOURTARMINARMWITHTHED",
+              "move": [
+                0,
+                19,
+                24
+              ]
+            }
+          ],
+          "parent_index": 0,
+          "exact": true,
+          "hidden_correct": 73
+        }
+      ],
+      "group": "development"
+    },
+    {
+      "trial": 4,
+      "sample": "edgeworth-parents@86675",
+      "setting": [
+        7,
+        11,
+        5,
+        7,
+        9
+      ],
+      "parents": 1,
+      "truth_lexical_score": -184.9923622826501,
+      "exact_endpoints": 1,
+      "endpoints": [
+        {
+          "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDOUCEURSINHERGIFTMANYAHANDFULOFCURRANTSMANYAHALFCUSTARDM",
+          "alphabets": [
+            "WVLQTJEHASURPOGDYICXNKZBFM",
+            "UVDTGMFYEALSJHQINKWRZPBCXO"
+          ],
+          "lexical_score": -184.9923622826501,
+          "accepted_steps": 3,
+          "stop": "local optimum",
+          "labelled_evaluations": 460,
+          "distinct_readings_scored": 322,
+          "trajectory": [
+            {
+              "score": -219.57684991234842,
+              "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDAUCEJRSINHERWIFTMANRAHANDFULOFCURVANTSMANYAHALFCUSTARDM",
+              "move": null
+            },
+            {
+              "score": -200.1407676100502,
+              "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDAUCEJRSINHERWIFTMANRAHANDFULOFCURRANTSMANYAHALFCUSTARDM",
+              "move": [
+                1,
+                6,
+                16
+              ]
+            },
+            {
+              "score": -192.859694808131,
+              "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDOUCEURSINHERWIFTMANYAHANDFULOFCURRANTSMANYAHALFCUSTARDM",
+              "move": [
+                1,
+                1,
+                6
+              ]
+            },
+            {
+              "score": -184.9923622826501,
+              "reading": "IONFORHISASSISTANCEANDSHEHADMANYDELICIOUSDOUCEURSINHERGIFTMANYAHANDFULOFCURRANTSMANYAHALFCUSTARDM",
+              "move": [
+                0,
+                0,
+                14
+              ]
+            }
+          ],
+          "parent_index": 0,
+          "exact": true,
+          "hidden_correct": 73
+        }
+      ],
+      "group": "heldout authors"
+    },
+    {
+      "trial": 5,
+      "sample": "edgeworth-parents@260025",
+      "setting": [
+        8,
+        12,
+        5,
+        7,
+        9
+      ],
+      "parents": 1,
+      "truth_lexical_score": -161.99611947720078,
+      "exact_endpoints": 1,
+      "endpoints": [
+        {
+          "reading": "TOHISDEPARTUREFORKINGSCOLLEGECAMBRIDGETODEFRAYWHICHEXPENSETHEPRODUCEOFTHEMONTEMWASPRESENTEDTOHIMT",
+          "alphabets": [
+            "RVZCSYMGTEILUOXNBJQAFPKHWD",
+            "GJFEHLXPDABQVNOMWZCYKUTSRI"
+          ],
+          "lexical_score": -161.99611947720078,
+          "accepted_steps": 0,
+          "stop": "local optimum",
+          "labelled_evaluations": 92,
+          "distinct_readings_scored": 86,
+          "trajectory": [
+            {
+              "score": -161.99611947720078,
+              "reading": "TOHISDEPARTUREFORKINGSCOLLEGECAMBRIDGETODEFRAYWHICHEXPENSETHEPRODUCEOFTHEMONTEMWASPRESENTEDTOHIMT",
+              "move": null
+            }
+          ],
+          "parent_index": 0,
+          "exact": true,
+          "hidden_correct": 73
+        }
+      ],
+      "group": "heldout authors"
+    },
+    {
+      "trial": 6,
+      "sample": "edgeworth-parents@433375",
+      "setting": [
+        9,
+        13,
+        5,
+        7,
+        9
+      ],
+      "parents": 1,
+      "truth_lexical_score": -163.39990863146306,
+      "exact_endpoints": 1,
+      "endpoints": [
+        {
+          "reading": "ICKSTEPINHERETOTHENEXTROOMWITHTHISCANDLEANDYOULLBEEQUIPPEDINANINSTANTONLYJUSTCHANGECLOTHESWITHTHE",
+          "alphabets": [
+            "ZCSTQMLBYKJNWVRAEPOHFXGDUI",
+            "GFQMELWIOHVZUTXDANRBPJKCSY"
+          ],
+          "lexical_score": -163.39990863146306,
+          "accepted_steps": 6,
+          "stop": "local optimum",
+          "labelled_evaluations": 1015,
+          "distinct_readings_scored": 953,
+          "trajectory": [
+            {
+              "score": -198.94081060748888,
+              "reading": "ICQSTEPINHERETOTHENEXTROOMWITHTHISLANDLEANSYFULLKEEPUIPPETINANINSTANTONLYJUSTCHANGECLOTHESWITHTHE",
+              "move": null
+            },
+            {
+              "score": -192.66364047655128,
+              "reading": "ICQSTEPINHERETOTHENEXTROOMWITHTHISCANDLEANDYFULLKEEPUIPPEYINANINSTANTONLYJUSTCHANGECLOTHESWITHTHE",
+              "move": [
+                1,
+                2,
+                7
+              ]
+            },
+            {
+              "score": -188.5018899587578,
+              "reading": "ICQSTEPINHERETOTHENEXTROOMWITHTHISCANDLEANDYOULLKEEPUIPPEJINANINSTANTONLYJUSTCHANGECLOTHESWITHTHE",
+              "move": [
+                1,
+                7,
+                9
+              ]
+            },
+            {
+              "score": -185.7521632704552,
+              "reading": "ICKSTEPINHERETOTHENEXTROOMWITHTHISCANDLEANDYOULLQEEPUIPPEJINANINSTANTONLYJUSTCHANGECLOTHESWITHTHE",
+              "move": [
+                0,
+                7,
+                9
+              ]
+            },
+            {
+              "score": -184.57247537764854,
+              "reading": "ICKSTEPINHERETOTHENEXTROOMWITHTHISCANDLEANDYOULLBEEPUIPPEJINANINSTANTONLYJUSTCHANGECLOTHESWITHTHE",
+              "move": [
+                0,
+                0,
+                7
+              ]
+            },
+            {
+              "score": -184.54033617214031,
+              "reading": "ICKSTEPINHERETOTHENEXTROOMWITHTHISCANDLEANDYOULLBEEZUIPPEDINANINSTANTONLYJUSTCHANGECLOTHESWITHTHE",
+              "move": [
+                1,
+                9,
+                22
+              ]
+            },
+            {
+              "score": -163.39990863146306,
+              "reading": "ICKSTEPINHERETOTHENEXTROOMWITHTHISCANDLEANDYOULLBEEQUIPPEDINANINSTANTONLYJUSTCHANGECLOTHESWITHTHE",
+              "move": [
+                0,
+                0,
+                4
+              ]
+            }
+          ],
+          "parent_index": 0,
+          "exact": true,
+          "hidden_correct": 73
+        }
+      ],
+      "group": "heldout authors"
+    },
+    {
+      "trial": 7,
+      "sample": "edgeworth-parents@606725",
+      "setting": [
+        10,
+        14,
+        5,
+        7,
+        9
+      ],
+      "parents": 1,
+      "truth_lexical_score": -166.00977775539312,
+      "exact_endpoints": 1,
+      "endpoints": [
+        {
+          "reading": "ILLINGLYCRIEDFRANCISCOTHATIMAYHAVETHEPLEASUREOFGIVINGTOYOURFATHERWITHMYOWNHANDSTHISFINEBUNCHOFGRA",
+          "alphabets": [
+            "TFKDBSEJORPNXCWLVYQIZUMHAG",
+            "OSYWLHZKXUERJFTCVGDIANMBQP"
+          ],
+          "lexical_score": -166.00977775539312,
+          "accepted_steps": 1,
+          "stop": "local optimum",
+          "labelled_evaluations": 204,
+          "distinct_readings_scored": 178,
+          "trajectory": [
+            {
+              "score": -178.52115743049404,
+              "reading": "ILLINGLYCRIEDFRANCISCOTHATIMAYHAVETHEPLEASUREOFGIVINGTOYOURFATHERWITHMYOWNHANDSTHISFINEJUNCHOFGRA",
+              "move": null
+            },
+            {
+              "score": -166.00977775539312,
+              "reading": "ILLINGLYCRIEDFRANCISCOTHATIMAYHAVETHEPLEASUREOFGIVINGTOYOURFATHERWITHMYOWNHANDSTHISFINEBUNCHOFGRA",
+              "move": [
+                0,
+                4,
+                7
+              ]
+            }
+          ],
+          "parent_index": 0,
+          "exact": true,
+          "hidden_correct": 73
+        }
+      ],
+      "group": "heldout authors"
+    },
+    {
+      "trial": 8,
+      "sample": "whitman-leaves@67771",
+      "setting": [
+        11,
+        15,
+        5,
+        7,
+        9
+      ],
+      "parents": 1,
+      "truth_lexical_score": -183.20389634577097,
+      "exact_endpoints": 0,
+      "endpoints": [
+        {
+          "reading": "PDBPNVNGXBLMNEWSOIMARTYRSTHEMOTHEROFKLDCONDEMNDOORBYITCHAPRNTWITHDRYWOODHERCHILDRENGBKINGOLDMLHUP",
+          "alphabets": [
+            "YBWXMEKRGSCUPOHDZJFIANQTLV",
+            "IVPBTUMGNFKQREWXZOSJLYACHD"
+          ],
+          "lexical_score": -256.9456617631748,
+          "accepted_steps": 6,
+          "stop": "local optimum",
+          "labelled_evaluations": 1309,
+          "distinct_readings_scored": 1238,
+          "trajectory": [
+            {
+              "score": -267.57023666382577,
+              "reading": "PDBPNQNJPBLMNEWSOIMARTYRSTHEMOTHEROUDLDCONDEMNDFORBYITCHAPRNTWITHDRYWOODHERCHILDRENGBZINGOLDMLHXP",
+              "move": null
+            },
+            {
+              "score": -262.5595389521492,
+              "reading": "PDBPNQNGVBLMNEWSOIMARTYRSTHEMOTHEROUZLDCONDEMNDOORBYITCHAPRNTWITHDRYWOODHERCHILDRENGBZINGOLDMLHXP",
+              "move": [
+                1,
+                0,
+                17
+              ]
+            },
+            {
+              "score": -259.0556520653217,
+              "reading": "PDBPNQNGVBLMNEWSOIMARTYRSTHEMOTHEROFZLDCONDEMNDOORBYITCHAPRNTWITHDRYWOODHERCHILDRENGBZINGOLDMLHXP",
+              "move": [
+                0,
+                18,
+                22
+              ]
+            },
+            {
+              "score": -257.5673590915732,
+              "reading": "PDBPNQNGVBLMNEWSOIMARTYRSTHEMOTHEROFKLDCONDEMNDOORBYITCHAPRNTWITHDRYWOODHERCHILDRENGBKINGOLDMLHXP",
+              "move": [
+                0,
+                6,
+                16
+              ]
+            },
+            {
+              "score": -256.94566310564954,
+              "reading": "PDBPNQNGVBLMNEWSOIMARTYRSTHEMOTHEROFKLDCONDEMNDOORBYITCHAPRNTWITHDRYWOODHERCHILDRENGBKINGOLDMLHUP",
+              "move": [
+                0,
+                11,
+                22
+              ]
+            },
+            {
+              "score": -256.94566176457056,
+              "reading": "PDBPNXNGVBLMNEWSOIMARTYRSTHEMOTHEROFKLDCONDEMNDOORBYITCHAPRNTWITHDRYWOODHERCHILDRENGBKINGOLDMLHUP",
+              "move": [
+                0,
+                22,
+                25
+              ]
+            },
+            {
+              "score": -256.9456617631748,
+              "reading": "PDBPNVNGXBLMNEWSOIMARTYRSTHEMOTHEROFKLDCONDEMNDOORBYITCHAPRNTWITHDRYWOODHERCHILDRENGBKINGOLDMLHUP",
+              "move": [
+                0,
+                3,
+                25
+              ]
+            }
+          ],
+          "parent_index": 0,
+          "exact": false,
+          "hidden_correct": 50
+        }
+      ],
+      "group": "heldout authors"
+    },
+    {
+      "trial": 9,
+      "sample": "whitman-leaves@203313",
+      "setting": [
+        12,
+        16,
+        5,
+        7,
+        9
+      ],
+      "parents": 1,
+      "truth_lexical_score": -151.55084051626756,
+      "exact_endpoints": 1,
+      "endpoints": [
+        {
+          "reading": "HEKNOWSTHETHOUGHTSASSHEPASSESNOTHINGISCONCEALDFROMHERSHEISNONETHELESSCONSIDERATEORFRIENDLYTHEREFO",
+          "alphabets": [
+            "YCQEVIFXRGMOBATSUKDHWPLZNJ",
+            "XTPCHJYOISKAFNVRZQEGDUBMLW"
+          ],
+          "lexical_score": -151.55084051626756,
+          "accepted_steps": 0,
+          "stop": "local optimum",
+          "labelled_evaluations": 142,
+          "distinct_readings_scored": 127,
+          "trajectory": [
+            {
+              "score": -151.55084051626756,
+              "reading": "HEKNOWSTHETHOUGHTSASSHEPASSESNOTHINGISCONCEALDFROMHERSHEISNONETHELESSCONSIDERATEORFRIENDLYTHEREFO",
+              "move": null
+            }
+          ],
+          "parent_index": 0,
+          "exact": true,
+          "hidden_correct": 73
+        }
+      ],
+      "group": "heldout authors"
+    },
+    {
+      "trial": 10,
+      "sample": "whitman-leaves@338855",
+      "setting": [
+        13,
+        17,
+        5,
+        7,
+        9
+      ],
+      "parents": 1,
+      "truth_lexical_score": -183.7161667428943,
+      "exact_endpoints": 0,
+      "endpoints": [
+        {
+          "reading": "LLIBRINGTHEEASONGTHATWHENTHOUMUSTINDEEDCOMECOMEUNFALTERINGLXAPPROACHSTRONGDELIVERESSWHENITISSOWHE",
+          "alphabets": [
+            "POCMZNHGRYVLWBSFIQAUKXDTEJ",
+            "JHRVBUWPKELYFXZOADSGMTNQCI"
+          ],
+          "lexical_score": -183.71581459309192,
+          "accepted_steps": 2,
+          "stop": "local optimum",
+          "labelled_evaluations": 285,
+          "distinct_readings_scored": 238,
+          "trajectory": [
+            {
+              "score": -206.88567638185364,
+              "reading": "LLIBRINGTHEEASONGTHATWHENTHOUMUSTINDEEDCOMECOMEUNVALTERINGLYAPPROACHSTRONGDELIFERESSWHENITISSOWHE",
+              "move": null
+            },
+            {
+              "score": -183.7161667428943,
+              "reading": "LLIBRINGTHEEASONGTHATWHENTHOUMUSTINDEEDCOMECOMEUNFALTERINGLYAPPROACHSTRONGDELIVERESSWHENITISSOWHE",
+              "move": [
+                0,
+                10,
+                15
+              ]
+            },
+            {
+              "score": -183.71581459309192,
+              "reading": "LLIBRINGTHEEASONGTHATWHENTHOUMUSTINDEEDCOMECOMEUNFALTERINGLXAPPROACHSTRONGDELIVERESSWHENITISSOWHE",
+              "move": [
+                0,
+                9,
+                21
+              ]
+            }
+          ],
+          "parent_index": 0,
+          "exact": false,
+          "hidden_correct": 72
+        }
+      ],
+      "group": "heldout authors"
+    },
+    {
+      "trial": 11,
+      "sample": "whitman-leaves@474397",
+      "setting": [
+        14,
+        18,
+        5,
+        7,
+        9
+      ],
+      "parents": 1,
+      "truth_lexical_score": -170.8507845108526,
+      "exact_endpoints": 1,
+      "endpoints": [
+        {
+          "reading": "SITUPONTHEGROUNDORINWATERORFIREORINTHESPIRITOFMANORINTHEMEATANDBLOODMEDITATINGAMONGLIARSANDRETREA",
+          "alphabets": [
+            "FPTNXSHKZDAYIJUCGEVLQBRMWO",
+            "HPLZKNJFGDVXOWMYTQUEIRBACS"
+          ],
+          "lexical_score": -170.8507845108526,
+          "accepted_steps": 0,
+          "stop": "local optimum",
+          "labelled_evaluations": 142,
+          "distinct_readings_scored": 114,
+          "trajectory": [
+            {
+              "score": -170.8507845108526,
+              "reading": "SITUPONTHEGROUNDORINWATERORFIREORINTHESPIRITOFMANORINTHEMEATANDBLOODMEDITATINGAMONGLIARSANDRETREA",
+              "move": null
+            }
+          ],
+          "parent_index": 0,
+          "exact": true,
+          "hidden_correct": 73
+        }
+      ],
+      "group": "heldout authors"
+    }
+  ]
+}
