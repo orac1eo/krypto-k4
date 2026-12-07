@@ -1,0 +1,1357 @@
+{
+  "stage": 63,
+  "period": 26,
+  "clue_positions": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+  ],
+  "catalogue_seed": 63001,
+  "catalogue_selection": "sample 64 lexicographically sorted reversal representatives; each pair ordered by global ID",
+  "nested_sizes": [
+    16,
+    64,
+    128
+  ],
+  "labels": [
+    {
+      "local_id": 0,
+      "global_id": 27018,
+      "alphabet": "FLUTERKYPOSABCDGHIJMNQVWXZ",
+      "recipe": [
+        "FLUTTER",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 1,
+      "global_id": 27019,
+      "alphabet": "ZXWVQNMJIHGDCBASOPYKRETULF",
+      "recipe": [
+        "FLUTTER",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 2,
+      "global_id": 47918,
+      "alphabet": "OUTRANKYPSBCDEFGHIJLMQVWXZ",
+      "recipe": [
+        "OUTRAN",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 3,
+      "global_id": 47919,
+      "alphabet": "ZXWVQMLJIHGFEDCBSPYKNARTUO",
+      "recipe": [
+        "OUTRAN",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 4,
+      "global_id": 66536,
+      "alphabet": "SUTAINEDBCFGHJKLMOPQRVWXYZ",
+      "recipe": [
+        "SUSTAINED",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 5,
+      "global_id": 66537,
+      "alphabet": "ZYXWVRQPOMLKJHGFCBDENIATUS",
+      "recipe": [
+        "SUSTAINED",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 6,
+      "global_id": 37910,
+      "alphabet": "JERINGKYPTOSABCDFHLMQUVWXZ",
+      "recipe": [
+        "JEERING",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 7,
+      "global_id": 37911,
+      "alphabet": "ZXWVUQMLHFDCBASOTPYKGNIREJ",
+      "recipe": [
+        "JEERING",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 8,
+      "global_id": 18294,
+      "alphabet": "DEPNATKRYOSBCFGHIJLMQUVWXZ",
+      "recipe": [
+        "DEPENDANT",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 9,
+      "global_id": 18295,
+      "alphabet": "ZXWVUQMLJIHGFCBSOYRKTANPED",
+      "recipe": [
+        "DEPENDANT",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 10,
+      "global_id": 8112,
+      "alphabet": "BRAIDECFGHJKLMNOPQSTUVWXYZ",
+      "recipe": [
+        "BRAIDED",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 11,
+      "global_id": 8113,
+      "alphabet": "ZYXWVUTSQPONMLKJHGFCEDIARB",
+      "recipe": [
+        "BRAIDED",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 12,
+      "global_id": 65824,
+      "alphabet": "SUDKRYPTOABCEFGHIJLMNQVWXZ",
+      "recipe": [
+        "SUDS",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 13,
+      "global_id": 65825,
+      "alphabet": "ZXWVQNMLJIHGFECBAOTPYRKDUS",
+      "recipe": [
+        "SUDS",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 14,
+      "global_id": 6030,
+      "alphabet": "BETLACDFGHIJKMNOPQRSUVWXYZ",
+      "recipe": [
+        "BEETLE",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 15,
+      "global_id": 6031,
+      "alphabet": "ZYXWVUSRQPONMKJIHGFDCALTEB",
+      "recipe": [
+        "BEETLE",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 16,
+      "global_id": 28200,
+      "alphabet": "FRINGABCDEHJKLMOPQSTUVWXYZ",
+      "recipe": [
+        "FRINGING",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 17,
+      "global_id": 28201,
+      "alphabet": "ZYXWVUTSQPOMLKJHEDCBAGNIRF",
+      "recipe": [
+        "FRINGING",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 18,
+      "global_id": 15102,
+      "alphabet": "CONVEYDKRPTSABFGHIJLMQUWXZ",
+      "recipe": [
+        "CONVEYED",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 19,
+      "global_id": 15103,
+      "alphabet": "ZXWUQMLJIHGFBASTPRKDYEVNOC",
+      "recipe": [
+        "CONVEYED",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 20,
+      "global_id": 77518,
+      "alphabet": "YEARSKPTOBCDFGHIJLMNQUVWXZ",
+      "recipe": [
+        "YEARS",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 21,
+      "global_id": 77519,
+      "alphabet": "ZXWVUQNMLJIHGFDCBOTPKSRAEY",
+      "recipe": [
+        "YEARS",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 22,
+      "global_id": 27800,
+      "alphabet": "FOUNDATIKRYPSBCEGHJLMQVWXZ",
+      "recipe": [
+        "FOUNDATION",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 23,
+      "global_id": 27801,
+      "alphabet": "ZXWVQMLJHGECBSPYRKITADNUOF",
+      "recipe": [
+        "FOUNDATION",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 24,
+      "global_id": 32826,
+      "alphabet": "HILTEDKRYPOSABCFGJMNQUVWXZ",
+      "recipe": [
+        "HILTED",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 25,
+      "global_id": 32827,
+      "alphabet": "ZXWVUQNMJGFCBASOPYRKDETLIH",
+      "recipe": [
+        "HILTED",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 26,
+      "global_id": 25950,
+      "alphabet": "FIANCEBDGHJKLMOPQRSTUVWXYZ",
+      "recipe": [
+        "FIANCEE",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 27,
+      "global_id": 25951,
+      "alphabet": "ZYXWVUTSRQPOMLKJHGDBECNAIF",
+      "recipe": [
+        "FIANCEE",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 28,
+      "global_id": 25290,
+      "alphabet": "FARMEKYPTOSBCDGHIJLNQUVWXZ",
+      "recipe": [
+        "FARMER",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 29,
+      "global_id": 25291,
+      "alphabet": "ZXWVUQNLJIHGDCBSOTPYKEMRAF",
+      "recipe": [
+        "FARMER",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 30,
+      "global_id": 30670,
+      "alphabet": "GROABCDEFHIJKLMNPQSTUVWXYZ",
+      "recipe": [
+        "GROG",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 31,
+      "global_id": 30671,
+      "alphabet": "ZYXWVUTSQPNMLKJIHFEDCBAORG",
+      "recipe": [
+        "GROG",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 32,
+      "global_id": 72514,
+      "alphabet": "UNPERSADBLCFGHIJKMOQTVWXYZ",
+      "recipe": [
+        "UNPERSUADABLE",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 33,
+      "global_id": 72515,
+      "alphabet": "ZYXWVTQOMKJIHGFCLBDASREPNU",
+      "recipe": [
+        "UNPERSUADABLE",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 34,
+      "global_id": 42554,
+      "alphabet": "MASTERLBCDFGHIJKNOPQUVWXYZ",
+      "recipe": [
+        "MASTERLESS",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 35,
+      "global_id": 42555,
+      "alphabet": "ZYXWVUQPONKJIHGFDCBLRETSAM",
+      "recipe": [
+        "MASTERLESS",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 36,
+      "global_id": 19496,
+      "alphabet": "DISCOUNTABEFGHJKLMPQRVWXYZ",
+      "recipe": [
+        "DISCOUNT",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 37,
+      "global_id": 19497,
+      "alphabet": "ZYXWVRQPMLKJHGFEBATNUOCSID",
+      "recipe": [
+        "DISCOUNT",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 38,
+      "global_id": 10414,
+      "alphabet": "CATHEDRLKYPOSBFGIJMNQUVWXZ",
+      "recipe": [
+        "CATHEDRAL",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 39,
+      "global_id": 10415,
+      "alphabet": "ZXWVUQNMJIGFBSOPYKLRDEHTAC",
+      "recipe": [
+        "CATHEDRAL",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 40,
+      "global_id": 47196,
+      "alphabet": "OLYKRPTSABCDEFGHIJMNQUVWXZ",
+      "recipe": [
+        "OLY",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 41,
+      "global_id": 47197,
+      "alphabet": "ZXWVUQNMJIHGFEDCBASTPRKYLO",
+      "recipe": [
+        "OLY",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 42,
+      "global_id": 75242,
+      "alphabet": "WARNTKYPOSBCDEFGHIJLMQUVXZ",
+      "recipe": [
+        "WARRANT",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 43,
+      "global_id": 75243,
+      "alphabet": "ZXVUQMLJIHGFEDCBSOPYKTNRAW",
+      "recipe": [
+        "WARRANT",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 44,
+      "global_id": 37526,
+      "alphabet": "IRESTBLKYPOACDFGHJMNQUVWXZ",
+      "recipe": [
+        "IRRESISTIBLE",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 45,
+      "global_id": 37527,
+      "alphabet": "ZXWVUQNMJHGFDCAOPYKLBTSERI",
+      "recipe": [
+        "IRRESISTIBLE",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 46,
+      "global_id": 29804,
+      "alphabet": "GLUTINOSABCDEFHJKMPQRVWXYZ",
+      "recipe": [
+        "GLUTINOUS",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 47,
+      "global_id": 29805,
+      "alphabet": "ZYXWVRQPMKJHFEDCBASONITULG",
+      "recipe": [
+        "GLUTINOUS",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 48,
+      "global_id": 57494,
+      "alphabet": "REVLDABCFGHIJKMNOPQSTUWXYZ",
+      "recipe": [
+        "REVELLED",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 49,
+      "global_id": 57495,
+      "alphabet": "ZYXWUTSQPONMKJIHGFCBADLVER",
+      "recipe": [
+        "REVELLED",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 50,
+      "global_id": 76000,
+      "alphabet": "WHERABCDFGIJKLMNOPQSTUVXYZ",
+      "recipe": [
+        "WHERE",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 51,
+      "global_id": 76001,
+      "alphabet": "ZYXVUTSQPONMLKJIGFDCBAREHW",
+      "recipe": [
+        "WHERE",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 52,
+      "global_id": 15782,
+      "alphabet": "COXKRYPTSABDEFGHIJLMNQUVWZ",
+      "recipe": [
+        "COX",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 53,
+      "global_id": 15783,
+      "alphabet": "ZWVUQNMLJIHGFEDBASTPYRKXOC",
+      "recipe": [
+        "COX",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 54,
+      "global_id": 57184,
+      "alphabet": "RESPCTKYOABDFGHIJLMNQUVWXZ",
+      "recipe": [
+        "RESPECT",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 55,
+      "global_id": 57185,
+      "alphabet": "ZXWVUQNMLJIHGFDBAOYKTCPSER",
+      "recipe": [
+        "RESPECT",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 56,
+      "global_id": 68168,
+      "alphabet": "THIGABCDEFJKLMNOPQRSUVWXYZ",
+      "recipe": [
+        "THIGH",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 57,
+      "global_id": 68169,
+      "alphabet": "ZYXWVUSRQPONMLKJFEDCBAGIHT",
+      "recipe": [
+        "THIGH",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 58,
+      "global_id": 4324,
+      "alphabet": "ATROCIUSKYPBDEFGHJLMNQVWXZ",
+      "recipe": [
+        "ATROCIOUS",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 59,
+      "global_id": 4325,
+      "alphabet": "ZXWVQNMLJHGFEDBPYKSUICORTA",
+      "recipe": [
+        "ATROCIOUS",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 60,
+      "global_id": 33570,
+      "alphabet": "HOURKYPTSABCDEFGIJLMNQVWXZ",
+      "recipe": [
+        "HOUR",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 61,
+      "global_id": 33571,
+      "alphabet": "ZXWVQNMLJIGFEDCBASTPYKRUOH",
+      "recipe": [
+        "HOUR",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 62,
+      "global_id": 60406,
+      "alphabet": "SENTRYKPOABCDFGHIJLMQUVWXZ",
+      "recipe": [
+        "SENTRY",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 63,
+      "global_id": 60407,
+      "alphabet": "ZXWVUQMLJIHGFDCBAOPKYRTNES",
+      "recipe": [
+        "SENTRY",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 64,
+      "global_id": 44520,
+      "alphabet": "MORNIGABCDEFHJKLPQSTUVWXYZ",
+      "recipe": [
+        "MORNING",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 65,
+      "global_id": 44521,
+      "alphabet": "ZYXWVUTSQPLKJHFEDCBAGINROM",
+      "recipe": [
+        "MORNING",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 66,
+      "global_id": 42038,
+      "alphabet": "MANDIBLECFGHJKOPQRSTUVWXYZ",
+      "recipe": [
+        "MANDIBLE",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 67,
+      "global_id": 42039,
+      "alphabet": "ZYXWVUTSRQPOKJHGFCELBIDNAM",
+      "recipe": [
+        "MANDIBLE",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 68,
+      "global_id": 52078,
+      "alphabet": "POSTUREABCDFGHIJKLMNQVWXYZ",
+      "recipe": [
+        "POSTURE",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 69,
+      "global_id": 52079,
+      "alphabet": "ZYXWVQNMLKJIHGFDCBAERUTSOP",
+      "recipe": [
+        "POSTURE",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 70,
+      "global_id": 73386,
+      "alphabet": "URGINABCDEFHJKLMOPQSTVWXYZ",
+      "recipe": [
+        "URGING",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 71,
+      "global_id": 73387,
+      "alphabet": "ZYXWVTSQPOMLKJHFEDCBANIGRU",
+      "recipe": [
+        "URGING",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 72,
+      "global_id": 17252,
+      "alphabet": "DARTINGBCEFHJKLMOPQSUVWXYZ",
+      "recipe": [
+        "DARTING",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 73,
+      "global_id": 17253,
+      "alphabet": "ZYXWVUSQPOMLKJHFECBGNITRAD",
+      "recipe": [
+        "DARTING",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 74,
+      "global_id": 51596,
+      "alphabet": "POKYABCDEFGHIJLMNQRSTUVWXZ",
+      "recipe": [
+        "POKY",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 75,
+      "global_id": 51597,
+      "alphabet": "ZXWVUTSRQNMLJIHGFEDCBAYKOP",
+      "recipe": [
+        "POKY",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 76,
+      "global_id": 23960,
+      "alphabet": "EXCPTDKRYOSABFGHIJLMNQUVWZ",
+      "recipe": [
+        "EXCEPTED",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 77,
+      "global_id": 23961,
+      "alphabet": "ZWVUQNMLJIHGFBASOYRKDTPCXE",
+      "recipe": [
+        "EXCEPTED",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 78,
+      "global_id": 61888,
+      "alphabet": "SITNGABCDEFHJKLMOPQRUVWXYZ",
+      "recipe": [
+        "SITTING",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 79,
+      "global_id": 61889,
+      "alphabet": "ZYXWVURQPOMLKJHFEDCBAGNTIS",
+      "recipe": [
+        "SITTING",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 80,
+      "global_id": 47620,
+      "alphabet": "ORINKYPTSABCDEFGHJLMQUVWXZ",
+      "recipe": [
+        "ORION",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 81,
+      "global_id": 47621,
+      "alphabet": "ZXWVUQMLJHGFEDCBASTPYKNIRO",
+      "recipe": [
+        "ORION",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 82,
+      "global_id": 45388,
+      "alphabet": "NAPEBCDFGHIJKLMOQRSTUVWXYZ",
+      "recipe": [
+        "NAPE",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 83,
+      "global_id": 45389,
+      "alphabet": "ZYXWVUTSRQOMLKJIHGFDCBEPAN",
+      "recipe": [
+        "NAPE",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 84,
+      "global_id": 53700,
+      "alphabet": "PROTEGSKYABCDFHIJLMNQUVWXZ",
+      "recipe": [
+        "PROTEGEES",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 85,
+      "global_id": 53701,
+      "alphabet": "ZXWVUQNMLJIHFDCBAYKSGETORP",
+      "recipe": [
+        "PROTEGEES",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 86,
+      "global_id": 9232,
+      "alphabet": "BURYACDEFGHIJKLMNOPQSTVWXZ",
+      "recipe": [
+        "BURY",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 87,
+      "global_id": 9233,
+      "alphabet": "ZXWVTSQPONMLKJIHGFEDCAYRUB",
+      "recipe": [
+        "BURY",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 88,
+      "global_id": 34968,
+      "alphabet": "IMPRSKYTOABCDEFGHJLNQUVWXZ",
+      "recipe": [
+        "IMPRIMIS",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 89,
+      "global_id": 34969,
+      "alphabet": "ZXWVUQNLJHGFEDCBAOTYKSRPMI",
+      "recipe": [
+        "IMPRIMIS",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 90,
+      "global_id": 14124,
+      "alphabet": "CONFIDETALBGHJKMPQRSUVWXYZ",
+      "recipe": [
+        "CONFIDENTIAL",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 91,
+      "global_id": 14125,
+      "alphabet": "ZYXWVUSRQPMKJHGBLATEDIFNOC",
+      "recipe": [
+        "CONFIDENTIAL",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 92,
+      "global_id": 45466,
+      "alphabet": "NAROWEKYPTSBCDFGHIJLMQUVXZ",
+      "recipe": [
+        "NARROWER",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 93,
+      "global_id": 45467,
+      "alphabet": "ZXVUQMLJIHGFDCBSTPYKEWORAN",
+      "recipe": [
+        "NARROWER",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 94,
+      "global_id": 22786,
+      "alphabet": "ENHACSKRYPTOBDFGIJLMQUVWXZ",
+      "recipe": [
+        "ENHANCES",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 95,
+      "global_id": 22787,
+      "alphabet": "ZXWVUQMLJIGFDBOTPYRKSCAHNE",
+      "recipe": [
+        "ENHANCES",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 96,
+      "global_id": 63084,
+      "alphabet": "SOLIDTYABCEFGHJKMNPQRUVWXZ",
+      "recipe": [
+        "SOLIDITY",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 97,
+      "global_id": 63085,
+      "alphabet": "ZXWVURQPNMKJHGFECBAYTDILOS",
+      "recipe": [
+        "SOLIDITY",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 98,
+      "global_id": 63852,
+      "alphabet": "SPITZBERGNKYOACDFHJLMQUVWX",
+      "recipe": [
+        "SPITZBERGEN",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 99,
+      "global_id": 63853,
+      "alphabet": "XWVUQMLJHFDCAOYKNGREBZTIPS",
+      "recipe": [
+        "SPITZBERGEN",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 100,
+      "global_id": 35232,
+      "alphabet": "INCTESKRYPOABDFGHJLMQUVWXZ",
+      "recipe": [
+        "INCITES",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 101,
+      "global_id": 35233,
+      "alphabet": "ZXWVUQMLJHGFDBAOPYRKSETCNI",
+      "recipe": [
+        "INCITES",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 102,
+      "global_id": 35432,
+      "alphabet": "INCREASKYPTOBDFGHJLMQUVWXZ",
+      "recipe": [
+        "INCREASE",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 103,
+      "global_id": 35433,
+      "alphabet": "ZXWVUQMLJHGFDBOTPYKSAERCNI",
+      "recipe": [
+        "INCREASE",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 104,
+      "global_id": 7832,
+      "alphabet": "BOTLESKRYPACDFGHIJMNQUVWXZ",
+      "recipe": [
+        "BOTTLES",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 105,
+      "global_id": 7833,
+      "alphabet": "ZXWVUQNMJIHGFDCAPYRKSELTOB",
+      "recipe": [
+        "BOTTLES",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 106,
+      "global_id": 8536,
+      "alphabet": "BRILANCEDFGHJKMOPQSTUVWXYZ",
+      "recipe": [
+        "BRILLIANCE",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 107,
+      "global_id": 8537,
+      "alphabet": "ZYXWVUTSQPOMKJHGFDECNALIRB",
+      "recipe": [
+        "BRILLIANCE",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 108,
+      "global_id": 21042,
+      "alphabet": "DUBOSCKRYPTAEFGHIJLMNQVWXZ",
+      "recipe": [
+        "DUBOSC",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 109,
+      "global_id": 21043,
+      "alphabet": "ZXWVQNMLJIHGFEATPYRKCSOBUD",
+      "recipe": [
+        "DUBOSC",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 110,
+      "global_id": 69516,
+      "alphabet": "TRACINGBDEFHJKLMOPQSUVWXYZ",
+      "recipe": [
+        "TRACING",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 111,
+      "global_id": 69517,
+      "alphabet": "ZYXWVUSQPOMLKJHFEDBGNICART",
+      "recipe": [
+        "TRACING",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 112,
+      "global_id": 46346,
+      "alphabet": "NOTIABCDEFGHJKLMPQRSUVWXYZ",
+      "recipe": [
+        "NOTION",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 113,
+      "global_id": 46347,
+      "alphabet": "ZYXWVUSRQPMLKJHGFEDCBAITON",
+      "recipe": [
+        "NOTION",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 114,
+      "global_id": 32430,
+      "alphabet": "HELPMATBCDFGIJKNOQRSUVWXYZ",
+      "recipe": [
+        "HELPMATE",
+        "A-Z",
+        false
+      ]
+    },
+    {
+      "local_id": 115,
+      "global_id": 32431,
+      "alphabet": "ZYXWVUSRQONKJIGFDCBTAMPLEH",
+      "recipe": [
+        "HELPMATE",
+        "A-Z",
+        true
+      ]
+    },
+    {
+      "local_id": 116,
+      "global_id": 25956,
+      "alphabet": "FIBRESKYPTOACDGHJLMNQUVWXZ",
+      "recipe": [
+        "FIBRES",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 117,
+      "global_id": 25957,
+      "alphabet": "ZXWVUQNMLJHGDCAOTPYKSERBIF",
+      "recipe": [
+        "FIBRES",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 118,
+      "global_id": 14646,
+      "alphabet": "CONSTRIEDKYPABFGHJLMQUVWXZ",
+      "recipe": [
+        "CONSTRICTED",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 119,
+      "global_id": 14647,
+      "alphabet": "ZXWVUQMLJHGFBAPYKDEIRTSNOC",
+      "recipe": [
+        "CONSTRICTED",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 120,
+      "global_id": 4188,
+      "alphabet": "ASTLEYKRPOBCDFGHIJMNQUVWXZ",
+      "recipe": [
+        "ASTLEY",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 121,
+      "global_id": 4189,
+      "alphabet": "ZXWVUQNMJIHGFDCBOPRKYELTSA",
+      "recipe": [
+        "ASTLEY",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 122,
+      "global_id": 49552,
+      "alphabet": "PEBLKRYTOSACDFGHIJMNQUVWXZ",
+      "recipe": [
+        "PEBBLE",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 123,
+      "global_id": 49553,
+      "alphabet": "ZXWVUQNMJIHGFDCASOTYRKLBEP",
+      "recipe": [
+        "PEBBLE",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 124,
+      "global_id": 656,
+      "alphabet": "ACKNOWLEDGSRYPTBFHIJMQUVXZ",
+      "recipe": [
+        "ACKNOWLEDGES",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 125,
+      "global_id": 657,
+      "alphabet": "ZXVUQMJIHFBTPYRSGDELWONKCA",
+      "recipe": [
+        "ACKNOWLEDGES",
+        "KRYPTOS",
+        true
+      ]
+    },
+    {
+      "local_id": 126,
+      "global_id": 59676,
+      "alphabet": "SCORPINKYTABDEFGHJLMQUVWXZ",
+      "recipe": [
+        "SCORPION",
+        "KRYPTOS",
+        false
+      ]
+    },
+    {
+      "local_id": 127,
+      "global_id": 59677,
+      "alphabet": "ZXWVUQMLJHGFEDBATYKNIPROCS",
+      "recipe": [
+        "SCORPION",
+        "KRYPTOS",
+        true
+      ]
+    }
+  ],
+  "catalogue_sha256": "6f00feb6bd5908273bb4aec382f23dc783527bb21c622eb5100da6fe783199ca",
+  "vocabulary_sha256": "01070124c94bd7d8c6c0a40ddd40cdc0ec8e0863435e0a4bb3aeb2b305357cba",
+  "model_counts_sha256": "7f27b05252b50f8dc0a701ab887a462c8ab0e553916d4877cb3430d4900faf31",
+  "archive_sha256": "2d3c3ab548c653944310f37f536443ec85d0a0ad855fcae217a0c9efdce2d611",
+  "authors": [
+    "carroll-alice",
+    "edgeworth-parents",
+    "whitman-leaves"
+  ],
+  "training_authors": [
+    "austen-emma",
+    "chesterton-brown",
+    "melville-moby_dick"
+  ],
+  "numerators": [
+    3,
+    5
+  ],
+  "denominator": 32,
+  "text_length": 97,
+  "plant_seeds": [
+    63013,
+    63014,
+    63015,
+    63016,
+    63017,
+    63018
+  ],
+  "plant_alphabet_distribution": "two independent uniform labels from the first 16; equal labels allowed",
+  "key_distribution": "26 independent uniform residues modulo 26",
+  "prior_sha256": {
+    "english-windows.json": "1bb0fc064d481d855f78899db7ecc3deb3c6255e1dc8272280d1fe2c4c1c7fe5",
+    "english-validation-windows.json": "6a676f973e9a4c10d85c9559458469bfe9fa6228983138367c013e7fc0c24681",
+    "english-discovery-windows.json": "4d32ac62c8bddf23f627fa9744ea0a54a83b4824b80d51bfb482c9ceac21fe98"
+  },
+  "selection_policy": "retain every selected passage and outcome; no score-dependent replacement",
+  "objective": "unchanged fourgram score excluding windows wholly inside clue positions",
+  "completion_policy": "exact completion of every compatible pair in the 128-label Cartesian product; no truth-derived incumbent"
+}

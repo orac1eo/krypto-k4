@@ -560,6 +560,11 @@ Simultaneous alphabet reversal partitions all 265,330,418 period-26 labels into 
 Common-alphabet Beaufort fits the public observations only at key lengths 23 and 26 through 26. The frozen keyword catalogue has no length-23 survivors and 1,270 length-26 alphabet labels. Exact optimization covers all 22,321,520 numerical key completions; the highest-scoring reading is incoherent. Certificates, constructive witnesses and every catalogue optimum are retained.
 [Research record](common-beaufort.md)
 
+## Stage 63 and recovery with both keyword alphabets withheld
+
+Six new held-out passages are recovered in full with both alphabets and all key values withheld, using frozen nested catalogues of 16, 64 and 128 labels. Exact searches cover 20,010 compatible parents and 351,695,760 key labels, including a control admitting every candidate pair. The experiment measures recovery within these restricted catalogues; it does not establish discovery over the full catalogue or identify the K4 architecture.
+[Research record](keyword-alphabet-discovery.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

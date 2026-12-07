@@ -1,0 +1,55 @@
+{
+  "plan_sha256": "759355448538b2ba4b16d39d5462218a324851b57d123a35e9c2b1c1ee3ed145",
+  "archive_sha256": "2d3c3ab548c653944310f37f536443ec85d0a0ad855fcae217a0c9efdce2d611",
+  "normalization": "omit first line; uppercase and retain ASCII A-Z",
+  "samples": [
+    {
+      "work": "carroll-alice",
+      "start": 10082,
+      "normalized_length": 107643,
+      "numerator": 3,
+      "sample": "carroll-alice@10082",
+      "text": "ESSEDWITHAPAIROFWHITEKIDGLOVESINONEHANDANDALARGEFANINTHEOTHERHECAMETROTTINGALONGINAGREATHURRYMUTT"
+    },
+    {
+      "work": "carroll-alice",
+      "start": 16804,
+      "normalized_length": 107643,
+      "numerator": 5,
+      "sample": "carroll-alice@16804",
+      "text": "LEDTHEWAYANDTHEWHOLEPARTYSWAMTOTHESHORECHAPTERIIIACAUCUSRACEANDALONGTALETHEYWEREINDEEDAQUEERLOOKI"
+    },
+    {
+      "work": "edgeworth-parents",
+      "start": 65006,
+      "normalized_length": 693497,
+      "numerator": 3,
+      "sample": "edgeworth-parents@65006",
+      "text": "ARKWHEREAREYOUWHISPEREDLAWRENCEGROPINGABOUTWHEREAREYOUSPEAKTOMEIAMHEREGIVEMEYOURHANDLAWRENCESTRET"
+    },
+    {
+      "work": "edgeworth-parents",
+      "start": 108343,
+      "normalized_length": 693497,
+      "numerator": 5,
+      "sample": "edgeworth-parents@108343",
+      "text": "GEOFTHISKEYCONTINUEDHISMISTRESSREMEMBERITISUPONCONDITIONTHATYOUNEVERGIVEITOUTOFYOUROWNHANDSINTHED"
+    },
+    {
+      "work": "whitman-leaves",
+      "start": 50828,
+      "normalized_length": 542265,
+      "numerator": 3,
+      "sample": "whitman-leaves@50828",
+      "text": "NAKOSMOSOFMANHATTANTHESONTURBULENTFLESHYSENSUALEATINGDRINKINGANDBREEDINGNOSENTIMENTALISTNOSTANDER"
+    },
+    {
+      "work": "whitman-leaves",
+      "start": 84713,
+      "normalized_length": 542265,
+      "numerator": 5,
+      "sample": "whitman-leaves@84713",
+      "text": "EIRHEARTSANDGIVINGTHEMTOBEMINEOLDAGESUPERBLYRISINGOWELCOMEINEFFABLEGRACEOFDYINGDAYSEVERYCONDITION"
+    }
+  ]
+}
