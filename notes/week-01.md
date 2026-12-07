@@ -615,6 +615,11 @@ The complete 208-row census covers primer lengths 19–26 and every drift. Lengt
 All 80 length-23 catalogue parents are optimized exactly over six free primer values, covering 24,713,262,080 implicit keys. Every result is checked under the original progressive equation; independent optimization and two separate Python factor-DP checks agree. The highest score is −235934 and its reading is incoherent. Conditional recovery controls pass, without claiming blind alphabet discovery.
 [Research record](progressive23-completion.md)
 
+## Stage 74 and a measured parallel pilot for progressive length 24
+
+A fixed 192-parent sample gives identical exact optima, keys, ties and work counts in serial and six-worker execution. Measured wall times are 26.64 and 5.21 seconds. Independent checks reproduce all results and the complete parent ordering. The full 15,224-parent run remains separate from this performance pilot.
+[Research record](progressive24-pilot.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
