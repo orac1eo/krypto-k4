@@ -605,6 +605,11 @@ All 7,188 complete keys from the length-17 and length-18 census survivors are en
 The complete period-26 search covers 132,665,209 reversal representatives and all 265,330,418 original parent labels. Its frozen fourgram maximum is −224005, with an incoherent reading. Together with the prior census and length-24 completion, this closes ordinary key lengths 1–26 within the fixed independent-alphabet catalogue. A portable archive retains all 1,332 chunks and supports compiler-free verification.
 [Research record](period26-closure.md)
 
+## Stage 72 and exact counts for longer progressive primers
+
+The complete 208-row census covers primer lengths 19–26 and every drift. Lengths 19–22 have no catalogue pairs; lengths 23–26 retain explicit counts and membership hashes. Independent verification reproduces every row and the drift-zero census. Drifts separated by 13 share clue-compatible memberships in this layout, but are not treated as equivalent full readings.
+[Research record](progressive-long-catalogue.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
