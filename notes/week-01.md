@@ -460,6 +460,11 @@ All 1,216 fitting pair and triple conventions fail the frozen rotated-word key r
 Two independently keyed substitutions separated by three specified routes fail in all 384 bounded settings. EASTNORTHEAST alone supplies every contradiction. Literal composition controls and independently reconstructed certificates verify the two coordinate systems.
 [Research record](interleaved-periodic-keys.md)
 
+## Stage 43 and reusable exact field elimination
+
+Factoring each constraint matrix once accelerates the declared layered benchmark by 17.44 times. The full optimized scan reproduces every saved summary and survivor field. Exhaustive small-field audits validate consistency and prediction; this stage changes cost, not cryptanalytic coverage.
+[Research record](field-factorization.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

@@ -1,0 +1,21 @@
+{
+  "benchmark": {
+    "route_sample": 32,
+    "layered_outcomes": 512,
+    "reference_seconds": 2.427679789998365,
+    "factorized_seconds": 0.13919537299989315,
+    "speedup": 17.440808107897585
+  },
+  "scan_seconds": 39.005924499000685,
+  "compare_reference": false,
+  "all_outcomes_sha256": "ac19c6399b3d21cc104f53e865e25dcd9fe4d0a8e12c54dff2aebe4024533d9d",
+  "reference_outcomes_sha256": null,
+  "saved_summary_and_survivors_equal": true,
+  "settings": 1011312,
+  "environment": {
+    "python": "3.12.3",
+    "system": "Linux",
+    "release": "6.18.58.1-microsoft-standard-WSL2",
+    "machine": "x86_64"
+  }
+}

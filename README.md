@@ -438,6 +438,11 @@ All 1,216 fitting pair and triple conventions fail the frozen rotated-word key r
 Two independently keyed substitutions separated by three specified routes fail in all 384 bounded settings. EASTNORTHEAST alone supplies every contradiction. Literal composition controls and independently reconstructed certificates verify the two coordinate systems.
 [Research record](notes/interleaved-periodic-keys.md)
 
+## Stage 43 — Reusable exact field elimination
+
+Factoring each constraint matrix once accelerates the declared layered benchmark by 17.44 times. The full optimized scan reproduces every saved summary and survivor field. Exhaustive small-field audits validate consistency and prediction; this stage changes cost, not cryptanalytic coverage.
+[Research record](notes/field-factorization.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -531,5 +536,6 @@ python3 experiments/periodic_word_keys.py
 python3 experiments/spiral_periodic_keys.py
 python3 experiments/all_periodic_word_keys.py
 python3 experiments/interleaved_periodic_keys.py
+python3 experiments/spiral_periodic_fast.py
 python3 -m unittest discover -s experiments
 ```
