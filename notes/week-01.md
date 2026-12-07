@@ -465,6 +465,11 @@ Two independently keyed substitutions separated by three specified routes fail i
 Factoring each constraint matrix once accelerates the declared layered benchmark by 17.44 times. The full optimized scan reproduces every saved summary and survivor field. Exhaustive small-field audits validate consistency and prediction; this stage changes cost, not cryptanalytic coverage.
 [Research record](field-factorization.md)
 
+## Stage 44 and phase graphs across all spiral routes
+
+Exact graph constraints reject all 299,648 short-period two-sided settings across the spiral catalogue. Two cases require joint second-fragment constraints despite unrestricted individual letters. Independent field comparisons and integer cycle certificates verify the exclusion.
+[Research record](spiral-phase-graph.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

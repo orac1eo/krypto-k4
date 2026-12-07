@@ -443,6 +443,11 @@ Two independently keyed substitutions separated by three specified routes fail i
 Factoring each constraint matrix once accelerates the declared layered benchmark by 17.44 times. The full optimized scan reproduces every saved summary and survivor field. Exhaustive small-field audits validate consistency and prediction; this stage changes cost, not cryptanalytic coverage.
 [Research record](notes/field-factorization.md)
 
+## Stage 44 — Phase graphs across all spiral routes
+
+Exact graph constraints reject all 299,648 short-period two-sided settings across the spiral catalogue. Two cases require joint second-fragment constraints despite unrestricted individual letters. Independent field comparisons and integer cycle certificates verify the exclusion.
+[Research record](notes/spiral-phase-graph.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -537,5 +542,6 @@ python3 experiments/spiral_periodic_keys.py
 python3 experiments/all_periodic_word_keys.py
 python3 experiments/interleaved_periodic_keys.py
 python3 experiments/spiral_periodic_fast.py
+python3 experiments/spiral_phase_graph.py
 python3 -m unittest discover -s experiments
 ```
