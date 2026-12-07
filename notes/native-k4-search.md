@@ -89,3 +89,16 @@ annealing proposals. It reproduced the placement counts, distinct-text
 count, complete ordered result digest and both full top-twenty lists. The
 replay took 63.726 seconds after setup. The committed artifact retains the
 original run's measured timings.
+
+## Checkpoint handling after the recorded run
+
+The committed search artifact records the runner source from commit
+`c43718c`. A later checkpoint-only change adds an exclusive directory lock,
+unique atomic temporary files and immutable configuration handling. Restored
+records now also have their schedule, alphabet permutations and observed
+rank placements checked against the expected job. These changes intentionally
+produce a new runner fingerprint for subsequent searches. They do not change
+the native annealing procedure or the recorded result stream. The concurrency,
+failed-publish, mixed-configuration and restored-record cases are covered by
+focused tests, including replay through the normal entry point without
+invoking the search again.
