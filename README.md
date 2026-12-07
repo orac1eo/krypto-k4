@@ -418,6 +418,11 @@ Published PK8, PK9 and PK10 constructions reproduce both directions exactly agai
 The PK8 periods 4, 5, 6 and 7 imply an integer identity predicting position 69 from the first public fragment. All eight alphabet/sign conventions contradict its known N. Broader period sets are classified by exact keystream-image dimension rather than raw key length.
 [Research record](notes/periodic-key-sums.md)
 
+## Stage 39 — Word keys in minimum periodic models
+
+All 162 remaining keystreams in the eight minimum-dimensional period sets are enumerated exactly. Every component fails the frozen rotated-word catalogue even with unrestricted companion keys. Kernel projection preserves all equivalent decompositions.
+[Research record](notes/periodic-word-keys.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -507,5 +512,6 @@ python3 experiments/worksheet_phased_wheels.py
 python3 experiments/rotor_conjugation.py
 python3 experiments/ctf_late_solutions.py
 python3 experiments/periodic_key_sums.py
+python3 experiments/periodic_word_keys.py
 python3 -m unittest discover -s experiments
 ```
