@@ -1,0 +1,65 @@
+{
+  "payload": {
+    "chunk_size": 100000,
+    "kind": "production",
+    "manifest_sha256": "174c6503f6d09bb40bb26f88303baa3c168241128f2bd14c847741393110d8ad",
+    "maximum_execution_seconds": 28800,
+    "original_ranges": [
+      [
+        0,
+        22110868
+      ],
+      [
+        22110868,
+        44221736
+      ],
+      [
+        44221736,
+        66332604
+      ],
+      [
+        66332604,
+        88443472
+      ],
+      [
+        88443472,
+        110554340
+      ],
+      [
+        110554340,
+        132665209
+      ]
+    ],
+    "scope_size": 132665209,
+    "seed_policy": "one verified frozen global prefix incumbent, then independent monotonic shard incumbents",
+    "tails": [
+      [
+        3600000,
+        22110868
+      ],
+      [
+        25810868,
+        44221736
+      ],
+      [
+        47921736,
+        66332604
+      ],
+      [
+        69932604,
+        88443472
+      ],
+      [
+        92643472,
+        110554340
+      ],
+      [
+        114254340,
+        132665209
+      ]
+    ],
+    "version": 66,
+    "workers": 6
+  },
+  "sha256": "691db83cad64264452293e49c27fd5e9e54133c2f613c0e0b2cea8912a91003d"
+}

@@ -1,0 +1,85 @@
+{
+  "payload": {
+    "best": {
+      "assignment_index": 1390,
+      "ciphertext_id": 59373,
+      "ordinal": 89100361,
+      "plaintext_id": 9438,
+      "score": -224005
+    },
+    "complete_full_census": true,
+    "covered_canonical_pairs": 132665209,
+    "execution_budget_seconds": 28800.0,
+    "manifest_sha256": "174c6503f6d09bb40bb26f88303baa3c168241128f2bd14c847741393110d8ad",
+    "new_tail_counters": {
+      "completed": 637,
+      "exact_lookups": 93177812,
+      "old_pruned": 17576538,
+      "shared_lookups": 51107576988,
+      "shared_pruned": 4613626,
+      "unary_lookups": 187769824788,
+      "unary_pruned": 87974408,
+      "visited": 110165209
+    },
+    "next_ordinals": [
+      22110868,
+      44221736,
+      66332604,
+      88443472,
+      110554340,
+      132665209
+    ],
+    "old_prefix_counters": {
+      "completed": 39896,
+      "exact_lookups": 5835827296,
+      "old_pruned": 938401,
+      "shared_lookups": 238816270524,
+      "shared_pruned": 21521703,
+      "visited": 22500000
+    },
+    "represented_full_labels": 265330418,
+    "scope_complete": true,
+    "scope_size": 132665209,
+    "total_canonical_pairs": 132665209,
+    "verified_best": {
+      "assignment_index": 1390,
+      "cipher_alphabet": "ZXWVUQNMJIHGFEDBOTYRKPLACS",
+      "ciphertext_id": 59373,
+      "key": [
+        15,
+        2,
+        13,
+        21,
+        6,
+        19,
+        18,
+        19,
+        2,
+        1,
+        12,
+        4,
+        13,
+        2,
+        15,
+        14,
+        13,
+        7,
+        12,
+        22,
+        21,
+        7,
+        21,
+        12,
+        23,
+        1
+      ],
+      "ordinal": 89100361,
+      "plain_alphabet": "CABINETSDFGHJKLMOPQRUVWXYZ",
+      "plaintext_id": 9438,
+      "reading": "AKSYYXFXFFQQBXADWEIRSEASTNORTHEASTLOOKQXRPJQAYERSHUSEUPRINGONHIBERLINCLOCKSZPRHZNKQVPQQIYCGBYTHOS",
+      "score": -224005
+    },
+    "wall_seconds": 1329.086744379998
+  },
+  "sha256": "63d15638ddee5cb34d8533d9f6d6caf81866561e59bceabd265161e83ad66380"
+}

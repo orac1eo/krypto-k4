@@ -1,0 +1,39 @@
+{
+  "payload": {
+    "canonical_pairs": 132665209,
+    "chunk_size": 100000,
+    "full_labelled_pairs": 265330418,
+    "manifest_sha256": "daf0efa66017c25d1b6bd11894604acee0e190059cf4b11f87fd231ace9afb37",
+    "maximum_execution_seconds": 28800,
+    "ranges": [
+      [
+        0,
+        22110868
+      ],
+      [
+        22110868,
+        44221736
+      ],
+      [
+        44221736,
+        66332604
+      ],
+      [
+        66332604,
+        88443472
+      ],
+      [
+        88443472,
+        110554340
+      ],
+      [
+        110554340,
+        132665209
+      ]
+    ],
+    "scope": "all canonical reversal representatives; ties use original ordinals",
+    "version": 1,
+    "workers": 6
+  },
+  "sha256": "b77ac7fd58efb19ef46b26bd7144e6a00ceab8925c033b1e2e25d0b1bb0520af"
+}

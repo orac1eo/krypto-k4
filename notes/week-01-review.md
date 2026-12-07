@@ -47,7 +47,7 @@ This supports a portion of the transcription evidence, without eliminating
 the possibility that a later copy preserved an earlier error.
 [Photographic record](antipodes-collation.md)
 
-## Further results through Stage 64
+## Further results through Stage 71
 
 Six recovery controls drawn from the published K2 and K3 texts recover
 exactly with the column order and key withheld. Those texts were already
@@ -68,12 +68,14 @@ The fixed keyword catalogue leaves only lengths 24 and 26 in the ordinary
 periodic family. Every length-24 completion has been optimized exactly,
 without a coherent leading reading. Common-alphabet Beaufort has also been
 completed across its catalogue survivors, with the same qualitative result.
-The larger length-26 search has started under the certified reversal quotient
-and durable range plan. Its complete result is not yet available at this
-checkpoint; pilot coverage is not full-family coverage.
+The complete length-26 search now has a verified maximum of −224005, also
+incoherent. Together with the earlier census and length-24 completion, this
+closes ordinary lengths 1–26 in the fixed independent-alphabet catalogue
+under the frozen objective. The portable evidence retains every completed
+range and the handoff between engines.
 [Length 24](period24-keyword-completion.md)
 · [Beaufort](common-beaufort.md)
-· [Full-search plan](period26-canonical-production.md)
+· [Complete search](period26-closure.md)
 
 Six fresh literary passages recover exactly with both alphabets withheld
 inside frozen nested catalogues of 16, 64 and 128 labels. This checks more
@@ -99,11 +101,11 @@ separate sources of hypotheses rather than interchangeable evidence.
 
 ## Next allocation of effort
 
-Finish and independently verify the ongoing finite length-26 search before
-expanding that catalogue further. Continue work on algebraic constraints
-and measured search costs in parallel. A cheaper bound must be proved safe
-and benchmarked against the existing evaluator before it changes a running
-search; any transition must retain the completed coverage and its provenance.
+Use the completed ordinary-family search to guide further allocation rather
+than enlarging the same catalogue automatically. Progressive schedules have
+separate feasible regions; inspect their exact constraints and completion
+costs before launching larger runs. Keep positive recovery controls and
+independent provenance checks alongside each expansion.
 
 The next architectural experiments should exploit a specific structural
 restriction, rather than add unconstrained alphabets or key parameters only

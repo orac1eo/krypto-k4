@@ -1,0 +1,147 @@
+{
+  "format_version": 1,
+  "scope": "Exact frozen fourgram maximum over the complete Stage 54 period-26 family",
+  "files": {
+    "snapshot.json": {
+      "sha256": "919adf4b4dfc6783c3ed7f2d719d63f0391299a8d3a5a44fe1d191ad399e16b4",
+      "bytes": 15521
+    },
+    "old-run-plan.json": {
+      "sha256": "be3262a817f31802a9a868640d8f5e664ab440851cc2f6a4d670964683c16774",
+      "bytes": 780
+    },
+    "new-run-plan.json": {
+      "sha256": "92be8d6e34ca7c488b88c3b4557acdfe9c689b6c202fb444fd5a88ec553c7d5c",
+      "bytes": 1136
+    },
+    "run-status.json": {
+      "sha256": "c90432e76ef4a0ccc102735fde0e62b224a1a53e2321a08767b694c977651ccb",
+      "bytes": 2007
+    },
+    "prefixes/range-0.json": {
+      "sha256": "06691667371dfcf3171020641c926c9906b67696f114004ba166b2d54acdc362",
+      "bytes": 32983
+    },
+    "prefixes/range-1.json": {
+      "sha256": "c2cbbf7ffcf561d288f657541c085fc4e8bdad1503f3063f99a3b1579e4269d6",
+      "bytes": 33662
+    },
+    "prefixes/range-2.json": {
+      "sha256": "2a25cedc223b2aa01969e8f106d680c822e0202285a2cc1a53054ec9667a88cf",
+      "bytes": 33673
+    },
+    "prefixes/range-3.json": {
+      "sha256": "f0b233abaaba2694c422fb9bfeda55c42959b077a15607346e9778537015d09d",
+      "bytes": 33167
+    },
+    "prefixes/range-4.json": {
+      "sha256": "192e94d2ed7e250a62a8b5c7ba439bc663af5d961389ae79b38b8cb93e9aa0c7",
+      "bytes": 36055
+    },
+    "prefixes/range-5.json": {
+      "sha256": "0a5d16b673b024eae916c18dc1a9dd70dd01b3512a3e5ee25549dba6f39558c8",
+      "bytes": 33872
+    },
+    "tails/range-0.json": {
+      "sha256": "ac6a8a494460e9c55fc24e1549e796232e64b6bfc734bc6829e895b93cdba303",
+      "bytes": 140159
+    },
+    "tails/range-1.json": {
+      "sha256": "4643481546840715202e0e5d5f2e6137a3ca39dcc2ae8ac12d4ed974059a7557",
+      "bytes": 139666
+    },
+    "tails/range-2.json": {
+      "sha256": "14e21e55599cac8814cacee3d6043ca3a890a269be01dcc0b7190b8bb5115784",
+      "bytes": 139729
+    },
+    "tails/range-3.json": {
+      "sha256": "1c109622d9d5a7d7b620eede90c7bb1061af1612a46aab33abf01bc1dc9f044e",
+      "bytes": 140355
+    },
+    "tails/range-4.json": {
+      "sha256": "c3f8eaf8e8e27136c820392b75f83feb616e2517190235ce9c3d17403eed486e",
+      "bytes": 137111
+    },
+    "tails/range-5.json": {
+      "sha256": "69dbb6e3738d7b6278e855490b0ff6242ef97517f59124ba76f7adb7532012af",
+      "bytes": 140188
+    }
+  },
+  "omitted_native_input": {
+    "sha256": "10355c7a2d8060aa2b6c4cb1920c95d331b92546b0133779d41436474e484396",
+    "bytes": 5477493
+  },
+  "extractor_source_sha256": "a2f401a2d95761285b6831fd21bbe84d9a85f40119f7d1a37deac5b1b2549a95",
+  "result": {
+    "complete": true,
+    "canonical_pairs": 132665209,
+    "full_labelled_pairs": 265330418,
+    "implicit_complete_key_labels": 4663447426768,
+    "old_chunks": 225,
+    "new_chunks": 1107,
+    "old_prefix_counters": {
+      "visited": 22500000,
+      "old_pruned": 938401,
+      "shared_pruned": 21521703,
+      "completed": 39896,
+      "shared_lookups": 238816270524,
+      "exact_lookups": 5835827296
+    },
+    "new_tail_counters": {
+      "visited": 110165209,
+      "old_pruned": 17576538,
+      "unary_pruned": 87974408,
+      "shared_pruned": 4613626,
+      "completed": 637,
+      "unary_lookups": 187769824788,
+      "shared_lookups": 51107576988,
+      "exact_lookups": 93177812
+    },
+    "winner": {
+      "assignment_index": 1390,
+      "ciphertext_id": 59373,
+      "ordinal": 89100361,
+      "plaintext_id": 9438,
+      "score": -224005,
+      "reading": "AKSYYXFXFFQQBXADWEIRSEASTNORTHEASTLOOKQXRPJQAYERSHUSEUPRINGONHIBERLINCLOCKSZPRHZNKQVPQQIYCGBYTHOS",
+      "key": [
+        15,
+        2,
+        13,
+        21,
+        6,
+        19,
+        18,
+        19,
+        2,
+        1,
+        12,
+        4,
+        13,
+        2,
+        15,
+        14,
+        13,
+        7,
+        12,
+        22,
+        21,
+        7,
+        21,
+        12,
+        23,
+        1
+      ],
+      "plain_alphabet": "CABINETSDFGHJKLMOPQRUVWXYZ",
+      "cipher_alphabet": "ZXWVUQNMJIHGFEDBOTYRKPLACS"
+    },
+    "source_manifest_sha256": "174c6503f6d09bb40bb26f88303baa3c168241128f2bd14c847741393110d8ad",
+    "regenerated_input": {
+      "sha256": "10355c7a2d8060aa2b6c4cb1920c95d331b92546b0133779d41436474e484396",
+      "bytes": 5477493
+    },
+    "old_native_elapsed_sum_seconds": 11117.079544847,
+    "new_native_elapsed_sum_seconds": 7756.220482851,
+    "new_run_wall_seconds": 1329.086744379998
+  }
+}

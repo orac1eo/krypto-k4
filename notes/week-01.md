@@ -600,6 +600,11 @@ A pinned-source audit of two public repositories distinguishes their large singl
 All 7,188 complete keys from the length-17 and length-18 census survivors are enumerated without alias reduction. Independent verification covers every parent, key, full reading, re-encryption and frozen fourgram score. The 3,594 distinct readings each have a reversal mate; the highest-scoring reading remains incoherent. This completes the finite short-primer search, without establishing the intended K4 architecture.
 [Research record](progressive-completions.md)
 
+## Stage 71 and exact closure of the ordinary periodic catalogue search
+
+The complete period-26 search covers 132,665,209 reversal representatives and all 265,330,418 original parent labels. Its frozen fourgram maximum is −224005, with an incoherent reading. Together with the prior census and length-24 completion, this closes ordinary key lengths 1–26 within the fixed independent-alphabet catalogue. A portable archive retains all 1,332 chunks and supports compiler-free verification.
+[Research record](period26-closure.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
