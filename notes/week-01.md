@@ -470,6 +470,11 @@ Factoring each constraint matrix once accelerates the declared layered benchmark
 Exact graph constraints reject all 299,648 short-period two-sided settings across the spiral catalogue. Two cases require joint second-fragment constraints despite unrestricted individual letters. Independent field comparisons and integer cycle certificates verify the exclusion.
 [Research record](spiral-phase-graph.md)
 
+## Stage 45 and nonlinear conversion between periodic layers
+
+An explicit A-Z/KRYPTOS conversion between keyed layers creates permutation constraints on key slots. Exhausting all 26 roots per connected component rejects every one of 768 declared settings, with no additive gauge assumption. Opposite-variable elimination independently reproduces the counts.
+[Research record](mixed-alphabet-layers.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
