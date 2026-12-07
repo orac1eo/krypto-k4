@@ -498,6 +498,11 @@ All 322,560 linear and affine Hill settings fail the joint clue equations before
 An exact signature join covers both 77,744-alphabet catalogues without expanding their Cartesian product. Only periods 24 and 26 survive; all matching groups, counts and membership digests are retained. No plaintext ranking is claimed for these remaining spaces.
 [Research record](notes/periodic-keyword-alphabets.md)
 
+## Stage 55 — Exact period-24 completion by dynamic programming
+
+All 576 period-24 alphabet pairs receive exact optima under the frozen fourgram objective. The dynamic program represents 6,843,672,576 completions and retains deterministic ties. All outputs and reversal symmetries pass independent checks; the best reading remains incoherent.
+[Research record](notes/period24-keyword-completion.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -603,5 +608,6 @@ python3 experiments/keyed_spiral_discovery.py
 python3 experiments/kryptos_discovery_controls.py
 python3 experiments/hill_keyed_spiral.py
 python3 experiments/periodic_keyword_alphabets.py
+python3 experiments/period24_keyword_completion.py
 python3 -m unittest discover -s experiments
 ```

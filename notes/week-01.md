@@ -520,6 +520,11 @@ All 322,560 linear and affine Hill settings fail the joint clue equations before
 An exact signature join covers both 77,744-alphabet catalogues without expanding their Cartesian product. Only periods 24 and 26 survive; all matching groups, counts and membership digests are retained. No plaintext ranking is claimed for these remaining spaces.
 [Research record](periodic-keyword-alphabets.md)
 
+## Stage 55 and exact period-24 completion by dynamic programming
+
+All 576 period-24 alphabet pairs receive exact optima under the frozen fourgram objective. The dynamic program represents 6,843,672,576 completions and retains deterministic ties. All outputs and reversal symmetries pass independent checks; the best reading remains incoherent.
+[Research record](period24-keyword-completion.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
