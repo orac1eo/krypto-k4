@@ -515,6 +515,11 @@ Six fixed K2/K3 windows recover exactly with column order, key and convention wi
 All 322,560 linear and affine Hill settings fail the joint clue equations before invertibility is considered. Exact row-space invertibility checks and independent literal controls validate the solver. The exclusion retains the specified 96-letter block alignment and rank-preserving singleton rule.
 [Research record](hill-keyed-spiral.md)
 
+## Stage 54 and independent keyword alphabets and periodic keys
+
+An exact signature join covers both 77,744-alphabet catalogues without expanding their Cartesian product. Only periods 24 and 26 survive; all matching groups, counts and membership digests are retained. No plaintext ranking is claimed for these remaining spaces.
+[Research record](periodic-keyword-alphabets.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

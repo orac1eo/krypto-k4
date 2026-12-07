@@ -1,0 +1,3981 @@
+{
+  "reference_sha256": "b97e7188936ee2b3725923dc59cf971b2976161b117a9c9f52709542e6ee8263",
+  "vocabulary_sha256": "01070124c94bd7d8c6c0a40ddd40cdc0ec8e0863435e0a4bb3aeb2b305357cba",
+  "model_counts_sha256": "7f27b05252b50f8dc0a701ab887a462c8ab0e553916d4877cb3430d4900faf31",
+  "census_sha256": "887c8015eae1f6d196dd77b10d8b64050a81c6fefcc72782490cb90911518972",
+  "catalogue_sha256": "6f00feb6bd5908273bb4aec382f23dc783527bb21c622eb5100da6fe783199ca",
+  "catalogue_size": 77744,
+  "catalogue_order": "keyword_wheels.catalogue insertion order",
+  "logical_period_alphabet_pair_labels": 157147367936,
+  "periods": [
+    {
+      "period": 1,
+      "comparisons": 23,
+      "free_slots": [],
+      "permutation_conflict": [
+        [
+          22,
+          "E",
+          "F"
+        ],
+        [
+          31,
+          "E",
+          "G"
+        ]
+      ],
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 2,
+      "comparisons": 22,
+      "free_slots": [],
+      "permutation_conflict": [
+        [
+          22,
+          "E",
+          "F"
+        ],
+        [
+          72,
+          "O",
+          "F"
+        ]
+      ],
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 3,
+      "comparisons": 21,
+      "free_slots": [],
+      "permutation_conflict": [
+        [
+          22,
+          "E",
+          "F"
+        ],
+        [
+          31,
+          "E",
+          "G"
+        ]
+      ],
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 4,
+      "comparisons": 20,
+      "free_slots": [],
+      "permutation_conflict": [
+        [
+          25,
+          "T",
+          "V"
+        ],
+        [
+          29,
+          "T",
+          "R"
+        ]
+      ],
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 5,
+      "comparisons": 19,
+      "free_slots": [],
+      "permutation_conflict": [
+        [
+          22,
+          "E",
+          "F"
+        ],
+        [
+          72,
+          "O",
+          "F"
+        ]
+      ],
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 6,
+      "comparisons": 18,
+      "free_slots": [],
+      "permutation_conflict": [
+        [
+          25,
+          "T",
+          "V"
+        ],
+        [
+          67,
+          "L",
+          "V"
+        ]
+      ],
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 7,
+      "comparisons": 17,
+      "free_slots": [],
+      "permutation_conflict": [
+        [
+          25,
+          "T",
+          "V"
+        ],
+        [
+          67,
+          "L",
+          "V"
+        ]
+      ],
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 8,
+      "comparisons": 16,
+      "free_slots": [],
+      "permutation_conflict": null,
+      "plain_signatures": 74344,
+      "cipher_signatures": 65002,
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 9,
+      "comparisons": 15,
+      "free_slots": [],
+      "permutation_conflict": [
+        [
+          22,
+          "E",
+          "F"
+        ],
+        [
+          31,
+          "E",
+          "G"
+        ]
+      ],
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 10,
+      "comparisons": 14,
+      "free_slots": [],
+      "permutation_conflict": [
+        [
+          22,
+          "E",
+          "F"
+        ],
+        [
+          72,
+          "O",
+          "F"
+        ]
+      ],
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 11,
+      "comparisons": 13,
+      "free_slots": [],
+      "permutation_conflict": null,
+      "plain_signatures": 74286,
+      "cipher_signatures": 65000,
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 12,
+      "comparisons": 12,
+      "free_slots": [],
+      "permutation_conflict": null,
+      "plain_signatures": 74338,
+      "cipher_signatures": 64856,
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 13,
+      "comparisons": 11,
+      "free_slots": [],
+      "permutation_conflict": null,
+      "plain_signatures": 74344,
+      "cipher_signatures": 61472,
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 14,
+      "comparisons": 11,
+      "free_slots": [
+        6
+      ],
+      "permutation_conflict": [
+        [
+          25,
+          "T",
+          "V"
+        ],
+        [
+          67,
+          "L",
+          "V"
+        ]
+      ],
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 15,
+      "comparisons": 9,
+      "free_slots": [],
+      "permutation_conflict": [
+        [
+          27,
+          "O",
+          "Q"
+        ],
+        [
+          72,
+          "O",
+          "F"
+        ]
+      ],
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 16,
+      "comparisons": 8,
+      "free_slots": [],
+      "permutation_conflict": null,
+      "plain_signatures": 71064,
+      "cipher_signatures": 56768,
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 17,
+      "comparisons": 7,
+      "free_slots": [],
+      "permutation_conflict": [
+        [
+          30,
+          "H",
+          "N"
+        ],
+        [
+          64,
+          "B",
+          "N"
+        ]
+      ],
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 18,
+      "comparisons": 7,
+      "free_slots": [
+        2
+      ],
+      "permutation_conflict": null,
+      "plain_signatures": 72012,
+      "cipher_signatures": 53484,
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 19,
+      "comparisons": 9,
+      "free_slots": [
+        0,
+        1,
+        17,
+        18
+      ],
+      "permutation_conflict": null,
+      "plain_signatures": 68262,
+      "cipher_signatures": 58612,
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 20,
+      "comparisons": 11,
+      "free_slots": [
+        0,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "permutation_conflict": null,
+      "plain_signatures": 74342,
+      "cipher_signatures": 61546,
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 21,
+      "comparisons": 11,
+      "free_slots": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "permutation_conflict": [
+        [
+          25,
+          "T",
+          "V"
+        ],
+        [
+          67,
+          "L",
+          "V"
+        ]
+      ],
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 22,
+      "comparisons": 9,
+      "free_slots": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "permutation_conflict": null,
+      "plain_signatures": 73738,
+      "cipher_signatures": 53004,
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 23,
+      "comparisons": 7,
+      "free_slots": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "permutation_conflict": null,
+      "plain_signatures": 70684,
+      "cipher_signatures": 41838,
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 24,
+      "comparisons": 5,
+      "free_slots": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "permutation_conflict": null,
+      "plain_signatures": 62554,
+      "cipher_signatures": 31972,
+      "groups": [
+        {
+          "signature": [
+            1,
+            19,
+            1,
+            14,
+            14
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 68241,
+          "first_ciphertext_id": 13167,
+          "membership_sha256": "78c200b2afec634344f2dcc84b2935749d90f9e65461abee82d5d00d932133d6"
+        },
+        {
+          "signature": [
+            2,
+            6,
+            17,
+            15,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 76713,
+          "first_ciphertext_id": 25174,
+          "membership_sha256": "af78c303fe4d2ccef7bc0d87eaba4191e3c37d87633b518bccde5b1fdc59f8bc"
+        },
+        {
+          "signature": [
+            2,
+            16,
+            6,
+            17,
+            16
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 47995,
+          "first_ciphertext_id": 72048,
+          "membership_sha256": "5f80248bb6faaf1a708ff0666606e92ac79dc9d624dfd0ee9640de93ede924f9"
+        },
+        {
+          "signature": [
+            2,
+            17,
+            6,
+            16,
+            16
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 69207,
+          "first_ciphertext_id": 4204,
+          "membership_sha256": "c240fc768d32d924927fb55f870ef09078ead60d91b106bfc385f1bb1e4b016b"
+        },
+        {
+          "signature": [
+            2,
+            19,
+            21,
+            23,
+            23
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 8591,
+          "first_ciphertext_id": 71818,
+          "membership_sha256": "df8add0778dca72554520a1fe44ff422d76440a0c7cd25930e7da54225b73b14"
+        },
+        {
+          "signature": [
+            2,
+            24,
+            9,
+            14,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 4,
+          "alphabet_pairs": 4,
+          "first_plaintext_id": 69243,
+          "first_ciphertext_id": 1902,
+          "membership_sha256": "733fc99b9893ce14ad71a43006cee2298ec46a814e33c984a57210b4ba00f077"
+        },
+        {
+          "signature": [
+            2,
+            25,
+            7,
+            16,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 69375,
+          "first_ciphertext_id": 40408,
+          "membership_sha256": "3fe6b6969aaf1f4aa496735a69d6e828ceb7c14e962d9ad63ba2816fb577f7e2"
+        },
+        {
+          "signature": [
+            3,
+            8,
+            15,
+            13,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 61956,
+          "first_ciphertext_id": 57844,
+          "membership_sha256": "6106bec1e3403aaef719bc861c154bc3146d8a9c63e978dcfa94844153355582"
+        },
+        {
+          "signature": [
+            3,
+            11,
+            20,
+            21,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 43743,
+          "first_ciphertext_id": 61146,
+          "membership_sha256": "d21aa20e26db3e48c44b68137d26d0e95348d2690905410f7dbf487248a89a9d"
+        },
+        {
+          "signature": [
+            3,
+            19,
+            11,
+            5,
+            24
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 20261,
+          "first_ciphertext_id": 50502,
+          "membership_sha256": "74ea1e22dfff3f07012a3762bfdb7a862901606dd5849234d3e7e9a5e9969129"
+        },
+        {
+          "signature": [
+            3,
+            22,
+            8,
+            15,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 5,
+          "alphabet_pairs": 5,
+          "first_plaintext_id": 44290,
+          "first_ciphertext_id": 13938,
+          "membership_sha256": "81219790070100479cefd10bab45a98852d663295e3ee62a1c1cdd688827dee3"
+        },
+        {
+          "signature": [
+            3,
+            22,
+            9,
+            13,
+            11
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 40980,
+          "first_ciphertext_id": 30920,
+          "membership_sha256": "a2c8357990f948e10fe358e5430fef597c73a982995d4c4f88107bc378d87ad7"
+        },
+        {
+          "signature": [
+            3,
+            24,
+            19,
+            21,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 13833,
+          "first_ciphertext_id": 7066,
+          "membership_sha256": "c353d7939a18c40e9674fa0a8813a78ba8062f2a409b9d9dee9266ab6ebd5b04"
+        },
+        {
+          "signature": [
+            4,
+            7,
+            9,
+            14,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 33330,
+          "first_ciphertext_id": 35284,
+          "membership_sha256": "08573914221c1bd68bd8ca353784ba401c63ca6eb64f3e9bbe9c09504f8c67b2"
+        },
+        {
+          "signature": [
+            4,
+            7,
+            11,
+            12,
+            23
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 32614,
+          "first_ciphertext_id": 73214,
+          "membership_sha256": "da7d6081b0e66a5ffdf4575f5a097c3d34b095b7fb57403749055c3c5dc21c1a"
+        },
+        {
+          "signature": [
+            4,
+            7,
+            14,
+            14,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 7,
+          "alphabet_pairs": 7,
+          "first_plaintext_id": 76164,
+          "first_ciphertext_id": 8138,
+          "membership_sha256": "37b301ca64e25556c8488652a0d7366b897604bfee27bd07cb22ae0011537d8a"
+        },
+        {
+          "signature": [
+            4,
+            8,
+            8,
+            5,
+            11
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 51538,
+          "first_ciphertext_id": 2984,
+          "membership_sha256": "368bd242494f3ec7a62bdadd0924f447764f1ae84ed7551626a01cb5553157e5"
+        },
+        {
+          "signature": [
+            4,
+            8,
+            8,
+            7,
+            10
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 44648,
+          "first_ciphertext_id": 61076,
+          "membership_sha256": "d3d631cec7ecfb5a76882b3631ed2a2040e71c9b6c0d27df639d4720dfe62bb7"
+        },
+        {
+          "signature": [
+            4,
+            8,
+            8,
+            13,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 4,
+          "alphabet_pairs": 4,
+          "first_plaintext_id": 77588,
+          "first_ciphertext_id": 10294,
+          "membership_sha256": "a635522e505ac66e25a4813213b97f5751f595c8f2da99c33f2b1441f397d4af"
+        },
+        {
+          "signature": [
+            4,
+            8,
+            9,
+            7,
+            10
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 53590,
+          "first_ciphertext_id": 11460,
+          "membership_sha256": "9517ba7586f08f7fcdf7196d7d8e7fb8168949e95e38add1cf0534c40c23ec60"
+        },
+        {
+          "signature": [
+            4,
+            8,
+            10,
+            11,
+            11
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 9,
+          "alphabet_pairs": 9,
+          "first_plaintext_id": 18220,
+          "first_ciphertext_id": 6724,
+          "membership_sha256": "c954ec01d03e79d63f691f433f83e4c438e94dc221ad578438e19f457729face"
+        },
+        {
+          "signature": [
+            4,
+            8,
+            11,
+            10,
+            10
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 3,
+          "alphabet_pairs": 3,
+          "first_plaintext_id": 23798,
+          "first_ciphertext_id": 31174,
+          "membership_sha256": "ab30e5eec6bbfe63dee6502ebbb6bd30cefe3d42d458edcdf9c2df395f381b30"
+        },
+        {
+          "signature": [
+            4,
+            8,
+            12,
+            13,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 4,
+          "alphabet_pairs": 4,
+          "first_plaintext_id": 21102,
+          "first_ciphertext_id": 244,
+          "membership_sha256": "5589431d3992bf14efb5a708da86de60cbbfdea55bb2a4786088f5c0f9fa675b"
+        },
+        {
+          "signature": [
+            4,
+            19,
+            6,
+            9,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 46885,
+          "first_ciphertext_id": 1192,
+          "membership_sha256": "3f2ad9df546db6f057d43ae6f178ffaa7002032db14d377c7568af9d71e143c3"
+        },
+        {
+          "signature": [
+            4,
+            19,
+            7,
+            8,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 16323,
+          "first_ciphertext_id": 35720,
+          "membership_sha256": "ad9eedfc055f4868258ba2155108bdb9c1992c97c7689e74b6a7a9884f587912"
+        },
+        {
+          "signature": [
+            4,
+            21,
+            8,
+            13,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 10,
+          "alphabet_pairs": 10,
+          "first_plaintext_id": 40988,
+          "first_ciphertext_id": 2542,
+          "membership_sha256": "8732989e4ba47b6402c5e37e0c6a5377ca439318ce2ee392c0346b73be2e3ea2"
+        },
+        {
+          "signature": [
+            4,
+            21,
+            10,
+            5,
+            24
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 50774,
+          "first_ciphertext_id": 48116,
+          "membership_sha256": "47efc32a61db20d4e8855d8ac6b15e19bbcd0911a9e782014147992fe97c8394"
+        },
+        {
+          "signature": [
+            4,
+            21,
+            10,
+            6,
+            10
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 30930,
+          "first_ciphertext_id": 2894,
+          "membership_sha256": "0d3f9f64ad9cbee8908502adc678f888741901225f72226557a7757ec422f56a"
+        },
+        {
+          "signature": [
+            4,
+            24,
+            9,
+            7,
+            11
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 61754,
+          "first_ciphertext_id": 22016,
+          "membership_sha256": "25cd8470a92eefa3a2fe53102f43158e53a44b1e8090418192e4dd1d69a45355"
+        },
+        {
+          "signature": [
+            4,
+            25,
+            8,
+            14,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 8,
+          "alphabet_pairs": 8,
+          "first_plaintext_id": 20412,
+          "first_ciphertext_id": 39330,
+          "membership_sha256": "ab1d399d7bc5904d9693c6a4bf37f529073eeb792077649768101afec1baa9ae"
+        },
+        {
+          "signature": [
+            4,
+            25,
+            11,
+            3,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 51124,
+          "first_ciphertext_id": 40760,
+          "membership_sha256": "27aee9e9fc226d060ec3033983749de3121186c095ad60fef33c0fa0f43b8e79"
+        },
+        {
+          "signature": [
+            4,
+            25,
+            11,
+            5,
+            10
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 39496,
+          "first_ciphertext_id": 40756,
+          "membership_sha256": "f4dd3fdc374669e30270305e51ecd660c2fc05fa6f650ab52e6bb059fa59ceed"
+        },
+        {
+          "signature": [
+            4,
+            25,
+            14,
+            11,
+            11
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 43022,
+          "first_ciphertext_id": 20892,
+          "membership_sha256": "dd5d63d825712cf63c3efb00d3f2ea75192c98de2e724c884d26b0a553cb0fee"
+        },
+        {
+          "signature": [
+            5,
+            6,
+            15,
+            3,
+            11
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 282,
+          "first_ciphertext_id": 57388,
+          "membership_sha256": "1bebb9223827d2926cbf5f8eede7bbf3350142a31977f54ddbbe0b150ea3b5af"
+        },
+        {
+          "signature": [
+            5,
+            7,
+            9,
+            6,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 13603,
+          "first_ciphertext_id": 59284,
+          "membership_sha256": "acf35f4bf63f7e4946a684032fb4dff6ea41024443318101a164123e693a8544"
+        },
+        {
+          "signature": [
+            5,
+            7,
+            11,
+            12,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 15,
+          "alphabet_pairs": 15,
+          "first_plaintext_id": 22670,
+          "first_ciphertext_id": 2774,
+          "membership_sha256": "5a6f8fc6dfa248eadbad22b2e4b8ba02e13962c4e7afefd78370ff58fe549ef2"
+        },
+        {
+          "signature": [
+            5,
+            8,
+            11,
+            4,
+            11
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 7,
+          "alphabet_pairs": 7,
+          "first_plaintext_id": 74258,
+          "first_ciphertext_id": 48948,
+          "membership_sha256": "b927e16e26ecb9c4c57fcc3831f7caf8b7a3ff472151c74f104519659a6de87d"
+        },
+        {
+          "signature": [
+            5,
+            8,
+            12,
+            7,
+            11
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 76810,
+          "first_ciphertext_id": 30696,
+          "membership_sha256": "f7e1b7ab01710e4714b94617546211bec92d190b924ed8c9230153b9c49920ec"
+        },
+        {
+          "signature": [
+            5,
+            8,
+            12,
+            14,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 30450,
+          "first_ciphertext_id": 16074,
+          "membership_sha256": "304c77e4e7fd947f1b541e8c46f29025c8d10dc1b44e5b36d121bb694a59b1b8"
+        },
+        {
+          "signature": [
+            5,
+            9,
+            8,
+            4,
+            23
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 53630,
+          "first_ciphertext_id": 52220,
+          "membership_sha256": "631f0338e9aa05cff1f0f7342c058957a7abbe3c09c24afc2dd3b4c49f06b259"
+        },
+        {
+          "signature": [
+            5,
+            9,
+            23,
+            11,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 59533,
+          "first_ciphertext_id": 72361,
+          "membership_sha256": "0264255a6fb7ab91d1f902318612a3d1d7d005ac64bc3d1ea6f2c9665dbf6b52"
+        },
+        {
+          "signature": [
+            5,
+            18,
+            4,
+            16,
+            15
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 45021,
+          "first_ciphertext_id": 14582,
+          "membership_sha256": "e14d07b3c837f3c120549f036008afb876e49b64c2df3dcac1fdc5ae77f150c8"
+        },
+        {
+          "signature": [
+            5,
+            18,
+            9,
+            4,
+            22
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 15539,
+          "first_ciphertext_id": 49882,
+          "membership_sha256": "075c591918170c03080bbf14f218754e2ce90a492a8fca5502340bcff709f491"
+        },
+        {
+          "signature": [
+            5,
+            19,
+            10,
+            4,
+            22
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 15531,
+          "first_ciphertext_id": 52244,
+          "membership_sha256": "cb6db0fc53b17b400868e72993d912f5dc48626926597c58a1e92649289998de"
+        },
+        {
+          "signature": [
+            5,
+            20,
+            10,
+            6,
+            22
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 12827,
+          "first_ciphertext_id": 55162,
+          "membership_sha256": "2e9fccc44a735136d7f54d4fe5d202c423dadc9d639dd75ce1b691c7309f2b88"
+        },
+        {
+          "signature": [
+            5,
+            21,
+            1,
+            12,
+            21
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 10909,
+          "first_ciphertext_id": 28063,
+          "membership_sha256": "5ffaefddbeef0bb7cd59b97d27a93da0810b45dd46c40fcfe2d685bdb08e1160"
+        },
+        {
+          "signature": [
+            6,
+            7,
+            8,
+            4,
+            23
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 27522,
+          "first_ciphertext_id": 51752,
+          "membership_sha256": "d6aca15675f8ad70d1ebbfafa8ee52e7ae14522978e6d1453fc8b7d39a6e6df8"
+        },
+        {
+          "signature": [
+            6,
+            7,
+            9,
+            4,
+            9
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 38322,
+          "first_ciphertext_id": 48686,
+          "membership_sha256": "d144245ba86c13a62f2ed2b336e87da61906f64a24b84b72071788f0d9bd595c"
+        },
+        {
+          "signature": [
+            6,
+            7,
+            10,
+            4,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 35534,
+          "first_ciphertext_id": 49362,
+          "membership_sha256": "4b7edadc3a9924297e70463f12fd18f3869a08abc367817f074fdc9c6292fa45"
+        },
+        {
+          "signature": [
+            6,
+            7,
+            10,
+            10,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 13551,
+          "first_ciphertext_id": 25211,
+          "membership_sha256": "d18bb9144c4ca4f171ba5806a6f98fe69653c211bb5838d28bc3f8f910727b38"
+        },
+        {
+          "signature": [
+            6,
+            7,
+            12,
+            4,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 10,
+          "alphabet_pairs": 10,
+          "first_plaintext_id": 36006,
+          "first_ciphertext_id": 52366,
+          "membership_sha256": "99f17c0d0ab38f7c9c67a6c8a5ab3781882069d7270ff20af9445b61f2851a78"
+        },
+        {
+          "signature": [
+            6,
+            8,
+            6,
+            11,
+            11
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 7,
+          "alphabet_pairs": 7,
+          "first_plaintext_id": 13651,
+          "first_ciphertext_id": 17546,
+          "membership_sha256": "34a3c7ad7b3fe605f0ff5df0af8e880ad43b858dfe33fdd680065ae2fbe96d59"
+        },
+        {
+          "signature": [
+            6,
+            8,
+            11,
+            4,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 7,
+          "alphabet_pairs": 7,
+          "first_plaintext_id": 36218,
+          "first_ciphertext_id": 52430,
+          "membership_sha256": "48ac5aa9f24fb3fb49bcf285c25f42673111180a1d7af7730046c8f2b1474d2b"
+        },
+        {
+          "signature": [
+            6,
+            8,
+            11,
+            4,
+            23
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 17512,
+          "first_ciphertext_id": 53078,
+          "membership_sha256": "a9396f41809f50bc2826fa5c8d1070f6f5a77c6c8a75926d07e2472dba1ec785"
+        },
+        {
+          "signature": [
+            6,
+            8,
+            11,
+            7,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 36902,
+          "first_ciphertext_id": 15914,
+          "membership_sha256": "0d70389bdbf15b2a4e03d6ca5d05a1294cfd90266626c95d990dc1a8d4dfb847"
+        },
+        {
+          "signature": [
+            6,
+            8,
+            11,
+            8,
+            23
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 68096,
+          "first_ciphertext_id": 23398,
+          "membership_sha256": "d62217133e8ea1235e96d34bfa40c6c70b1023659ad905ed1f0fadde50f8f911"
+        },
+        {
+          "signature": [
+            6,
+            8,
+            11,
+            11,
+            11
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 24,
+          "alphabet_pairs": 24,
+          "first_plaintext_id": 13555,
+          "first_ciphertext_id": 3656,
+          "membership_sha256": "82ad880443ced3ac412da915a959f8958ef66d3931858952dcc7f6f78cc21992"
+        },
+        {
+          "signature": [
+            6,
+            8,
+            11,
+            12,
+            10
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 24398,
+          "first_ciphertext_id": 8070,
+          "membership_sha256": "6e707b7ba2debbd7e767d87c3276a6d39d2d4d9e96035cb9f0f72158c914fa95"
+        },
+        {
+          "signature": [
+            6,
+            8,
+            12,
+            7,
+            13
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 36882,
+          "first_ciphertext_id": 57200,
+          "membership_sha256": "168a4d56cc2e9cc08b485a4a2b7e6b21e1bbce42904709a284ab1857f9abd64d"
+        },
+        {
+          "signature": [
+            6,
+            8,
+            12,
+            8,
+            23
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 68032,
+          "first_ciphertext_id": 57222,
+          "membership_sha256": "c90b436c00586db1d59032ff2dc36da6cc17c2546c7a6b0344bb1a942691111c"
+        },
+        {
+          "signature": [
+            6,
+            9,
+            9,
+            8,
+            23
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 68072,
+          "first_ciphertext_id": 31670,
+          "membership_sha256": "df29edef67b773d870f6b5e4c3af45b35c0e631a4275596b63eab14bab89994d"
+        },
+        {
+          "signature": [
+            6,
+            9,
+            10,
+            5,
+            23
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 11,
+          "alphabet_pairs": 22,
+          "first_plaintext_id": 25906,
+          "first_ciphertext_id": 52416,
+          "membership_sha256": "ecf2bb70e7b614abf23d10843cf3341bd4cd44f5eeddde1b11ce4bfbf307eac9"
+        },
+        {
+          "signature": [
+            6,
+            9,
+            11,
+            8,
+            23
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 13667,
+          "first_ciphertext_id": 55616,
+          "membership_sha256": "22687337a3140b6bc26c4d2d5e939e94d45a9c038950732a1426aca68652fdad"
+        },
+        {
+          "signature": [
+            6,
+            9,
+            18,
+            5,
+            23
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 8,
+          "alphabet_pairs": 8,
+          "first_plaintext_id": 66692,
+          "first_ciphertext_id": 49196,
+          "membership_sha256": "c6e3bae9cd9b2fc179cb437a5bb1f0d825648671d222b2133e7da37c2215708a"
+        },
+        {
+          "signature": [
+            6,
+            10,
+            18,
+            5,
+            23
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 10,
+          "alphabet_pairs": 10,
+          "first_plaintext_id": 66704,
+          "first_ciphertext_id": 48772,
+          "membership_sha256": "db1b76a5969cfd2b2a1309d5651b3443db908dffccc02c121b3da33c01d448af"
+        },
+        {
+          "signature": [
+            6,
+            18,
+            18,
+            4,
+            3
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 12773,
+          "first_ciphertext_id": 66817,
+          "membership_sha256": "1bf0e8e3db72c4a923feab2eb39236ae9c862dc0e6cc57a1405823f77604fdc5"
+        },
+        {
+          "signature": [
+            6,
+            20,
+            2,
+            11,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 11657,
+          "first_ciphertext_id": 25829,
+          "membership_sha256": "e55c8ae2e8af6b854fa40f2f4d2a6e8601899df69d00008375ba8af3dd0d4699"
+        },
+        {
+          "signature": [
+            6,
+            21,
+            18,
+            5,
+            24
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 3,
+          "alphabet_pairs": 6,
+          "first_plaintext_id": 11581,
+          "first_ciphertext_id": 47342,
+          "membership_sha256": "bd54cb52153fd2b6663f1259b58bf7f090f91ec956860c6b4d0f8264f0a17f1b"
+        },
+        {
+          "signature": [
+            6,
+            22,
+            3,
+            23,
+            21
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 73079,
+          "first_ciphertext_id": 1102,
+          "membership_sha256": "67de424033f524523c3f52f3136d3ce8a44544d3c06d77c7660f1e601b51e697"
+        },
+        {
+          "signature": [
+            7,
+            7,
+            18,
+            9,
+            4
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 28258,
+          "first_ciphertext_id": 74003,
+          "membership_sha256": "b7191ade1333bf75b687aa0d7d5166200a43b53644cb7b027528dc7bc85fa1b5"
+        },
+        {
+          "signature": [
+            7,
+            9,
+            7,
+            5,
+            23
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 66200,
+          "first_ciphertext_id": 49360,
+          "membership_sha256": "5a0f87dfc996d382807236c33f0b8c55d1f1e9b42131ff65d775dd44d6b00523"
+        },
+        {
+          "signature": [
+            7,
+            10,
+            17,
+            5,
+            23
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 7,
+          "alphabet_pairs": 7,
+          "first_plaintext_id": 74088,
+          "first_ciphertext_id": 49818,
+          "membership_sha256": "fbbb58e042da238f7f038809e299c4b4b1d0e08c399df7b25c15a21d331613e6"
+        },
+        {
+          "signature": [
+            7,
+            19,
+            9,
+            11,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 3,
+          "alphabet_pairs": 3,
+          "first_plaintext_id": 65504,
+          "first_ciphertext_id": 25379,
+          "membership_sha256": "103fb2844891e159c3d2dabe4e6b59a44d7393739c7c248f9fac98dc3d3ea11d"
+        },
+        {
+          "signature": [
+            8,
+            16,
+            10,
+            3,
+            5
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 62664,
+          "first_ciphertext_id": 66007,
+          "membership_sha256": "abba05437638cab78e699dda00c7352e5cd33fd22664152a0f70aca8c2de60bb"
+        },
+        {
+          "signature": [
+            8,
+            17,
+            17,
+            4,
+            4
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 53376,
+          "first_ciphertext_id": 66613,
+          "membership_sha256": "9dbdce8495874326ffaecd0a17dece7d6b1187b022279b4cbf46aa57c3b801c6"
+        },
+        {
+          "signature": [
+            9,
+            9,
+            8,
+            10,
+            11
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 64688,
+          "first_ciphertext_id": 35833,
+          "membership_sha256": "0c9e96ade5d2e8194c6721751793572159325783b9daee24e8a4c2c3432754d3"
+        },
+        {
+          "signature": [
+            9,
+            16,
+            19,
+            5,
+            3
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 15409,
+          "first_ciphertext_id": 44517,
+          "membership_sha256": "a52d66ea6fae49d9bc6a870dc8be2da89c945fb4fc862a200e38fd3e8fd010ac"
+        },
+        {
+          "signature": [
+            9,
+            18,
+            4,
+            13,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 70464,
+          "first_ciphertext_id": 47061,
+          "membership_sha256": "c70589810c2e3e4a2c980c55aa27038c6f145db87bf84620b769d30c30bba4dd"
+        },
+        {
+          "signature": [
+            10,
+            5,
+            9,
+            13,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 67348,
+          "first_ciphertext_id": 43442,
+          "membership_sha256": "2a1901af5ca5f5b12d50e182ce1ef667712b52c70bf03ac410bedbad7a0ac19a"
+        },
+        {
+          "signature": [
+            10,
+            6,
+            5,
+            13,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 68716,
+          "first_ciphertext_id": 32281,
+          "membership_sha256": "a57d0e8a18cca2549ece705e8e3f5d326b5defc3b4dffba7764a758c67a54327"
+        },
+        {
+          "signature": [
+            10,
+            6,
+            23,
+            3,
+            2
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 53240,
+          "first_ciphertext_id": 46157,
+          "membership_sha256": "36c61b654081ddb6cb36ab3cfb9cbbf7d5bac9efb6e191f5a212188bb5a0d98f"
+        },
+        {
+          "signature": [
+            10,
+            7,
+            6,
+            12,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 68122,
+          "first_ciphertext_id": 35821,
+          "membership_sha256": "936ba84642c7f8d867be857a71d5b727093b4f93208c8e73d4c783c098c9aa7a"
+        },
+        {
+          "signature": [
+            10,
+            7,
+            20,
+            4,
+            4
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 21176,
+          "first_ciphertext_id": 42611,
+          "membership_sha256": "816a73d0631d66712b7703a2c2b87f250557cd398846d703a8a8b37329ed8fb3"
+        },
+        {
+          "signature": [
+            10,
+            14,
+            4,
+            19,
+            18
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 13513,
+          "first_ciphertext_id": 72352,
+          "membership_sha256": "8a62d700b5f5855e2d460c0d39503098d99652eaec62663a76c3c2f5bc5e9673"
+        },
+        {
+          "signature": [
+            10,
+            16,
+            2,
+            4,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 14633,
+          "first_ciphertext_id": 27683,
+          "membership_sha256": "942cfa433894dbe4c058ccb194948f14bc2d726511148e174818a3f926af5248"
+        },
+        {
+          "signature": [
+            10,
+            16,
+            6,
+            3,
+            5
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 71684,
+          "first_ciphertext_id": 25365,
+          "membership_sha256": "97fa8b10c66a08650877fdace5ddd86dfcbf19f11d1518cd90b23daf9bc0ef22"
+        },
+        {
+          "signature": [
+            11,
+            7,
+            16,
+            4,
+            3
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 47340,
+          "first_ciphertext_id": 72399,
+          "membership_sha256": "a36eef15605071d55083d28b1b56e66c054fbfd41c3acabc63f8c3124b36b78e"
+        },
+        {
+          "signature": [
+            11,
+            7,
+            20,
+            4,
+            5
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 50812,
+          "first_ciphertext_id": 25053,
+          "membership_sha256": "0e8b75b42b2e22f03358ada9b0df0025be7b060a3d12da85f7f2af979d9c8618"
+        },
+        {
+          "signature": [
+            11,
+            7,
+            25,
+            12,
+            12
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 67760,
+          "first_ciphertext_id": 36913,
+          "membership_sha256": "f37f6e7681467547bb7b5e98edc6eac052d0fc9fae594607a1b702b27feadcee"
+        },
+        {
+          "signature": [
+            11,
+            11,
+            1,
+            21,
+            21
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 22887,
+          "first_ciphertext_id": 76020,
+          "membership_sha256": "d594f31653ce4c5746d565c0d6dbb4870f829719c932f590048cbbf6bcb11107"
+        },
+        {
+          "signature": [
+            11,
+            17,
+            5,
+            6,
+            15
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 16319,
+          "first_ciphertext_id": 34788,
+          "membership_sha256": "03e3a8743bf75d9dc80683572ba03035e8780e702316f2cd697128b31741383a"
+        },
+        {
+          "signature": [
+            11,
+            19,
+            17,
+            19,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 3,
+          "alphabet_pairs": 3,
+          "first_plaintext_id": 14173,
+          "first_ciphertext_id": 67621,
+          "membership_sha256": "84a8786bb52c98ce9b5038461f597569d387a72e821033235b6e90a90c2bcc76"
+        },
+        {
+          "signature": [
+            11,
+            19,
+            19,
+            13,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 4,
+          "alphabet_pairs": 4,
+          "first_plaintext_id": 68062,
+          "first_ciphertext_id": 3919,
+          "membership_sha256": "a7bdd91b5ab0f6a3bb5df52503b939eb1b7b7c7e5a8af98187b4db8e183e8cbd"
+        },
+        {
+          "signature": [
+            12,
+            6,
+            8,
+            13,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 67890,
+          "first_ciphertext_id": 44332,
+          "membership_sha256": "33b32fe5f5d12f1bada8a4a3b9eda2cdcaa2c8332468ef0527e040c8e28d3e52"
+        },
+        {
+          "signature": [
+            12,
+            7,
+            7,
+            4,
+            2
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 56878,
+          "first_ciphertext_id": 47223,
+          "membership_sha256": "138bd36d1bc0ff4c7653440318be505bd405718e11063f5dadf8157cc87af7c5"
+        },
+        {
+          "signature": [
+            12,
+            9,
+            4,
+            10,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 24704,
+          "first_ciphertext_id": 10917,
+          "membership_sha256": "21e7bb024260f8c13e4419a9207d338a1e1e11637d879a6aeae0cca7959a8643"
+        },
+        {
+          "signature": [
+            12,
+            17,
+            7,
+            4,
+            15
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 15663,
+          "first_ciphertext_id": 44283,
+          "membership_sha256": "c75348b3c27600349c79c32bf25ed8d3307cfbd9fa4fce35a01fd5425ca5685a"
+        },
+        {
+          "signature": [
+            12,
+            20,
+            2,
+            23,
+            21
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 18821,
+          "first_ciphertext_id": 3786,
+          "membership_sha256": "730d3c147855920dfcc7f6ed3d3cd2d974dce72ba5b683f154f81aac4f3afe49"
+        },
+        {
+          "signature": [
+            12,
+            20,
+            20,
+            22,
+            23
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 75645,
+          "first_ciphertext_id": 45302,
+          "membership_sha256": "e67f2776883ab9140ba86b3531c5e3b96e2019c0da97eb5f140e2e85ef59f890"
+        },
+        {
+          "signature": [
+            13,
+            6,
+            7,
+            4,
+            2
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 4,
+          "first_plaintext_id": 18368,
+          "first_ciphertext_id": 43763,
+          "membership_sha256": "a34a7c55665338b98aedce9d864670b4d843c5034182cc14c8c5e7e83308c01e"
+        },
+        {
+          "signature": [
+            13,
+            6,
+            25,
+            9,
+            3
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 56222,
+          "first_ciphertext_id": 48077,
+          "membership_sha256": "81c0d553649da979454ac1c239af21e3a4f997135cd79352b50622c6d233eec5"
+        },
+        {
+          "signature": [
+            13,
+            7,
+            24,
+            3,
+            4
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 32364,
+          "first_ciphertext_id": 63281,
+          "membership_sha256": "f80c9404553da32d6a42087ce2dc84b03dbef6cd1ac4c22351cda613c42870b6"
+        },
+        {
+          "signature": [
+            13,
+            7,
+            24,
+            3,
+            5
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 22818,
+          "first_ciphertext_id": 56073,
+          "membership_sha256": "b59828d1959789d09321cbfcfd32a62537112dc7404eb82c6dcda1c0cef30461"
+        },
+        {
+          "signature": [
+            13,
+            19,
+            2,
+            23,
+            21
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 22819,
+          "first_ciphertext_id": 56072,
+          "membership_sha256": "3f392b0826ba55983ac0f14e3bf348b7d4b08b9eb4c8f0570265ed87f0ba8113"
+        },
+        {
+          "signature": [
+            13,
+            19,
+            2,
+            23,
+            22
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 32365,
+          "first_ciphertext_id": 63280,
+          "membership_sha256": "9492dfedb0665f6dedfc3428ce3cf61fd360b10cae4f424e18d2c3f0e4097cf1"
+        },
+        {
+          "signature": [
+            13,
+            20,
+            1,
+            17,
+            23
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 56223,
+          "first_ciphertext_id": 48076,
+          "membership_sha256": "2ad61ca514aa1b4c1c1c49b07954605559533336fd39138c353022240f1cac1f"
+        },
+        {
+          "signature": [
+            13,
+            20,
+            19,
+            22,
+            24
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 4,
+          "first_plaintext_id": 18369,
+          "first_ciphertext_id": 43762,
+          "membership_sha256": "0c9d083284976496fcd5fe3b13864ae7106f37960ba8df5ad820807d79e5541c"
+        },
+        {
+          "signature": [
+            14,
+            6,
+            6,
+            4,
+            3
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 75644,
+          "first_ciphertext_id": 45303,
+          "membership_sha256": "3330e0ea67ed03ae03249822146b1387e0f913c0570425d5dc17ed3cc82c0a7e"
+        },
+        {
+          "signature": [
+            14,
+            6,
+            24,
+            3,
+            5
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 18820,
+          "first_ciphertext_id": 3787,
+          "membership_sha256": "c11034e7e5b0d5aa1b18cf344635ef824b5a1ae812df002d46bfc9ac42e6a73f"
+        },
+        {
+          "signature": [
+            14,
+            9,
+            19,
+            22,
+            11
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 15662,
+          "first_ciphertext_id": 44282,
+          "membership_sha256": "38dd72afc2da32545acadbcaeae07af449263f1cb2b19d0417313e8a511764e3"
+        },
+        {
+          "signature": [
+            14,
+            17,
+            22,
+            16,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 24705,
+          "first_ciphertext_id": 10916,
+          "membership_sha256": "e0fdf99ac9c04a91a7682a735ca6c277faabb2c0d05e34a677d1f4dae3cefff2"
+        },
+        {
+          "signature": [
+            14,
+            19,
+            19,
+            22,
+            24
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 56879,
+          "first_ciphertext_id": 47222,
+          "membership_sha256": "d36a45855c8103083aac9a7591c394e857b88691dc4d56df1dbe8f0c36c73636"
+        },
+        {
+          "signature": [
+            14,
+            20,
+            18,
+            13,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 67891,
+          "first_ciphertext_id": 44333,
+          "membership_sha256": "b9c06eb0535d8e3c42badd6a4fa74a4263c72b72419fcbd1646c7aa8ffc19c8d"
+        },
+        {
+          "signature": [
+            15,
+            7,
+            7,
+            13,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 4,
+          "alphabet_pairs": 4,
+          "first_plaintext_id": 68063,
+          "first_ciphertext_id": 3918,
+          "membership_sha256": "6f05ac489be7563092ea95d55b7c08ff4f153a1343430b65d918f4a77664bf07"
+        },
+        {
+          "signature": [
+            15,
+            7,
+            9,
+            7,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 3,
+          "alphabet_pairs": 3,
+          "first_plaintext_id": 14172,
+          "first_ciphertext_id": 67620,
+          "membership_sha256": "106509d01cf9223d4a816b94e953ff59abfc3c96e434e5587e6029a04b3a677f"
+        },
+        {
+          "signature": [
+            15,
+            9,
+            21,
+            20,
+            11
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 16318,
+          "first_ciphertext_id": 34789,
+          "membership_sha256": "13ab236c4dc28c14b20153a0ff93f4ee4bd457a46a62ba5b195f6dc8354fe499"
+        },
+        {
+          "signature": [
+            15,
+            15,
+            25,
+            5,
+            5
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 22886,
+          "first_ciphertext_id": 76021,
+          "membership_sha256": "5c0adc9ee522bbcdee49e276acf11a74f5da18cf3c92e17c19eea8691c0ec70a"
+        },
+        {
+          "signature": [
+            15,
+            19,
+            1,
+            14,
+            14
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 67761,
+          "first_ciphertext_id": 36912,
+          "membership_sha256": "b2a68627db34b68cf47a3ec8e20b17bd01ece40124d1ca7cede0723da0bd04ef"
+        },
+        {
+          "signature": [
+            15,
+            19,
+            6,
+            22,
+            21
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 50813,
+          "first_ciphertext_id": 25052,
+          "membership_sha256": "ce51aa804b675491f9fc30750ff91556a6f510ee36e277653ff3ffca571f857c"
+        },
+        {
+          "signature": [
+            15,
+            19,
+            10,
+            22,
+            23
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 47341,
+          "first_ciphertext_id": 72398,
+          "membership_sha256": "9bd40378142c9ad02dc25b914e7d4858f2e8404b7ce2baa717aec661a6d90b5a"
+        },
+        {
+          "signature": [
+            16,
+            10,
+            20,
+            23,
+            21
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 71685,
+          "first_ciphertext_id": 25364,
+          "membership_sha256": "bc0b90eb9225358f941fad067f6379574443762d6c38bf684a2d8be8b52fd075"
+        },
+        {
+          "signature": [
+            16,
+            10,
+            24,
+            22,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 14632,
+          "first_ciphertext_id": 27682,
+          "membership_sha256": "c7e1653b133c29a7dfa18c386f524584e8f80d64ce77b8d35a9d9ca0d54d1859"
+        },
+        {
+          "signature": [
+            16,
+            12,
+            22,
+            7,
+            8
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 13512,
+          "first_ciphertext_id": 72353,
+          "membership_sha256": "2fc73abd81c9d03ff0e6247ac0ef11d669d601b139a43492f338fc882811b142"
+        },
+        {
+          "signature": [
+            16,
+            19,
+            6,
+            22,
+            22
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 21177,
+          "first_ciphertext_id": 42610,
+          "membership_sha256": "fdfd28b7586f3fa39bcf5cd748a74664f4bfcba8b0a425498d1b8b4612268e57"
+        },
+        {
+          "signature": [
+            16,
+            19,
+            20,
+            14,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 68123,
+          "first_ciphertext_id": 35820,
+          "membership_sha256": "7646e4e769177ba2a74447f20e3a69707aab3addae8f249d31ff9bf020c9b610"
+        },
+        {
+          "signature": [
+            16,
+            20,
+            3,
+            23,
+            24
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 53241,
+          "first_ciphertext_id": 46156,
+          "membership_sha256": "0f8751d06328030835b80d151cb101ff569435540e7ad1985444f3fa20a3784b"
+        },
+        {
+          "signature": [
+            16,
+            20,
+            21,
+            13,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 68717,
+          "first_ciphertext_id": 32280,
+          "membership_sha256": "8c09ef7ee0bc7295e28fb451f16cb2679d3767cbba5ab782837bc099130b57ec"
+        },
+        {
+          "signature": [
+            16,
+            21,
+            17,
+            13,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 67349,
+          "first_ciphertext_id": 43443,
+          "membership_sha256": "5953bc92c7ca14ca0cb69186e18e2b8716948c5de1ab72731a9ecfb6624eaa08"
+        },
+        {
+          "signature": [
+            17,
+            8,
+            22,
+            13,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 70465,
+          "first_ciphertext_id": 47060,
+          "membership_sha256": "75ea0129c813673e9b528124c4fe54f2020d1652a76c3784ba887775bb51a32a"
+        },
+        {
+          "signature": [
+            17,
+            10,
+            7,
+            21,
+            23
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 15408,
+          "first_ciphertext_id": 44516,
+          "membership_sha256": "4f306b2d1de9281cdf340f6a67fcf132d6a2111aff3eed7f62d1d0aa61bec20f"
+        },
+        {
+          "signature": [
+            17,
+            17,
+            18,
+            16,
+            15
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 64689,
+          "first_ciphertext_id": 35832,
+          "membership_sha256": "1560d612d2a1401c643772ce46335bcfc3ffcf68f6d9b0b684947eecd39c04ce"
+        },
+        {
+          "signature": [
+            18,
+            9,
+            9,
+            22,
+            22
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 53377,
+          "first_ciphertext_id": 66612,
+          "membership_sha256": "312ac07424376303bf924149ade6fec431ae20ec2bc00f63c6897b7b7c94bbf2"
+        },
+        {
+          "signature": [
+            18,
+            10,
+            16,
+            23,
+            21
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 62665,
+          "first_ciphertext_id": 66006,
+          "membership_sha256": "fe2a23001389d3c56a24bc7b5dff88c95dadfc98195803e2d01eca439867fddc"
+        },
+        {
+          "signature": [
+            19,
+            7,
+            17,
+            15,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 3,
+          "alphabet_pairs": 3,
+          "first_plaintext_id": 65505,
+          "first_ciphertext_id": 25378,
+          "membership_sha256": "01c31b1d75d9d7db32fdc273b452f666543e845486d1bc4281f413bcd2b9dc93"
+        },
+        {
+          "signature": [
+            19,
+            16,
+            9,
+            21,
+            3
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 7,
+          "alphabet_pairs": 7,
+          "first_plaintext_id": 74089,
+          "first_ciphertext_id": 49819,
+          "membership_sha256": "7aa56545adeddf60f19c68aaadf756d57f9f99a34c65c874571a28abe4d52fb7"
+        },
+        {
+          "signature": [
+            19,
+            17,
+            19,
+            21,
+            3
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 66201,
+          "first_ciphertext_id": 49361,
+          "membership_sha256": "4bd5300483248ca53fef8c166bac2d05aa188839bc03246e3416e4220b1fe2b0"
+        },
+        {
+          "signature": [
+            19,
+            19,
+            8,
+            17,
+            22
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 28259,
+          "first_ciphertext_id": 74002,
+          "membership_sha256": "7abf192cb047d70c4fd902ec5c918eec422f61f39a83e80b861f7c897eeeca5b"
+        },
+        {
+          "signature": [
+            20,
+            4,
+            23,
+            3,
+            5
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 73078,
+          "first_ciphertext_id": 1103,
+          "membership_sha256": "79ee321280d29c00e76e531c1ce876297d7be0667d09f263a22b50b373943a1a"
+        },
+        {
+          "signature": [
+            20,
+            5,
+            8,
+            21,
+            2
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 3,
+          "alphabet_pairs": 6,
+          "first_plaintext_id": 11580,
+          "first_ciphertext_id": 47343,
+          "membership_sha256": "b41e39467540cfb905edae302023319743f658f39b92552c05eea844fc27d03b"
+        },
+        {
+          "signature": [
+            20,
+            6,
+            24,
+            15,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 11656,
+          "first_ciphertext_id": 25828,
+          "membership_sha256": "4830cefcd923defa1a4ac1fe091bafc4cec6df3bb0cc077e4fb17b620899a40f"
+        },
+        {
+          "signature": [
+            20,
+            8,
+            8,
+            22,
+            23
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 12772,
+          "first_ciphertext_id": 66816,
+          "membership_sha256": "c150412409df34efec3ec0508504bbefde43b5b58f88811ed9971bb9acd21526"
+        },
+        {
+          "signature": [
+            20,
+            16,
+            8,
+            21,
+            3
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 10,
+          "alphabet_pairs": 10,
+          "first_plaintext_id": 66705,
+          "first_ciphertext_id": 48773,
+          "membership_sha256": "74627a8d1b126251fbc90e9871c527ba6bb1e3b8dce3af2a495fd8cd145231d0"
+        },
+        {
+          "signature": [
+            20,
+            17,
+            8,
+            21,
+            3
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 8,
+          "alphabet_pairs": 8,
+          "first_plaintext_id": 66693,
+          "first_ciphertext_id": 49197,
+          "membership_sha256": "12e3772f221ab4bbe97e5b7e044be3d7815ae1af4c45cda5e3ff48917e903d4d"
+        },
+        {
+          "signature": [
+            20,
+            17,
+            15,
+            18,
+            3
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 13666,
+          "first_ciphertext_id": 55617,
+          "membership_sha256": "4b4d200270c9b8dddba7d111d3e71fb607ba9f2f4cc6a8bb40ad3abe7e195bd6"
+        },
+        {
+          "signature": [
+            20,
+            17,
+            16,
+            21,
+            3
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 11,
+          "alphabet_pairs": 22,
+          "first_plaintext_id": 25907,
+          "first_ciphertext_id": 52417,
+          "membership_sha256": "8635189978bb72cc1fdc1fd498a1027fa4a87c5274c4f5b600af7d76e3bfd4f5"
+        },
+        {
+          "signature": [
+            20,
+            17,
+            17,
+            18,
+            3
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 68073,
+          "first_ciphertext_id": 31671,
+          "membership_sha256": "d3173facfc2c0ef6cc35e3978f3d03e4ff2d4edf84bea86d2c38519d61539db1"
+        },
+        {
+          "signature": [
+            20,
+            18,
+            14,
+            18,
+            3
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 68033,
+          "first_ciphertext_id": 57223,
+          "membership_sha256": "40d6c354929f7e7faacbbe21f23fa0ed7c4e212471fd1f1093ac346b142d8992"
+        },
+        {
+          "signature": [
+            20,
+            18,
+            14,
+            19,
+            13
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 36883,
+          "first_ciphertext_id": 57201,
+          "membership_sha256": "c39174ab1a9927d6adfbcb304d2ed560609a04f818034128927680074d935315"
+        },
+        {
+          "signature": [
+            20,
+            18,
+            15,
+            14,
+            16
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 24399,
+          "first_ciphertext_id": 8071,
+          "membership_sha256": "5e908bf48f111309f7e394ae7655310ff1c4eee648c457226512c46cb872b83a"
+        },
+        {
+          "signature": [
+            20,
+            18,
+            15,
+            15,
+            15
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 24,
+          "alphabet_pairs": 24,
+          "first_plaintext_id": 13554,
+          "first_ciphertext_id": 3657,
+          "membership_sha256": "e789960aca70488e2551142816e5824f94ce633dfc2ffab95ef702a47ecc6ce9"
+        },
+        {
+          "signature": [
+            20,
+            18,
+            15,
+            18,
+            3
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 68097,
+          "first_ciphertext_id": 23399,
+          "membership_sha256": "53d18eee767b4afe02b81bf4f121ca77074d6efadc99de64467b9b0ddb8779aa"
+        },
+        {
+          "signature": [
+            20,
+            18,
+            15,
+            19,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 36903,
+          "first_ciphertext_id": 15915,
+          "membership_sha256": "29d3575a805641eee45e3e61ede60e03755825185a0a72808fbd1ad4c6dfbf69"
+        },
+        {
+          "signature": [
+            20,
+            18,
+            15,
+            22,
+            3
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 17513,
+          "first_ciphertext_id": 53079,
+          "membership_sha256": "a27b935c4365d647f7a53e7b1debf6ee2b4c0952ff322c3ed8cfac0e63ed0a38"
+        },
+        {
+          "signature": [
+            20,
+            18,
+            15,
+            22,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 7,
+          "alphabet_pairs": 7,
+          "first_plaintext_id": 36219,
+          "first_ciphertext_id": 52431,
+          "membership_sha256": "26fba085b982d699815e45cd150bd9dd2a70a4303cc753ed23845223eb450b6f"
+        },
+        {
+          "signature": [
+            20,
+            18,
+            20,
+            15,
+            15
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 7,
+          "alphabet_pairs": 7,
+          "first_plaintext_id": 13650,
+          "first_ciphertext_id": 17547,
+          "membership_sha256": "aa819dba43571258c13dbaf16a7101774db56f7a8cdc5569d82094b53990436f"
+        },
+        {
+          "signature": [
+            20,
+            19,
+            14,
+            22,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 10,
+          "alphabet_pairs": 10,
+          "first_plaintext_id": 36007,
+          "first_ciphertext_id": 52367,
+          "membership_sha256": "0c8363ddb2b9235c53645fe2a3b0bfbf8d96a15411b887dd569d23b3e2e2835f"
+        },
+        {
+          "signature": [
+            20,
+            19,
+            16,
+            16,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 13550,
+          "first_ciphertext_id": 25210,
+          "membership_sha256": "89e5330da1ebe7775d5984063bbd26c2a57ba7a988552ad3d8a3556ac6fc8ca7"
+        },
+        {
+          "signature": [
+            20,
+            19,
+            16,
+            22,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 35535,
+          "first_ciphertext_id": 49363,
+          "membership_sha256": "7bb7f2fb3d34758d499aedca68e79cb5c9dfbf05466fb452beeb975596eb1b85"
+        },
+        {
+          "signature": [
+            20,
+            19,
+            17,
+            22,
+            17
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 38323,
+          "first_ciphertext_id": 48687,
+          "membership_sha256": "58396eb309230d5ef52f795de06cce6bc578333464e51571b492febf2cb38f6c"
+        },
+        {
+          "signature": [
+            20,
+            19,
+            18,
+            22,
+            3
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 27523,
+          "first_ciphertext_id": 51753,
+          "membership_sha256": "f8e9bd24dfb4dad51b1df7a662936faa1d06526ffba5495beb9234602ad60aa7"
+        },
+        {
+          "signature": [
+            21,
+            5,
+            25,
+            14,
+            5
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 10908,
+          "first_ciphertext_id": 28062,
+          "membership_sha256": "be1a490bff0664cb19ee2d9fabb55432e96da389298ce0f607828060daf2c89d"
+        },
+        {
+          "signature": [
+            21,
+            6,
+            16,
+            20,
+            4
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 12826,
+          "first_ciphertext_id": 55163,
+          "membership_sha256": "00d341e56ca685c5619035d3e415bf081d1effec48f2e94217e83b60562d2cac"
+        },
+        {
+          "signature": [
+            21,
+            7,
+            16,
+            22,
+            4
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 15530,
+          "first_ciphertext_id": 52245,
+          "membership_sha256": "514f4b08c36261dfbfc8599d80e0038690dabf26332ee0d373a1a1cc4f90baf6"
+        },
+        {
+          "signature": [
+            21,
+            8,
+            17,
+            22,
+            4
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 15538,
+          "first_ciphertext_id": 49883,
+          "membership_sha256": "ab8122343ac7c6658c5abdcc9fc34af1c9bb37ac24c32a0b40e9583d75bba54e"
+        },
+        {
+          "signature": [
+            21,
+            8,
+            22,
+            10,
+            11
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 45020,
+          "first_ciphertext_id": 14583,
+          "membership_sha256": "b8ac291691b9488231bb2000b0c0e8ea9fd5a8dea8852962bef2716be18a2265"
+        },
+        {
+          "signature": [
+            21,
+            17,
+            3,
+            15,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 59532,
+          "first_ciphertext_id": 72360,
+          "membership_sha256": "61800a1e7fdd3bd6f980d54e4d70d429f4d3bfed9da720ba9c2c8d40df5df672"
+        },
+        {
+          "signature": [
+            21,
+            17,
+            18,
+            22,
+            3
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 53631,
+          "first_ciphertext_id": 52221,
+          "membership_sha256": "95daa9a5e033fac1e1bbfa3a8927300f66ea34a83b0e0993cdf66d3424f78776"
+        },
+        {
+          "signature": [
+            21,
+            18,
+            14,
+            12,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 30451,
+          "first_ciphertext_id": 16075,
+          "membership_sha256": "d52751e3d9c5559d72d4d1d90f2c3d9af3adae8231019579e4125015383f86bd"
+        },
+        {
+          "signature": [
+            21,
+            18,
+            14,
+            19,
+            15
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 76811,
+          "first_ciphertext_id": 30697,
+          "membership_sha256": "aacdd5bf0262ba6f471a5bcc176b9f41323aacaa8121195f0f6828856c9639cc"
+        },
+        {
+          "signature": [
+            21,
+            18,
+            15,
+            22,
+            15
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 7,
+          "alphabet_pairs": 7,
+          "first_plaintext_id": 74259,
+          "first_ciphertext_id": 48949,
+          "membership_sha256": "66f6c9076518db711189d18bb4ea0b83ce16eb620cecc92e008afb91d216fe4f"
+        },
+        {
+          "signature": [
+            21,
+            19,
+            15,
+            14,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 15,
+          "alphabet_pairs": 15,
+          "first_plaintext_id": 22671,
+          "first_ciphertext_id": 2775,
+          "membership_sha256": "0b509bdae0fecc84710ad7891c56673998888dbcb0a010d65c219cfba2e96fc3"
+        },
+        {
+          "signature": [
+            21,
+            19,
+            17,
+            20,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 13602,
+          "first_ciphertext_id": 59285,
+          "membership_sha256": "f8c7ebf98b6711ffae116fa4998732217977e8d4679dc1f33e3909cd82783d7d"
+        },
+        {
+          "signature": [
+            21,
+            20,
+            11,
+            23,
+            15
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 283,
+          "first_ciphertext_id": 57389,
+          "membership_sha256": "c0c7415c038311b37ee4a9c7b28b98ee3c2e5a6c74a25d9886b2f805e90eac9f"
+        },
+        {
+          "signature": [
+            22,
+            1,
+            12,
+            15,
+            15
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 43023,
+          "first_ciphertext_id": 20893,
+          "membership_sha256": "1c0303b1835d0eddd392b3f75b21d10c9cebc489316c15452f462c11feec72ba"
+        },
+        {
+          "signature": [
+            22,
+            1,
+            15,
+            21,
+            16
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 39497,
+          "first_ciphertext_id": 40757,
+          "membership_sha256": "c063484a06fbeb876e3f76fd3da6be224fa64f0950fa98fb596e1c732b121883"
+        },
+        {
+          "signature": [
+            22,
+            1,
+            15,
+            23,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 51125,
+          "first_ciphertext_id": 40761,
+          "membership_sha256": "091ef9221bbb707bd585db602348da460608920028c8914727f3257b2133349a"
+        },
+        {
+          "signature": [
+            22,
+            1,
+            18,
+            12,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 8,
+          "alphabet_pairs": 8,
+          "first_plaintext_id": 20413,
+          "first_ciphertext_id": 39331,
+          "membership_sha256": "bcb874d6da3c035ae8e76c36530df2638ef6e87ef81c0f698b745d019c7b851f"
+        },
+        {
+          "signature": [
+            22,
+            2,
+            17,
+            19,
+            15
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 61755,
+          "first_ciphertext_id": 22017,
+          "membership_sha256": "301538d12553cbc3c4e5692543aa319a53e4b7bb360846b862e66facd1b624db"
+        },
+        {
+          "signature": [
+            22,
+            5,
+            16,
+            20,
+            16
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 30931,
+          "first_ciphertext_id": 2895,
+          "membership_sha256": "e225ab8f0ac18d500a8b3981f98cec71d7ce0ec7daad0f4823e8f592a3e7db8f"
+        },
+        {
+          "signature": [
+            22,
+            5,
+            16,
+            21,
+            2
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 50775,
+          "first_ciphertext_id": 48117,
+          "membership_sha256": "eb0c96eb67e9a9736d6b1797cab6f2c77efeb50b53dd6e9e0b9bb163ae1e6459"
+        },
+        {
+          "signature": [
+            22,
+            5,
+            18,
+            13,
+            14
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 10,
+          "alphabet_pairs": 10,
+          "first_plaintext_id": 40989,
+          "first_ciphertext_id": 2543,
+          "membership_sha256": "793d40bdb4b232f521791113c12fddfe8cdcdf8837964110167c45000a9c2f23"
+        },
+        {
+          "signature": [
+            22,
+            7,
+            19,
+            18,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 16322,
+          "first_ciphertext_id": 35721,
+          "membership_sha256": "cdd97f29e51bc3249d612b1943dc76ba1a0941a8ff6396e77ac1c164cf95d4d4"
+        },
+        {
+          "signature": [
+            22,
+            7,
+            20,
+            17,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 46884,
+          "first_ciphertext_id": 1193,
+          "membership_sha256": "bcea18efcffbc074aecd4d5b26ac50ec60f501c52d7c15d6c6fea41409b6be43"
+        },
+        {
+          "signature": [
+            22,
+            18,
+            14,
+            13,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 4,
+          "alphabet_pairs": 4,
+          "first_plaintext_id": 21103,
+          "first_ciphertext_id": 245,
+          "membership_sha256": "999629aedb3271f81e82872ce1a60a35949fec544241e05af3106dfa26557628"
+        },
+        {
+          "signature": [
+            22,
+            18,
+            15,
+            16,
+            16
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 3,
+          "alphabet_pairs": 3,
+          "first_plaintext_id": 23799,
+          "first_ciphertext_id": 31175,
+          "membership_sha256": "705c0bf6a4991b0e48c31a2a859cd1f12f902abbd55baa66c1ddaf70eb545877"
+        },
+        {
+          "signature": [
+            22,
+            18,
+            16,
+            15,
+            15
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 9,
+          "alphabet_pairs": 9,
+          "first_plaintext_id": 18221,
+          "first_ciphertext_id": 6725,
+          "membership_sha256": "a42aa17b7b20a0f7c5d343a2430de1a5f8d72d5bb32fac99f4f25a23fe072a5b"
+        },
+        {
+          "signature": [
+            22,
+            18,
+            17,
+            19,
+            16
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 53591,
+          "first_ciphertext_id": 11461,
+          "membership_sha256": "1263854307583a797aec0dd1ebfa09191b5392187c809926eaecb811546f0edb"
+        },
+        {
+          "signature": [
+            22,
+            18,
+            18,
+            13,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 4,
+          "alphabet_pairs": 4,
+          "first_plaintext_id": 77589,
+          "first_ciphertext_id": 10295,
+          "membership_sha256": "77249ffbf91697d671327d87f1b8f3a6a58cc24f7de7664cbbf52098ea816080"
+        },
+        {
+          "signature": [
+            22,
+            18,
+            18,
+            19,
+            16
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 44649,
+          "first_ciphertext_id": 61077,
+          "membership_sha256": "6cdd6e2da60ecaeb7eac9b1b4d990e6e594f9b573197df6ff7a046e5343a3cca"
+        },
+        {
+          "signature": [
+            22,
+            18,
+            18,
+            21,
+            15
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 51539,
+          "first_ciphertext_id": 2985,
+          "membership_sha256": "ac1df79d89fa1d1d03ead6daa8e6ca8a0a9456df490cf575df48a9a8498cc3ee"
+        },
+        {
+          "signature": [
+            22,
+            19,
+            12,
+            12,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 7,
+          "alphabet_pairs": 7,
+          "first_plaintext_id": 76165,
+          "first_ciphertext_id": 8139,
+          "membership_sha256": "6e2b0ef3f9eb39c0204caefdf5a58b60dd2a4c888133e326d11afd207fa79f5f"
+        },
+        {
+          "signature": [
+            22,
+            19,
+            15,
+            14,
+            3
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 32615,
+          "first_ciphertext_id": 73215,
+          "membership_sha256": "eccc145303c729aaf8af801acc06f8cd083dabc343a1eb527985ebfbd40d1879"
+        },
+        {
+          "signature": [
+            22,
+            19,
+            17,
+            12,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 33331,
+          "first_ciphertext_id": 35285,
+          "membership_sha256": "cebf9d614492071cd82ea81e398a714de2d2595abf0f736cc854d097f9310295"
+        },
+        {
+          "signature": [
+            23,
+            2,
+            7,
+            5,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 13832,
+          "first_ciphertext_id": 7067,
+          "membership_sha256": "5c2867c86fadc4f2db88d76d22900570db45cc7a529d5249b2b510c0e9a1321b"
+        },
+        {
+          "signature": [
+            23,
+            4,
+            17,
+            13,
+            15
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 40981,
+          "first_ciphertext_id": 30921,
+          "membership_sha256": "8ddd0594e1b337c6cf647ff28b32a25804559579fca27f6d948df404f553167a"
+        },
+        {
+          "signature": [
+            23,
+            4,
+            18,
+            11,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 5,
+          "alphabet_pairs": 5,
+          "first_plaintext_id": 44291,
+          "first_ciphertext_id": 13939,
+          "membership_sha256": "d7da75acdc88a1fd85a74026fccc770c9e7d70c39333c61f49473beb7c23378a"
+        },
+        {
+          "signature": [
+            23,
+            7,
+            15,
+            21,
+            2
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 20260,
+          "first_ciphertext_id": 50503,
+          "membership_sha256": "02d4d1804543935c3f0caf60d0e1240698228e1f522ec81866d752d496b3594e"
+        },
+        {
+          "signature": [
+            23,
+            15,
+            6,
+            5,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 43742,
+          "first_ciphertext_id": 61147,
+          "membership_sha256": "9d97d6ac511809d42e33681071c9f18b91ca35eef96f70fc93fbecfa1f8a497a"
+        },
+        {
+          "signature": [
+            23,
+            18,
+            11,
+            13,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 61957,
+          "first_ciphertext_id": 57845,
+          "membership_sha256": "69a1a573fc3561d6faa012d1806905e0819fcda8e10a82c8c15ee0e73d99ca5c"
+        },
+        {
+          "signature": [
+            24,
+            1,
+            19,
+            10,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 69374,
+          "first_ciphertext_id": 40409,
+          "membership_sha256": "bd76e5918982ae6a0340bc71afcc02db7674be21351d8b9908cdbf459e960324"
+        },
+        {
+          "signature": [
+            24,
+            2,
+            17,
+            12,
+            13
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 4,
+          "alphabet_pairs": 4,
+          "first_plaintext_id": 69242,
+          "first_ciphertext_id": 1903,
+          "membership_sha256": "13cc8ecfa31176471d2cdc3c3ca14660d8cace8cd46978210eb2e13d80103ae5"
+        },
+        {
+          "signature": [
+            24,
+            7,
+            5,
+            3,
+            3
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 8590,
+          "first_ciphertext_id": 71819,
+          "membership_sha256": "16c797c87460a87efbbd55b6f695998fd6cd9ecf676b9aa2abd526b08265de15"
+        },
+        {
+          "signature": [
+            24,
+            9,
+            20,
+            10,
+            10
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 2,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 69206,
+          "first_ciphertext_id": 4205,
+          "membership_sha256": "b64312528b1fad4fc5674b8619609babbc786759f0b63ff38c0a94d9462ad4ce"
+        },
+        {
+          "signature": [
+            24,
+            10,
+            20,
+            9,
+            10
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 47994,
+          "first_ciphertext_id": 72049,
+          "membership_sha256": "44f22a734064f937bf46302ec7f48eaa8a293b5275b900bc286db058b46c77a2"
+        },
+        {
+          "signature": [
+            24,
+            20,
+            9,
+            11,
+            12
+          ],
+          "plaintext_alphabets": 1,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 1,
+          "first_plaintext_id": 76712,
+          "first_ciphertext_id": 25175,
+          "membership_sha256": "c357537014a5518b292f06326d3cee177977804b153419d38014921e5d06136c"
+        },
+        {
+          "signature": [
+            25,
+            7,
+            25,
+            12,
+            12
+          ],
+          "plaintext_alphabets": 2,
+          "ciphertext_alphabets": 1,
+          "alphabet_pairs": 2,
+          "first_plaintext_id": 68240,
+          "first_ciphertext_id": 13166,
+          "membership_sha256": "17fb3e15d9089f7b4208485b7104d6b035829d2b1a99792fc0a0da14fb314a43"
+        }
+      ],
+      "alphabet_pairs": 576,
+      "labelled_completions": 6843672576,
+      "sample_witness": {
+        "plaintext_id": 68241,
+        "ciphertext_id": 13167,
+        "plain_alphabet": "ZXWVUQNMLJGFECBASOPYKDRIHT",
+        "cipher_alphabet": "ZXWVUQNLJIHGEDBASPYKTRFMOC",
+        "key_mask": [
+          4,
+          25,
+          14,
+          21,
+          22,
+          8,
+          25,
+          4,
+          0,
+          17,
+          null,
+          null,
+          null,
+          null,
+          null,
+          18,
+          6,
+          21,
+          21,
+          23,
+          14,
+          10,
+          18,
+          5
+        ],
+        "forced_mask": "KAQZLSWKFY?????AVXYOBEASTNORTHEAST?????HWGDYHJLDHSNCITQJJH?????BERLINCLOCKBSOFXIKO?????EUJKMHJMGO",
+        "complete_key": [
+          4,
+          25,
+          14,
+          21,
+          22,
+          8,
+          25,
+          4,
+          0,
+          17,
+          0,
+          0,
+          0,
+          0,
+          0,
+          18,
+          6,
+          21,
+          21,
+          23,
+          14,
+          10,
+          18,
+          5
+        ],
+        "reading": "KAQZLSWKFYUMBSHAVXYOBEASTNORTHEASTHKWKQHWGDYHJLDHSNCITQJJHWJNRBBERLINCLOCKBSOFXIKOTCJFYEUJKMHJMGO"
+      }
+    },
+    {
+      "period": 25,
+      "comparisons": 3,
+      "free_slots": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "permutation_conflict": [
+        [
+          22,
+          "E",
+          "F"
+        ],
+        [
+          72,
+          "O",
+          "F"
+        ]
+      ],
+      "groups": [],
+      "alphabet_pairs": 0,
+      "labelled_completions": 0
+    },
+    {
+      "period": 26,
+      "comparisons": 1,
+      "free_slots": [
+        8,
+        9,
+        10
+      ],
+      "permutation_conflict": null,
+      "plain_signatures": 25,
+      "cipher_signatures": 25,
+      "groups": [
+        {
+          "signature": [
+            1
+          ],
+          "plaintext_alphabets": 2637,
+          "ciphertext_alphabets": 96,
+          "alphabet_pairs": 253152,
+          "first_plaintext_id": 20,
+          "first_ciphertext_id": 2064,
+          "membership_sha256": "0e6c0d4cab8126512b0407d91aa0b82f8a7ea43e1df1f9c1bd34fbe243a91826"
+        },
+        {
+          "signature": [
+            2
+          ],
+          "plaintext_alphabets": 3397,
+          "ciphertext_alphabets": 701,
+          "alphabet_pairs": 2381297,
+          "first_plaintext_id": 7,
+          "first_ciphertext_id": 12,
+          "membership_sha256": "c6d4b71dc1749879047eec8cbd0874f39369f3583b56f38ab6424188991d4bb7"
+        },
+        {
+          "signature": [
+            3
+          ],
+          "plaintext_alphabets": 2254,
+          "ciphertext_alphabets": 3536,
+          "alphabet_pairs": 7970144,
+          "first_plaintext_id": 24,
+          "first_ciphertext_id": 7,
+          "membership_sha256": "9665319da81ec394b605b834245387a5a43e7c35fe95accba485f9f81e3bd945"
+        },
+        {
+          "signature": [
+            4
+          ],
+          "plaintext_alphabets": 3473,
+          "ciphertext_alphabets": 7686,
+          "alphabet_pairs": 26693478,
+          "first_plaintext_id": 36,
+          "first_ciphertext_id": 38,
+          "membership_sha256": "d65e1812bf788ea9fd0785f72bd217ce388a03df72b58f043157d5e226210913"
+        },
+        {
+          "signature": [
+            5
+          ],
+          "plaintext_alphabets": 4348,
+          "ciphertext_alphabets": 6546,
+          "alphabet_pairs": 28462008,
+          "first_plaintext_id": 10,
+          "first_ciphertext_id": 0,
+          "membership_sha256": "32d13c5c62209301690b3a136d4ae64f2ec46b9ffe5c4f8e34c5ea0e71259740"
+        },
+        {
+          "signature": [
+            6
+          ],
+          "plaintext_alphabets": 3796,
+          "ciphertext_alphabets": 2285,
+          "alphabet_pairs": 8673860,
+          "first_plaintext_id": 0,
+          "first_ciphertext_id": 25,
+          "membership_sha256": "19682c8ee6a68e5ba2883df363094eb0577c224e7f99b1e3bd9e68aa7c868416"
+        },
+        {
+          "signature": [
+            7
+          ],
+          "plaintext_alphabets": 2986,
+          "ciphertext_alphabets": 4023,
+          "alphabet_pairs": 12012678,
+          "first_plaintext_id": 17,
+          "first_ciphertext_id": 21,
+          "membership_sha256": "215ada9cb0b622b7aa0e26c26a363d0e85b12da62a4cd02c784d287818e2a609"
+        },
+        {
+          "signature": [
+            8
+          ],
+          "plaintext_alphabets": 3805,
+          "ciphertext_alphabets": 4775,
+          "alphabet_pairs": 18168875,
+          "first_plaintext_id": 9,
+          "first_ciphertext_id": 17,
+          "membership_sha256": "2bb3c636b90fab8ee886d8ddca183cab398a7fd8fa952ee1964b91c20c00b61f"
+        },
+        {
+          "signature": [
+            9
+          ],
+          "plaintext_alphabets": 3689,
+          "ciphertext_alphabets": 4099,
+          "alphabet_pairs": 15121211,
+          "first_plaintext_id": 22,
+          "first_ciphertext_id": 9,
+          "membership_sha256": "b252a8b6a40b8c2479802f8e40416c3ed97c57542fd74d81a61c0082633df98f"
+        },
+        {
+          "signature": [
+            10
+          ],
+          "plaintext_alphabets": 2756,
+          "ciphertext_alphabets": 2550,
+          "alphabet_pairs": 7027800,
+          "first_plaintext_id": 5,
+          "first_ciphertext_id": 655,
+          "membership_sha256": "a0f713bb03cb86da8e629789388bb43897264099477c0f199e0581284e0562c8"
+        },
+        {
+          "signature": [
+            11
+          ],
+          "plaintext_alphabets": 2282,
+          "ciphertext_alphabets": 1238,
+          "alphabet_pairs": 2825116,
+          "first_plaintext_id": 3,
+          "first_ciphertext_id": 5,
+          "membership_sha256": "5d18cb1faceee397e839b2a00e1cbd24accff893978421c856300d3295e8007f"
+        },
+        {
+          "signature": [
+            12
+          ],
+          "plaintext_alphabets": 2250,
+          "ciphertext_alphabets": 882,
+          "alphabet_pairs": 1984500,
+          "first_plaintext_id": 70,
+          "first_ciphertext_id": 3,
+          "membership_sha256": "c1c0471a9471b3cc56f50586ea8ae05ae711afd02b9a6e121d902b0baa790f88"
+        },
+        {
+          "signature": [
+            13
+          ],
+          "plaintext_alphabets": 2398,
+          "ciphertext_alphabets": 910,
+          "alphabet_pairs": 2182180,
+          "first_plaintext_id": 74,
+          "first_ciphertext_id": 1270,
+          "membership_sha256": "fc70bb7c6d038a8c637ea0b25f62de298c064f0e81a0cee530cfc3adbae49998"
+        },
+        {
+          "signature": [
+            14
+          ],
+          "plaintext_alphabets": 2250,
+          "ciphertext_alphabets": 882,
+          "alphabet_pairs": 1984500,
+          "first_plaintext_id": 71,
+          "first_ciphertext_id": 2,
+          "membership_sha256": "cf1d038c8b15d56945885b38436a910e0d3a66595f7dca316790ae44c19b6523"
+        },
+        {
+          "signature": [
+            15
+          ],
+          "plaintext_alphabets": 2282,
+          "ciphertext_alphabets": 1238,
+          "alphabet_pairs": 2825116,
+          "first_plaintext_id": 2,
+          "first_ciphertext_id": 4,
+          "membership_sha256": "3a321f0e68b43db6e6db1e0dea89429ea6c832266ce7ab96cfd0b645f480acf6"
+        },
+        {
+          "signature": [
+            16
+          ],
+          "plaintext_alphabets": 2756,
+          "ciphertext_alphabets": 2550,
+          "alphabet_pairs": 7027800,
+          "first_plaintext_id": 4,
+          "first_ciphertext_id": 654,
+          "membership_sha256": "2f65934daf95f6221fb7daec731cd962fc4740057628d175d84ef0db1bc99504"
+        },
+        {
+          "signature": [
+            17
+          ],
+          "plaintext_alphabets": 3689,
+          "ciphertext_alphabets": 4099,
+          "alphabet_pairs": 15121211,
+          "first_plaintext_id": 23,
+          "first_ciphertext_id": 8,
+          "membership_sha256": "fed27df033c5c0340c55a73218855584eea013409f0deab2a3db72935f659dde"
+        },
+        {
+          "signature": [
+            18
+          ],
+          "plaintext_alphabets": 3805,
+          "ciphertext_alphabets": 4775,
+          "alphabet_pairs": 18168875,
+          "first_plaintext_id": 8,
+          "first_ciphertext_id": 16,
+          "membership_sha256": "540d7e01d4d0dd2a0c7bc316f90c324e7c25ecf6b1de2016221affc724cff0a3"
+        },
+        {
+          "signature": [
+            19
+          ],
+          "plaintext_alphabets": 2986,
+          "ciphertext_alphabets": 4023,
+          "alphabet_pairs": 12012678,
+          "first_plaintext_id": 16,
+          "first_ciphertext_id": 20,
+          "membership_sha256": "378ae178693365e0858b1c39e1c27050dc32dc23111a9dd8a0d64ae3446bc878"
+        },
+        {
+          "signature": [
+            20
+          ],
+          "plaintext_alphabets": 3796,
+          "ciphertext_alphabets": 2285,
+          "alphabet_pairs": 8673860,
+          "first_plaintext_id": 1,
+          "first_ciphertext_id": 24,
+          "membership_sha256": "f6f6d1c7390c08a0cff28e6ff146793a955939bda8758ad0a96b122abf79bc9d"
+        },
+        {
+          "signature": [
+            21
+          ],
+          "plaintext_alphabets": 4348,
+          "ciphertext_alphabets": 6546,
+          "alphabet_pairs": 28462008,
+          "first_plaintext_id": 11,
+          "first_ciphertext_id": 1,
+          "membership_sha256": "eccf84e232413a77bc714c3a723f835a7b9473c7b9b300cd309ad7da46396243"
+        },
+        {
+          "signature": [
+            22
+          ],
+          "plaintext_alphabets": 3473,
+          "ciphertext_alphabets": 7686,
+          "alphabet_pairs": 26693478,
+          "first_plaintext_id": 37,
+          "first_ciphertext_id": 39,
+          "membership_sha256": "3b0d386ac47e81a6e80e54de73b8d1efe96b4f9462d2bf9efed4e92fd21c8549"
+        },
+        {
+          "signature": [
+            23
+          ],
+          "plaintext_alphabets": 2254,
+          "ciphertext_alphabets": 3536,
+          "alphabet_pairs": 7970144,
+          "first_plaintext_id": 25,
+          "first_ciphertext_id": 6,
+          "membership_sha256": "f4c868b830c2687fdf417a9b6c6b16ff0686762833db4c373cafbbba1b477aad"
+        },
+        {
+          "signature": [
+            24
+          ],
+          "plaintext_alphabets": 3397,
+          "ciphertext_alphabets": 701,
+          "alphabet_pairs": 2381297,
+          "first_plaintext_id": 6,
+          "first_ciphertext_id": 13,
+          "membership_sha256": "b092bf6a8bc2ef0ca64bf21aedc6652a0a33e3682cae1dc65ccae450b90bc4e1"
+        },
+        {
+          "signature": [
+            25
+          ],
+          "plaintext_alphabets": 2637,
+          "ciphertext_alphabets": 96,
+          "alphabet_pairs": 253152,
+          "first_plaintext_id": 21,
+          "first_ciphertext_id": 2065,
+          "membership_sha256": "599773b72b51e4d167e4d46680445938e090580e141e459fef38702fb6030224"
+        }
+      ],
+      "alphabet_pairs": 265330418,
+      "labelled_completions": 4663447426768,
+      "sample_witness": {
+        "plaintext_id": 20,
+        "ciphertext_id": 2064,
+        "plain_alphabet": "ABNDOEKRYPTSCFGHIJLMQUVWXZ",
+        "cipher_alphabet": "ALOFKRYPTSBCDEGHIJMNQUVWXZ",
+        "key_mask": [
+          16,
+          0,
+          21,
+          4,
+          9,
+          4,
+          24,
+          25,
+          null,
+          null,
+          null,
+          18,
+          1,
+          0,
+          4,
+          18,
+          6,
+          6,
+          7,
+          25,
+          21,
+          24,
+          1,
+          20,
+          12,
+          18
+        ],
+        "forced_mask": "CTPBCXAD???PPPXPTWDSNEASTNORTHEAST???IMPFNDDKEOBVKVZGBAYRVZJ???BERLINCLOCKVQACPXFFNYLH???DZUPCEQX",
+        "complete_key": [
+          16,
+          0,
+          21,
+          4,
+          9,
+          4,
+          24,
+          25,
+          0,
+          0,
+          0,
+          18,
+          1,
+          0,
+          4,
+          18,
+          6,
+          6,
+          7,
+          25,
+          21,
+          24,
+          1,
+          20,
+          12,
+          18
+        ],
+        "reading": "CTPBCXADGHUPPPXPTWDSNEASTNORTHEASTNYWIMPFNDDKEOBVKVZGBAYRVZJMDTBERLINCLOCKVQACPXFFNYLHOUHDZUPCEQX"
+      }
+    }
+  ],
+  "completion": {
+    "eligible_completions": 0,
+    "limit": 1000000,
+    "enumerated": 0,
+    "status": "complete",
+    "outcome_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "top100": []
+  },
+  "census_seconds": 5.161224184997991,
+  "seconds": 5.176392035999015
+}
