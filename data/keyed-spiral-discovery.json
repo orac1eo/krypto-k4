@@ -1,0 +1,3202 @@
+{
+  "window_sha256": "4d32ac62c8bddf23f627fa9744ea0a54a83b4824b80d51bfb482c9ceac21fe98",
+  "model_counts_sha256": "7f27b05252b50f8dc0a701ab887a462c8ab0e553916d4877cb3430d4900faf31",
+  "disclosed": "mechanism, widths, period26 and 24 plaintext positions; order/key/convention withheld",
+  "trials": [
+    {
+      "trial": 0,
+      "sample": "carroll-alice@6721",
+      "seed": 51013,
+      "truth": "IRSTHOWEVERSHEWAITEDFORAFEWMINUTESTOSEEIFSHEWASGOINGTOSHRINKANYFURTHERSHEFELTALITTLENERVOUSABOUTT",
+      "ciphertext": "CMGLWIIHUWPAPZFYRJOJITXSQBDTPFAWJLNXVFGLCRBKHOTCGAWIYIXNPTCZVOMNWKBAYCABLACYSIUAWTTSJOMPAHIKTSUJH",
+      "cribs": [
+        [
+          22,
+          "O"
+        ],
+        [
+          23,
+          "R"
+        ],
+        [
+          24,
+          "A"
+        ],
+        [
+          25,
+          "F"
+        ],
+        [
+          26,
+          "E"
+        ],
+        [
+          27,
+          "W"
+        ],
+        [
+          28,
+          "M"
+        ],
+        [
+          29,
+          "I"
+        ],
+        [
+          30,
+          "N"
+        ],
+        [
+          31,
+          "U"
+        ],
+        [
+          32,
+          "T"
+        ],
+        [
+          33,
+          "E"
+        ],
+        [
+          34,
+          "S"
+        ],
+        [
+          64,
+          "F"
+        ],
+        [
+          65,
+          "U"
+        ],
+        [
+          66,
+          "R"
+        ],
+        [
+          67,
+          "T"
+        ],
+        [
+          68,
+          "H"
+        ],
+        [
+          69,
+          "E"
+        ],
+        [
+          70,
+          "R"
+        ],
+        [
+          71,
+          "S"
+        ],
+        [
+          72,
+          "H"
+        ],
+        [
+          73,
+          "E"
+        ],
+        [
+          74,
+          "F"
+        ]
+      ],
+      "planted_order": [
+        2,
+        0,
+        3,
+        6,
+        7,
+        4,
+        1,
+        5
+      ],
+      "planted_key": [
+        23,
+        7,
+        14,
+        0,
+        6,
+        1,
+        15,
+        4,
+        3,
+        14,
+        20,
+        23,
+        15,
+        10,
+        4,
+        8,
+        14,
+        7,
+        6,
+        7,
+        8,
+        21,
+        24,
+        0,
+        1,
+        19
+      ],
+      "planted_convention": 0,
+      "settings": 322560,
+      "fitting_parents": 13680,
+      "completions": 240439680,
+      "truth_score": -141008,
+      "exact": true,
+      "hidden_correct": 73,
+      "parents_whose_best_outscores_truth": 0,
+      "true_parent_best": {
+        "parent": 5464,
+        "score": -141008,
+        "assignment_index": 2412,
+        "key": "XHOAGBPEDOUXPKEIOHGHIVYABT",
+        "reading": "IRSTHOWEVERSHEWAITEDFORAFEWMINUTESTOSEEIFSHEWASGOINGTOSHRINKANYFURTHERSHEFELTALITTLENERVOUSABOUTT"
+      },
+      "top100": [
+        {
+          "parent": 5464,
+          "score": -141008,
+          "assignment_index": 2412,
+          "key": "XHOAGBPEDOUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVERSHEWAITEDFORAFEWMINUTESTOSEEIFSHEWASGOINGTOSHRINKANYFURTHERSHEFELTALITTLENERVOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -156366,
+          "assignment_index": 2392,
+          "key": "XHOAGBPEDOAXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVELSHEWAITEDFORAFEWMINUTESTOMEEIFSHEWASGOINGTOSHRINKANSFURTHERSHEFELTALITTLENERVIUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -158193,
+          "assignment_index": 5116,
+          "key": "XHOAGBPEHOUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWERERSHEWAITEDFORAFEWMINUTESPOSEEIFSHEWASGOINGTOSHRINKWNYFURTHERSHEFELTALITTLENENVOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -161487,
+          "assignment_index": 2074,
+          "key": "XHOAGBPEDBUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVRRSHEWAITEDFORAFEWMINUTESTBSEEIFSHEWASGOINGTOSHRINKAAYFURTHERSHEFELTALITTLENERIOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -161606,
+          "assignment_index": 2672,
+          "key": "XHOAGBPEDYUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVURSHEWAITEDFORAFEWMINUTESTESEEIFSHEWASGOINGTOSHRINKADYFURTHERSHEFELTALITTLENERLOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -161848,
+          "assignment_index": 7820,
+          "key": "XHOAGBPELOUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWENERSHEWAITEDFORAFEWMINUTESLOSEEIFSHEWASGOINGTOSHRINKSNYFURTHERSHEFELTALITTLENEJVOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -162233,
+          "assignment_index": 2416,
+          "key": "XHOAGBPEDOYXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVENSHEWAITEDFORAFEWMINUTESTOOEEIFSHEWASGOINGTOSHRINKANUFURTHERSHEFELTALITTLENERVKUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -162395,
+          "assignment_index": 14840,
+          "key": "XHOAGBPEVYUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDURSHEWAITEDFORAFEWMINUTESBESEEIFSHEWASGOINGTOSHRINKIDYFURTHERSHEFELTALITTLENEZLOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -162532,
+          "assignment_index": 11980,
+          "key": "XHOAGBPERSUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEHARSHEWAITEDFORAFEWMINUTESFKSEEIFSHEWASGOINGTOSHRINKMJYFURTHERSHEFELTALITTLENEDROUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -162782,
+          "assignment_index": 2100,
+          "key": "XHOAGBPEDCUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVQRSHEWAITEDFORAFEWMINUTESTASEEIFSHEWASGOINGTOSHRINKAZYFURTHERSHEFELTALITTLENERHOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -162856,
+          "assignment_index": 2396,
+          "key": "XHOAGBPEDOEXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVEHSHEWAITEDFORAFEWMINUTESTOIEEIFSHEWASGOINGTOSHRINKANOFURTHERSHEFELTALITTLENERVEUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -163053,
+          "assignment_index": 2595,
+          "key": "XHOAGBPEDVVXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVXQSHEWAITEDFORAFEWMINUTESTHREEIFSHEWASGOINGTOSHRINKAGXFURTHERSHEFELTALITTLENERONUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -163065,
+          "assignment_index": 2267,
+          "key": "XHOAGBPEDJFXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVJGSHEWAITEDFORAFEWMINUTESTTHEEIFSHEWASGOINGTOSHRINKASNFURTHERSHEFELTALITTLENERADUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -163107,
+          "assignment_index": 2516,
+          "key": "XHOAGBPEDSUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVARSHEWAITEDFORAFEWMINUTESTKSEEIFSHEWASGOINGTOSHRINKAJYFURTHERSHEFELTALITTLENERROUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -163163,
+          "assignment_index": 2646,
+          "key": "XHOAGBPEDXUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVVRSHEWAITEDFORAFEWMINUTESTFSEEIFSHEWASGOINGTOSHRINKAEYFURTHERSHEFELTALITTLENERMOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -163384,
+          "assignment_index": 10784,
+          "key": "XHOAGBPEPYUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEJURSHEWAITEDFORAFEWMINUTESHESEEIFSHEWASGOINGTOSHRINKODYFURTHERSHEFELTALITTLENEFLOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -163418,
+          "assignment_index": 2283,
+          "key": "XHOAGBPEDJVXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVJQSHEWAITEDFORAFEWMINUTESTTREEIFSHEWASGOINGTOSHRINKASXFURTHERSHEFELTALITTLENERANUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -163434,
+          "assignment_index": 2400,
+          "key": "XHOAGBPEDOIXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVEDSHEWAITEDFORAFEWMINUTESTOEEEIFSHEWASGOINGTOSHRINKANKFURTHERSHEFELTALITTLENERVAUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -163826,
+          "assignment_index": 2407,
+          "key": "XHOAGBPEDOPXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVEWSHEWAITEDFORAFEWMINUTESTOXEEIFSHEWASGOINGTOSHRINKANDFURTHERSHEFELTALITTLENERVTUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -163951,
+          "assignment_index": 5714,
+          "key": "XHOAGBPEILUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEQHRSHEWAITEDFORAFEWMINUTESORSEEIFSHEWASGOINGTOSHRINKVQYFURTHERSHEFELTALITTLENEMYOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -164035,
+          "assignment_index": 5454,
+          "key": "XHOAGBPEIBUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEQRRSHEWAITEDFORAFEWMINUTESOBSEEIFSHEWASGOINGTOSHRINKVAYFURTHERSHEFELTALITTLENEMIOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -164079,
+          "assignment_index": 2204,
+          "key": "XHOAGBPEDGUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVMRSHEWAITEDFORAFEWMINUTESTWSEEIFSHEWASGOINGTOSHRINKAVYFURTHERSHEFELTALITTLENERDOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -164129,
+          "assignment_index": 2411,
+          "key": "XHOAGBPEDOTXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVESSHEWAITEDFORAFEWMINUTESTOTEEIFSHEWASGOINGTOSHRINKANZFURTHERSHEFELTALITTLENERVPUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -164569,
+          "assignment_index": 2548,
+          "key": "XHOAGBPEDUAXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVYLSHEWAITEDFORAFEWMINUTESTIMEEIFSHEWASGOINGTOSHRINKAHSFURTHERSHEFELTALITTLENERPIUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -164700,
+          "assignment_index": 6728,
+          "key": "XHOAGBPEJYUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEPURSHEWAITEDFORAFEWMINUTESNESEEIFSHEWASGOINGTOSHRINKUDYFURTHERSHEFELTALITTLENELLOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -164878,
+          "assignment_index": 2152,
+          "key": "XHOAGBPEDEUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVORSHEWAITEDFORAFEWMINUTESTYSEEIFSHEWASGOINGTOSHRINKAXYFURTHERSHEFELTALITTLENERFOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -164982,
+          "assignment_index": 2334,
+          "key": "XHOAGBPEDLUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVHRSHEWAITEDFORAFEWMINUTESTRSEEIFSHEWASGOINGTOSHRINKAQYFURTHERSHEFELTALITTLENERYOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -165169,
+          "assignment_index": 2332,
+          "key": "XHOAGBPEDLSXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVHTSHEWAITEDFORAFEWMINUTESTRUEEIFSHEWASGOINGTOSHRINKAQAFURTHERSHEFELTALITTLENERYQUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -165551,
+          "assignment_index": 15360,
+          "key": "XHOAGBPEWSUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWECARSHEWAITEDFORAFEWMINUTESAKSEEIFSHEWASGOINGTOSHRINKHJYFURTHERSHEFELTALITTLENEYROUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -165703,
+          "assignment_index": 2448,
+          "key": "XHOAGBPEDQEXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVCHSHEWAITEDFORAFEWMINUTESTMIEEIFSHEWASGOINGTOSHRINKALOFURTHERSHEFELTALITTLENERTEUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -165783,
+          "assignment_index": 14320,
+          "key": "XHOAGBPEVEUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDORSHEWAITEDFORAFEWMINUTESBYSEEIFSHEWASGOINGTOSHRINKIXYFURTHERSHEFELTALITTLENEZFOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -165897,
+          "assignment_index": 12578,
+          "key": "XHOAGBPESPUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEGDRSHEWAITEDFORAFEWMINUTESENSEEIFSHEWASGOINGTOSHRINKLMYFURTHERSHEFELTALITTLENECUOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -165931,
+          "assignment_index": 14307,
+          "key": "XHOAGBPEVEHXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDOESHEWAITEDFORAFEWMINUTESBYFEEIFSHEWASGOINGTOSHRINKIXLFURTHERSHEFELTALITTLENEZFBUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -165966,
+          "assignment_index": 4908,
+          "key": "XHOAGBPEHGUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWERMRSHEWAITEDFORAFEWMINUTESPWSEEIFSHEWASGOINGTOSHRINKWVYFURTHERSHEFELTALITTLENENDOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -165985,
+          "assignment_index": 2403,
+          "key": "XHOAGBPEDOLXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVEASHEWAITEDFORAFEWMINUTESTOBEEIFSHEWASGOINGTOSHRINKANHFURTHERSHEFELTALITTLENERVXUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -165999,
+          "assignment_index": 6026,
+          "key": "XHOAGBPEIXUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEQVRSHEWAITEDFORAFEWMINUTESOFSEEIFSHEWASGOINGTOSHRINKVEYFURTHERSHEFELTALITTLENEMMOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -166244,
+          "assignment_index": 14575,
+          "key": "XHOAGBPEVOPXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDEWSHEWAITEDFORAFEWMINUTESBOXEEIFSHEWASGOINGTOSHRINKINDFURTHERSHEFELTALITTLENEZVTUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -166333,
+          "assignment_index": 10524,
+          "key": "XHOAGBPEPOUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEJERSHEWAITEDFORAFEWMINUTESHOSEEIFSHEWASGOINGTOSHRINKONYFURTHERSHEFELTALITTLENEFVOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -166343,
+          "assignment_index": 14485,
+          "key": "XHOAGBPEVLDXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDHISHEWAITEDFORAFEWMINUTESBRJEEIFSHEWASGOINGTOSHRINKIQPFURTHERSHEFELTALITTLENEZYFUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -166534,
+          "assignment_index": 14305,
+          "key": "XHOAGBPEVEFXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDOGSHEWAITEDFORAFEWMINUTESBYHEEIFSHEWASGOINGTOSHRINKIXNFURTHERSHEFELTALITTLENEZFDUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -166557,
+          "assignment_index": 2161,
+          "key": "XHOAGBPEDFDXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVNISHEWAITEDFORAFEWMINUTESTXJEEIFSHEWASGOINGTOSHRINKAWPFURTHERSHEFELTALITTLENEREFUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -166679,
+          "assignment_index": 644,
+          "key": "XHOAGBPEAYUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEYURSHEWAITEDFORAFEWMINUTESWESEEIFSHEWASGOINGTOSHRINKDDYFURTHERSHEFELTALITTLENEULOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -166746,
+          "assignment_index": 2474,
+          "key": "XHOAGBPEDREXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVBHSHEWAITEDFORAFEWMINUTESTLIEEIFSHEWASGOINGTOSHRINKAKOFURTHERSHEFELTALITTLENERSEUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -166785,
+          "assignment_index": 2620,
+          "key": "XHOAGBPEDWUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVWRSHEWAITEDFORAFEWMINUTESTGSEEIFSHEWASGOINGTOSHRINKAFYFURTHERSHEFELTALITTLENERNOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -166888,
+          "assignment_index": 2565,
+          "key": "XHOAGBPEDURXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVYUSHEWAITEDFORAFEWMINUTESTIVEEIFSHEWASGOINGTOSHRINKAHBFURTHERSHEFELTALITTLENERPRUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -166910,
+          "assignment_index": 11564,
+          "key": "XHOAGBPERCUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEHQRSHEWAITEDFORAFEWMINUTESFASEEIFSHEWASGOINGTOSHRINKMZYFURTHERSHEFELTALITTLENEDHOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -166953,
+          "assignment_index": 14008,
+          "key": "XHOAGBPEUSUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEEARSHEWAITEDFORAFEWMINUTESCKSEEIFSHEWASGOINGTOSHRINKJJYFURTHERSHEFELTALITTLENEAROUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167038,
+          "assignment_index": 11876,
+          "key": "XHOAGBPEROUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEHERSHEWAITEDFORAFEWMINUTESFOSEEIFSHEWASGOINGTOSHRINKMNYFURTHERSHEFELTALITTLENEDVOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167182,
+          "assignment_index": 14315,
+          "key": "XHOAGBPEVEPXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDOWSHEWAITEDFORAFEWMINUTESBYXEEIFSHEWASGOINGTOSHRINKIXDFURTHERSHEFELTALITTLENEZFTUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167224,
+          "assignment_index": 5115,
+          "key": "XHOAGBPEHOTXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWERESSHEWAITEDFORAFEWMINUTESPOTEEIFSHEWASGOINGTOSHRINKWNZFURTHERSHEFELTALITTLENENVPUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167357,
+          "assignment_index": 16868,
+          "key": "XHOAGBPEYYUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEAURSHEWAITEDFORAFEWMINUTESYESEEIFSHEWASGOINGTOSHRINKFDYFURTHERSHEFELTALITTLENEWLOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167359,
+          "assignment_index": 2577,
+          "key": "XHOAGBPEDVDXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVXISHEWAITEDFORAFEWMINUTESTHJEEIFSHEWASGOINGTOSHRINKAGPFURTHERSHEFELTALITTLENEROFUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167374,
+          "assignment_index": 9770,
+          "key": "XHOAGBPEOLUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEKHRSHEWAITEDFORAFEWMINUTESIRSEEIFSHEWASGOINGTOSHRINKPQYFURTHERSHEFELTALITTLENEGYOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167419,
+          "assignment_index": 12240,
+          "key": "XHOAGBPESCUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEGQRSHEWAITEDFORAFEWMINUTESEASEEIFSHEWASGOINGTOSHRINKLZYFURTHERSHEFELTALITTLENECHOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167453,
+          "assignment_index": 2288,
+          "key": "XHOAGBPEDKAXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVILSHEWAITEDFORAFEWMINUTESTSMEEIFSHEWASGOINGTOSHRINKARSFURTHERSHEFELTALITTLENERZIUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167472,
+          "assignment_index": 2490,
+          "key": "XHOAGBPEDRUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVBRSHEWAITEDFORAFEWMINUTESTLSEEIFSHEWASGOINGTOSHRINKAKYFURTHERSHEFELTALITTLENERSOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167486,
+          "assignment_index": 2386,
+          "key": "XHOAGBPEDNUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVFRSHEWAITEDFORAFEWMINUTESTPSEEIFSHEWASGOINGTOSHRINKAOYFURTHERSHEFELTALITTLENERWOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167495,
+          "assignment_index": 2464,
+          "key": "XHOAGBPEDQUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVCRSHEWAITEDFORAFEWMINUTESTMSEEIFSHEWASGOINGTOSHRINKALYFURTHERSHEFELTALITTLENERTOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167501,
+          "assignment_index": 14372,
+          "key": "XHOAGBPEVGUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDMRSHEWAITEDFORAFEWMINUTESBWSEEIFSHEWASGOINGTOSHRINKIVYFURTHERSHEFELTALITTLENEZDOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167646,
+          "assignment_index": 14572,
+          "key": "XHOAGBPEVOMXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDEZSHEWAITEDFORAFEWMINUTESBOAEEIFSHEWASGOINGTOSHRINKINGFURTHERSHEFELTALITTLENEZVWUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167665,
+          "assignment_index": 11798,
+          "key": "XHOAGBPERLUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEHHRSHEWAITEDFORAFEWMINUTESFRSEEIFSHEWASGOINGTOSHRINKMQYFURTHERSHEFELTALITTLENEDYOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167681,
+          "assignment_index": 14580,
+          "key": "XHOAGBPEVOUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDERSHEWAITEDFORAFEWMINUTESBOSEEIFSHEWASGOINGTOSHRINKINYFURTHERSHEFELTALITTLENEZVOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167703,
+          "assignment_index": 2417,
+          "key": "XHOAGBPEDOZXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVEMSHEWAITEDFORAFEWMINUTESTONEEIFSHEWASGOINGTOSHRINKANTFURTHERSHEFELTALITTLENERVJUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167730,
+          "assignment_index": 8080,
+          "key": "XHOAGBPELYUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWENURSHEWAITEDFORAFEWMINUTESLESEEIFSHEWASGOINGTOSHRINKSDYFURTHERSHEFELTALITTLENEJLOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167791,
+          "assignment_index": 9952,
+          "key": "XHOAGBPEOSUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEKARSHEWAITEDFORAFEWMINUTESIKSEEIFSHEWASGOINGTOSHRINKPJYFURTHERSHEFELTALITTLENEGROUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167843,
+          "assignment_index": 2173,
+          "key": "XHOAGBPEDFPXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVNWSHEWAITEDFORAFEWMINUTESTXXEEIFSHEWASGOINGTOSHRINKAWDFURTHERSHEFELTALITTLENERETUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167877,
+          "assignment_index": 2652,
+          "key": "XHOAGBPEDYAXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVULSHEWAITEDFORAFEWMINUTESTEMEEIFSHEWASGOINGTOSHRINKADSFURTHERSHEFELTALITTLENERLIUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167890,
+          "assignment_index": 2603,
+          "key": "XHOAGBPEDWDXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVWISHEWAITEDFORAFEWMINUTESTGJEEIFSHEWASGOINGTOSHRINKAFPFURTHERSHEFELTALITTLENERNFUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -167991,
+          "assignment_index": 4024,
+          "key": "XHOAGBPEFYUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWETURSHEWAITEDFORAFEWMINUTESRESEEIFSHEWASGOINGTOSHRINKYDYFURTHERSHEFELTALITTLENEPLOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168007,
+          "assignment_index": 14771,
+          "key": "XHOAGBPEVWDXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDWISHEWAITEDFORAFEWMINUTESBGJEEIFSHEWASGOINGTOSHRINKIFPFURTHERSHEFELTALITTLENEZNFUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168102,
+          "assignment_index": 748,
+          "key": "XHOAGBPEBCUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEXQRSHEWAITEDFORAFEWMINUTESVASEEIFSHEWASGOINGTOSHRINKCZYFURTHERSHEFELTALITTLENETHOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168105,
+          "assignment_index": 4827,
+          "key": "XHOAGBPEHDRXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWERPUSHEWAITEDFORAFEWMINUTESPZVEEIFSHEWASGOINGTOSHRINKWYBFURTHERSHEFELTALITTLENENGRUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168111,
+          "assignment_index": 14317,
+          "key": "XHOAGBPEVERXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDOUSHEWAITEDFORAFEWMINUTESBYVEEIFSHEWASGOINGTOSHRINKIXBFURTHERSHEFELTALITTLENEZFRUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168114,
+          "assignment_index": 2395,
+          "key": "XHOAGBPEDODXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVEISHEWAITEDFORAFEWMINUTESTOJEEIFSHEWASGOINGTOSHRINKANPFURTHERSHEFELTALITTLENERVFUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168180,
+          "assignment_index": 2438,
+          "key": "XHOAGBPEDPUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVDRSHEWAITEDFORAFEWMINUTESTNSEEIFSHEWASGOINGTOSHRINKAMYFURTHERSHEFELTALITTLENERUOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168214,
+          "assignment_index": 3764,
+          "key": "XHOAGBPEFOUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWETERSHEWAITEDFORAFEWMINUTESROSEEIFSHEWASGOINGTOSHRINKYNYFURTHERSHEFELTALITTLENEPVOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168262,
+          "assignment_index": 2110,
+          "key": "XHOAGBPEDDEXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVPHSHEWAITEDFORAFEWMINUTESTZIEEIFSHEWASGOINGTOSHRINKAYOFURTHERSHEFELTALITTLENERGEUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168276,
+          "assignment_index": 10108,
+          "key": "XHOAGBPEOYUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEKURSHEWAITEDFORAFEWMINUTESIESEEIFSHEWASGOINGTOSHRINKPDYFURTHERSHEFELTALITTLENEGLOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168331,
+          "assignment_index": 2409,
+          "key": "XHOAGBPEDORXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVEUSHEWAITEDFORAFEWMINUTESTOVEEIFSHEWASGOINGTOSHRINKANBFURTHERSHEFELTALITTLENERVRUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168380,
+          "assignment_index": 14333,
+          "key": "XHOAGBPEVFHXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDNESHEWAITEDFORAFEWMINUTESBXFEEIFSHEWASGOINGTOSHRINKIWLFURTHERSHEFELTALITTLENEZEBUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168433,
+          "assignment_index": 15490,
+          "key": "XHOAGBPEWXUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWECVRSHEWAITEDFORAFEWMINUTESAFSEEIFSHEWASGOINGTOSHRINKHEYFURTHERSHEFELTALITTLENEYMOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168434,
+          "assignment_index": 14996,
+          "key": "XHOAGBPEWEUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWECORSHEWAITEDFORAFEWMINUTESAYSEEIFSHEWASGOINGTOSHRINKHXYFURTHERSHEFELTALITTLENEYFOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168511,
+          "assignment_index": 2178,
+          "key": "XHOAGBPEDFUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVNRSHEWAITEDFORAFEWMINUTESTXSEEIFSHEWASGOINGTOSHRINKAWYFURTHERSHEFELTALITTLENEREOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168531,
+          "assignment_index": 2149,
+          "key": "XHOAGBPEDERXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVOUSHEWAITEDFORAFEWMINUTESTYVEEIFSHEWASGOINGTOSHRINKAXBFURTHERSHEFELTALITTLENERFRUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168549,
+          "assignment_index": 8756,
+          "key": "XHOAGBPEMYUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEMURSHEWAITEDFORAFEWMINUTESKESEEIFSHEWASGOINGTOSHRINKRDYFURTHERSHEFELTALITTLENEILOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168553,
+          "assignment_index": 2308,
+          "key": "XHOAGBPEDKUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVIRSHEWAITEDFORAFEWMINUTESTSSEEIFSHEWASGOINGTOSHRINKARYFURTHERSHEFELTALITTLENERZOUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168559,
+          "assignment_index": 5713,
+          "key": "XHOAGBPEILTXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEQHSSHEWAITEDFORAFEWMINUTESORTEEIFSHEWASGOINGTOSHRINKVQZFURTHERSHEFELTALITTLENEMYPUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168559,
+          "assignment_index": 14839,
+          "key": "XHOAGBPEVYTXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDUSSHEWAITEDFORAFEWMINUTESBETEEIFSHEWASGOINGTOSHRINKIDZFURTHERSHEFELTALITTLENEZLPUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168608,
+          "assignment_index": 5220,
+          "key": "XHOAGBPEHSUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWERARSHEWAITEDFORAFEWMINUTESPKSEEIFSHEWASGOINGTOSHRINKWJYFURTHERSHEFELTALITTLENENROUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168624,
+          "assignment_index": 6007,
+          "key": "XHOAGBPEIXBXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEQVKSHEWAITEDFORAFEWMINUTESOFLEEIFSHEWASGOINGTOSHRINKVERFURTHERSHEFELTALITTLENEMMHUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168667,
+          "assignment_index": 2097,
+          "key": "XHOAGBPEDCRXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVQUSHEWAITEDFORAFEWMINUTESTAVEEIFSHEWASGOINGTOSHRINKAZBFURTHERSHEFELTALITTLENERHRUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168695,
+          "assignment_index": 2080,
+          "key": "XHOAGBPEDCAXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVQLSHEWAITEDFORAFEWMINUTESTAMEEIFSHEWASGOINGTOSHRINKAZSFURTHERSHEFELTALITTLENERHIUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168704,
+          "assignment_index": 14684,
+          "key": "XHOAGBPEVSUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDARSHEWAITEDFORAFEWMINUTESBKSEEIFSHEWASGOINGTOSHRINKIJYFURTHERSHEFELTALITTLENEZROUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168727,
+          "assignment_index": 8600,
+          "key": "XHOAGBPEMSUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEMARSHEWAITEDFORAFEWMINUTESKKSEEIFSHEWASGOINGTOSHRINKRJYFURTHERSHEFELTALITTLENEIROUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168733,
+          "assignment_index": 2591,
+          "key": "XHOAGBPEDVRXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVXUSHEWAITEDFORAFEWMINUTESTHVEEIFSHEWASGOINGTOSHRINKAGBFURTHERSHEFELTALITTLENERORUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168740,
+          "assignment_index": 2227,
+          "key": "XHOAGBPEDHRXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVLUSHEWAITEDFORAFEWMINUTESTVVEEIFSHEWASGOINGTOSHRINKAUBFURTHERSHEFELTALITTLENERCRUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168850,
+          "assignment_index": 14825,
+          "key": "XHOAGBPEVYFXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEDUGSHEWAITEDFORAFEWMINUTESBEHEEIFSHEWASGOINGTOSHRINKIDNFURTHERSHEFELTALITTLENEZLDUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168919,
+          "assignment_index": 2406,
+          "key": "XHOAGBPEDOOXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVEXSHEWAITEDFORAFEWMINUTESTOYEEIFSHEWASGOINGTOSHRINKANEFURTHERSHEFELTALITTLENERVUUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168939,
+          "assignment_index": 12656,
+          "key": "XHOAGBPESSUXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEGARSHEWAITEDFORAFEWMINUTESEKSEEIFSHEWASGOINGTOSHRINKLJYFURTHERSHEFELTALITTLENECROUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        },
+        {
+          "parent": 5464,
+          "score": -168976,
+          "assignment_index": 2588,
+          "key": "XHOAGBPEDVOXPKEIOHGHIVYABT",
+          "reading": "IRSTHOWEVXXSHEWAITEDFORAFEWMINUTESTHYEEIFSHEWASGOINGTOSHRINKAGEFURTHERSHEFELTALITTLENEROUUSABOUTT",
+          "order_index": 10292,
+          "convention": 0
+        }
+      ],
+      "fit_outcome_sha256": "eed7e3926439834537aaacb459d6f848a336865c301d18da14ecf73e36dc4bf2",
+      "parent_winners_sha256": "2af7059c34465b5b1cf34a516f4569771e03120d3a0e92ce96df77be5579ef5c",
+      "fit_seconds": 3.993794646999959,
+      "native_seconds": 15.676894603000619,
+      "seconds": 34.56262127500122
+    },
+    {
+      "trial": 1,
+      "sample": "edgeworth-parents@43337",
+      "seed": 51014,
+      "truth": "SEJEMRANDOWNIMMEDIATELYFORTHEPARCELSANDDIDWHATHEWASASKEDTODOSOQUICKLYANDWITHSOMUCHGOODWILLTHATTHE",
+      "ciphertext": "PXTLFYGIZSSPTPWPLQLKBTEGROONXVSKRPSDLHTYDOABMDYZQVTMSUSERPJPIBTHERPRUPFISHNZDLSNVQLQOOZIOIMGWEBDG",
+      "cribs": [
+        [
+          22,
+          "L"
+        ],
+        [
+          23,
+          "Y"
+        ],
+        [
+          24,
+          "F"
+        ],
+        [
+          25,
+          "O"
+        ],
+        [
+          26,
+          "R"
+        ],
+        [
+          27,
+          "T"
+        ],
+        [
+          28,
+          "H"
+        ],
+        [
+          29,
+          "E"
+        ],
+        [
+          30,
+          "P"
+        ],
+        [
+          31,
+          "A"
+        ],
+        [
+          32,
+          "R"
+        ],
+        [
+          33,
+          "C"
+        ],
+        [
+          34,
+          "E"
+        ],
+        [
+          64,
+          "U"
+        ],
+        [
+          65,
+          "I"
+        ],
+        [
+          66,
+          "C"
+        ],
+        [
+          67,
+          "K"
+        ],
+        [
+          68,
+          "L"
+        ],
+        [
+          69,
+          "Y"
+        ],
+        [
+          70,
+          "A"
+        ],
+        [
+          71,
+          "N"
+        ],
+        [
+          72,
+          "D"
+        ],
+        [
+          73,
+          "W"
+        ],
+        [
+          74,
+          "I"
+        ]
+      ],
+      "planted_order": [
+        0,
+        3,
+        2,
+        5,
+        1,
+        6,
+        4,
+        7
+      ],
+      "planted_key": [
+        11,
+        16,
+        22,
+        19,
+        11,
+        15,
+        7,
+        21,
+        14,
+        6,
+        19,
+        2,
+        7,
+        18,
+        16,
+        14,
+        13,
+        21,
+        1,
+        10,
+        10,
+        19,
+        9,
+        0,
+        7,
+        3
+      ],
+      "planted_convention": 1,
+      "settings": 322560,
+      "fitting_parents": 12240,
+      "completions": 215130240,
+      "truth_score": -138470,
+      "exact": true,
+      "hidden_correct": 73,
+      "parents_whose_best_outscores_truth": 0,
+      "true_parent_best": {
+        "parent": 580,
+        "score": -138470,
+        "assignment_index": 9639,
+        "key": "LQWTLPHVOGTCHSQONVBKKTJAHD",
+        "reading": "SEJEMRANDOWNIMMEDIATELYFORTHEPARCELSANDDIDWHATHEWASASKEDTODOSOQUICKLYANDWITHSOMUCHGOODWILLTHATTHE"
+      },
+      "top100": [
+        {
+          "parent": 580,
+          "score": -138470,
+          "assignment_index": 9639,
+          "key": "LQWTLPHVOGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDOWNIMMEDIATELYFORTHEPARCELSANDDIDWHATHEWASASKEDTODOSOQUICKLYANDWITHSOMUCHGOODWILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -150304,
+          "assignment_index": 9951,
+          "key": "LQWTLPHVOSTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDAWNIMMEDIATELYFORTHEPARCELEANDDIDWHATHEWASASKEDTODOSAQUICKLYANDWITHSOMUCHGOODWULLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -153145,
+          "assignment_index": 2203,
+          "key": "LQWTLPHVDGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANSOWNIMMEDIATELYFORTHEPARCEASANDDIDWHATHEWASASKEDTODOHOQUICKLYANDWITHSOMUCHGOODLILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -153592,
+          "assignment_index": 7611,
+          "key": "LQWTLPHVLGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANAOWNIMMEDIATELYFORTHEPARCEISANDDIDWHATHEWASASKEDTODOPOQUICKLYANDWITHSOMUCHGOODTILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -154159,
+          "assignment_index": 6259,
+          "key": "LQWTLPHVJGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANYOWNIMMEDIATELYFORTHEPARCEGSANDDIDWHATHEWASASKEDTODONOQUICKLYANDWITHSOMUCHGOODRILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -154550,
+          "assignment_index": 2879,
+          "key": "LQWTLPHVEGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANTOWNIMMEDIATELYFORTHEPARCEBSANDDIDWHATHEWASASKEDTODOIOQUICKLYANDWITHSOMUCHGOODMILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -154926,
+          "assignment_index": 9535,
+          "key": "LQWTLPHVOCTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDKWNIMMEDIATELYFORTHEPARCELOANDDIDWHATHEWASASKEDTODOSKQUICKLYANDWITHSOMUCHGOODWELLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -155163,
+          "assignment_index": 14371,
+          "key": "LQWTLPHVVGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANKOWNIMMEDIATELYFORTHEPARCESSANDDIDWHATHEWASASKEDTODOZOQUICKLYANDWITHSOMUCHGOODDILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -155654,
+          "assignment_index": 3191,
+          "key": "LQWTLPHVESTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANTAWNIMMEDIATELYFORTHEPARCEBEANDDIDWHATHEWASASKEDTODOIAQUICKLYANDWITHSOMUCHGOODMULLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -155963,
+          "assignment_index": 2853,
+          "key": "LQWTLPHVEFTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANTNWNIMMEDIATELYFORTHEPARCEBRANDDIDWHATHEWASASKEDTODOINQUICKLYANDWITHSOMUCHGOODMHLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -156526,
+          "assignment_index": 14683,
+          "key": "LQWTLPHVVSTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANKAWNIMMEDIATELYFORTHEPARCESEANDDIDWHATHEWASASKEDTODOZAQUICKLYANDWITHSOMUCHGOODDULLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -156608,
+          "assignment_index": 12343,
+          "key": "LQWTLPHVSGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANHOWNIMMEDIATELYFORTHEPARCEPSANDDIDWHATHEWASASKEDTODOWOQUICKLYANDWITHSOMUCHGOODAILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -156681,
+          "assignment_index": 10107,
+          "key": "LQWTLPHVOYTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDGWNIMMEDIATELYFORTHEPARCELKANDDIDWHATHEWASASKEDTODOSGQUICKLYANDWITHSOMUCHGOODWALLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -157543,
+          "assignment_index": 10133,
+          "key": "LQWTLPHVOZTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDHWNIMMEDIATELYFORTHEPARCELLANDDIDWHATHEWASASKEDTODOSHQUICKLYANDWITHSOMUCHGOODWBLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -158125,
+          "assignment_index": 17387,
+          "key": "LQWTLPHVZSTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANOAWNIMMEDIATELYFORTHEPARCEWEANDDIDWHATHEWASASKEDTODODAQUICKLYANDWITHSOMUCHGOODHULLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -159010,
+          "assignment_index": 2515,
+          "key": "LQWTLPHVDSTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANSAWNIMMEDIATELYFORTHEPARCEAEANDDIDWHATHEWASASKEDTODOHAQUICKLYANDWITHSOMUCHGOODLULLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -159292,
+          "assignment_index": 14839,
+          "key": "LQWTLPHVVYTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANKGWNIMMEDIATELYFORTHEPARCESKANDDIDWHATHEWASASKEDTODOZGQUICKLYANDWITHSOMUCHGOODDALLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -159575,
+          "assignment_index": 13019,
+          "key": "LQWTLPHVTGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANIOWNIMMEDIATELYFORTHEPARCEQSANDDIDWHATHEWASASKEDTODOXOQUICKLYANDWITHSOMUCHGOODBILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -159932,
+          "assignment_index": 13695,
+          "key": "LQWTLPHVUGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANJOWNIMMEDIATELYFORTHEPARCERSANDDIDWHATHEWASASKEDTODOYOQUICKLYANDWITHSOMUCHGOODCILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -159968,
+          "assignment_index": 9795,
+          "key": "LQWTLPHVOMTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDUWNIMMEDIATELYFORTHEPARCELYANDDIDWHATHEWASASKEDTODOSUQUICKLYANDWITHSOMUCHGOODWOLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -160176,
+          "assignment_index": 1163,
+          "key": "LQWTLPHVBSTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANQAWNIMMEDIATELYFORTHEPARCEYEANDDIDWHATHEWASASKEDTODOFAQUICKLYANDWITHSOMUCHGOODJULLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -160307,
+          "assignment_index": 10991,
+          "key": "LQWTLPHVQGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANFOWNIMMEDIATELYFORTHEPARCENSANDDIDWHATHEWASASKEDTODOUOQUICKLYANDWITHSOMUCHGOODYILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -160419,
+          "assignment_index": 10137,
+          "key": "LQWTLPHVOZXCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDHANIMMEDIATELYFORTHEPARCELLENDDIDWHATHEWASASKEDTODOSHUUICKLYANDWITHSOMUCHGOODWBPLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -160421,
+          "assignment_index": 17075,
+          "key": "LQWTLPHVZGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANOOWNIMMEDIATELYFORTHEPARCEWSANDDIDWHATHEWASASKEDTODODOQUICKLYANDWITHSOMUCHGOODHILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -160534,
+          "assignment_index": 10029,
+          "key": "LQWTLPHVOVTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDDWNIMMEDIATELYFORTHEPARCELHANDDIDWHATHEWASASKEDTODOSDQUICKLYANDWITHSOMUCHGOODWXLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -160673,
+          "assignment_index": 7247,
+          "key": "LQWTLPHVKSTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANZAWNIMMEDIATELYFORTHEPARCEHEANDDIDWHATHEWASASKEDTODOOAQUICKLYANDWITHSOMUCHGOODSULLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -160703,
+          "assignment_index": 4023,
+          "key": "LQWTLPHVFYTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANUGWNIMMEDIATELYFORTHEPARCECKANDDIDWHATHEWASASKEDTODOJGQUICKLYANDWITHSOMUCHGOODNALLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -160816,
+          "assignment_index": 16399,
+          "key": "LQWTLPHVYGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANNOWNIMMEDIATELYFORTHEPARCEVSANDDIDWHATHEWASASKEDTODOCOQUICKLYANDWITHSOMUCHGOODGILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -161070,
+          "assignment_index": 9769,
+          "key": "LQWTLPHVOLTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDTWNIMMEDIATELYFORTHEPARCELXANDDIDWHATHEWASASKEDTODOSTQUICKLYANDWITHSOMUCHGOODWNLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -161331,
+          "assignment_index": 9483,
+          "key": "LQWTLPHVOATCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDIWNIMMEDIATELYFORTHEPARCELMANDDIDWHATHEWASASKEDTODOSIQUICKLYANDWITHSOMUCHGOODWCLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -161332,
+          "assignment_index": 8963,
+          "key": "LQWTLPHVNGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANCOWNIMMEDIATELYFORTHEPARCEKSANDDIDWHATHEWASASKEDTODOROQUICKLYANDWITHSOMUCHGOODVILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -161384,
+          "assignment_index": 15723,
+          "key": "LQWTLPHVXGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANMOWNIMMEDIATELYFORTHEPARCEUSANDDIDWHATHEWASASKEDTODOBOQUICKLYANDWITHSOMUCHGOODFILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -161458,
+          "assignment_index": 8079,
+          "key": "LQWTLPHVLYTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANAGWNIMMEDIATELYFORTHEPARCEIKANDDIDWHATHEWASASKEDTODOPGQUICKLYANDWITHSOMUCHGOODTALLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -161471,
+          "assignment_index": 6727,
+          "key": "LQWTLPHVJYTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANYGWNIMMEDIATELYFORTHEPARCEGKANDDIDWHATHEWASASKEDTODONGQUICKLYANDWITHSOMUCHGOODRALLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -161507,
+          "assignment_index": 2671,
+          "key": "LQWTLPHVDYTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANSGWNIMMEDIATELYFORTHEPARCEAKANDDIDWHATHEWASASKEDTODOHGQUICKLYANDWITHSOMUCHGOODLALLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -161628,
+          "assignment_index": 10315,
+          "key": "LQWTLPHVPGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANEOWNIMMEDIATELYFORTHEPARCEMSANDDIDWHATHEWASASKEDTODOTOQUICKLYANDWITHSOMUCHGOODXILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -161788,
+          "assignment_index": 6935,
+          "key": "LQWTLPHVKGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANZOWNIMMEDIATELYFORTHEPARCEHSANDDIDWHATHEWASASKEDTODOOOQUICKLYANDWITHSOMUCHGOODSILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -161880,
+          "assignment_index": 13331,
+          "key": "LQWTLPHVTSTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANIAWNIMMEDIATELYFORTHEPARCEQEANDDIDWHATHEWASASKEDTODOXAQUICKLYANDWITHSOMUCHGOODBULLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -161974,
+          "assignment_index": 14267,
+          "key": "LQWTLPHVVCTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANKKWNIMMEDIATELYFORTHEPARCESOANDDIDWHATHEWASASKEDTODOZKQUICKLYANDWITHSOMUCHGOODDELLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -161990,
+          "assignment_index": 14475,
+          "key": "LQWTLPHVVKTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANKSWNIMMEDIATELYFORTHEPARCESWANDDIDWHATHEWASASKEDTODOZSQUICKLYANDWITHSOMUCHGOODDMLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -162045,
+          "assignment_index": 15047,
+          "key": "LQWTLPHVWGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANLOWNIMMEDIATELYFORTHEPARCETSANDDIDWHATHEWASASKEDTODOAOQUICKLYANDWITHSOMUCHGOODEILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -162070,
+          "assignment_index": 6571,
+          "key": "LQWTLPHVJSTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANYAWNIMMEDIATELYFORTHEPARCEGEANDDIDWHATHEWASASKEDTODONAQUICKLYANDWITHSOMUCHGOODRULLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -162235,
+          "assignment_index": 14397,
+          "key": "LQWTLPHVVHTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANKPWNIMMEDIATELYFORTHEPARCESTANDDIDWHATHEWASASKEDTODOZPQUICKLYANDWITHSOMUCHGOODDJLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -162387,
+          "assignment_index": 3347,
+          "key": "LQWTLPHVEYTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANTGWNIMMEDIATELYFORTHEPARCEBKANDDIDWHATHEWASASKEDTODOIGQUICKLYANDWITHSOMUCHGOODMALLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -162516,
+          "assignment_index": 9977,
+          "key": "LQWTLPHVOTTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDBWNIMMEDIATELYFORTHEPARCELFANDDIDWHATHEWASASKEDTODOSBQUICKLYANDWITHSOMUCHGOODWVLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -162563,
+          "assignment_index": 17543,
+          "key": "LQWTLPHVZYTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANOGWNIMMEDIATELYFORTHEPARCEWKANDDIDWHATHEWASASKEDTODODGQUICKLYANDWITHSOMUCHGOODHALLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -162719,
+          "assignment_index": 14163,
+          "key": "LQWTLPHVUYTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANJGWNIMMEDIATELYFORTHEPARCERKANDDIDWHATHEWASASKEDTODOYGQUICKLYANDWITHSOMUCHGOODCALLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -162876,
+          "assignment_index": 851,
+          "key": "LQWTLPHVBGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANQOWNIMMEDIATELYFORTHEPARCEYSANDDIDWHATHEWASASKEDTODOFOQUICKLYANDWITHSOMUCHGOODJILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -162967,
+          "assignment_index": 4231,
+          "key": "LQWTLPHVGGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANVOWNIMMEDIATELYFORTHEPARCEDSANDDIDWHATHEWASASKEDTODOKOQUICKLYANDWITHSOMUCHGOODOILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -162976,
+          "assignment_index": 9743,
+          "key": "LQWTLPHVOKTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDSWNIMMEDIATELYFORTHEPARCELWANDDIDWHATHEWASASKEDTODOSSQUICKLYANDWITHSOMUCHGOODWMLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -163101,
+          "assignment_index": 7507,
+          "key": "LQWTLPHVLCTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANAKWNIMMEDIATELYFORTHEPARCEIOANDDIDWHATHEWASASKEDTODOPKQUICKLYANDWITHSOMUCHGOODTELLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -163148,
+          "assignment_index": 14215,
+          "key": "LQWTLPHVVATCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANKIWNIMMEDIATELYFORTHEPARCESMANDDIDWHATHEWASASKEDTODOZIQUICKLYANDWITHSOMUCHGOODDCLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -163314,
+          "assignment_index": 12759,
+          "key": "LQWTLPHVSWTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANHEWNIMMEDIATELYFORTHEPARCEPIANDDIDWHATHEWASASKEDTODOWEQUICKLYANDWITHSOMUCHGOODAYLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -163399,
+          "assignment_index": 6155,
+          "key": "LQWTLPHVJCTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANYKWNIMMEDIATELYFORTHEPARCEGOANDDIDWHATHEWASASKEDTODONKQUICKLYANDWITHSOMUCHGOODRELLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -163442,
+          "assignment_index": 10115,
+          "key": "LQWTLPHVOZBCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDHENIMMEDIATELYFORTHEPARCELLINDDIDWHATHEWASASKEDTODOSHYUICKLYANDWITHSOMUCHGOODWBTLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -163486,
+          "assignment_index": 12317,
+          "key": "LQWTLPHVSFTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANHNWNIMMEDIATELYFORTHEPARCEPRANDDIDWHATHEWASASKEDTODOWNQUICKLYANDWITHSOMUCHGOODAHLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -163530,
+          "assignment_index": 14761,
+          "key": "LQWTLPHVVVTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANKDWNIMMEDIATELYFORTHEPARCESHANDDIDWHATHEWASASKEDTODOZDQUICKLYANDWITHSOMUCHGOODDXLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -163587,
+          "assignment_index": 9788,
+          "key": "LQWTLPHVOMMCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDUPNIMMEDIATELYFORTHEPARCELYTNDDIDWHATHEWASASKEDTODOSUJUICKLYANDWITHSOMUCHGOODWOELTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -163600,
+          "assignment_index": 15515,
+          "key": "LQWTLPHVWYTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANLGWNIMMEDIATELYFORTHEPARCETKANDDIDWHATHEWASASKEDTODOAGQUICKLYANDWITHSOMUCHGOODEALLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -163634,
+          "assignment_index": 2229,
+          "key": "LQWTLPHVDHTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANSPWNIMMEDIATELYFORTHEPARCEATANDDIDWHATHEWASASKEDTODOHPQUICKLYANDWITHSOMUCHGOODLJLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -163759,
+          "assignment_index": 7637,
+          "key": "LQWTLPHVLHTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANAPWNIMMEDIATELYFORTHEPARCEITANDDIDWHATHEWASASKEDTODOPPQUICKLYANDWITHSOMUCHGOODTJLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -163794,
+          "assignment_index": 9665,
+          "key": "LQWTLPHVOHTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDPWNIMMEDIATELYFORTHEPARCELTANDDIDWHATHEWASASKEDTODOSPQUICKLYANDWITHSOMUCHGOODWJLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -163809,
+          "assignment_index": 4907,
+          "key": "LQWTLPHVHGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANWOWNIMMEDIATELYFORTHEPARCEESANDDIDWHATHEWASASKEDTODOLOQUICKLYANDWITHSOMUCHGOODPILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -163819,
+          "assignment_index": 13851,
+          "key": "LQWTLPHVUMTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANJUWNIMMEDIATELYFORTHEPARCERYANDDIDWHATHEWASASKEDTODOYUQUICKLYANDWITHSOMUCHGOODCOLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -163871,
+          "assignment_index": 10131,
+          "key": "LQWTLPHVOZRCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDHUNIMMEDIATELYFORTHEPARCELLYNDDIDWHATHEWASASKEDTODOSHOUICKLYANDWITHSOMUCHGOODWBJLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164013,
+          "assignment_index": 3035,
+          "key": "LQWTLPHVEMTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANTUWNIMMEDIATELYFORTHEPARCEBYANDDIDWHATHEWASASKEDTODOIUQUICKLYANDWITHSOMUCHGOODMOLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164185,
+          "assignment_index": 7923,
+          "key": "LQWTLPHVLSTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANAAWNIMMEDIATELYFORTHEPARCEIEANDDIDWHATHEWASASKEDTODOPAQUICKLYANDWITHSOMUCHGOODTULLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164299,
+          "assignment_index": 7715,
+          "key": "LQWTLPHVLKTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANASWNIMMEDIATELYFORTHEPARCEIWANDDIDWHATHEWASASKEDTODOPSQUICKLYANDWITHSOMUCHGOODTMLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164475,
+          "assignment_index": 14865,
+          "key": "LQWTLPHVVZTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANKHWNIMMEDIATELYFORTHEPARCESLANDDIDWHATHEWASASKEDTODOZHQUICKLYANDWITHSOMUCHGOODDBLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164480,
+          "assignment_index": 15359,
+          "key": "LQWTLPHVWSTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANLAWNIMMEDIATELYFORTHEPARCETEANDDIDWHATHEWASASKEDTODOAAQUICKLYANDWITHSOMUCHGOODEULLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164496,
+          "assignment_index": 13721,
+          "key": "LQWTLPHVUHTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANJPWNIMMEDIATELYFORTHEPARCERTANDDIDWHATHEWASASKEDTODOYPQUICKLYANDWITHSOMUCHGOODCJLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164551,
+          "assignment_index": 1527,
+          "key": "LQWTLPHVCGTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANROWNIMMEDIATELYFORTHEPARCEZSANDDIDWHATHEWASASKEDTODOGOQUICKLYANDWITHSOMUCHGOODKILLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164643,
+          "assignment_index": 9379,
+          "key": "LQWTLPHVNWTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANCEWNIMMEDIATELYFORTHEPARCEKIANDDIDWHATHEWASASKEDTODOREQUICKLYANDWITHSOMUCHGOODVYLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164714,
+          "assignment_index": 9613,
+          "key": "LQWTLPHVOFTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDNWNIMMEDIATELYFORTHEPARCELRANDDIDWHATHEWASASKEDTODOSNQUICKLYANDWITHSOMUCHGOODWHLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164752,
+          "assignment_index": 5557,
+          "key": "LQWTLPHVIFTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANXNWNIMMEDIATELYFORTHEPARCEFRANDDIDWHATHEWASASKEDTODOMNQUICKLYANDWITHSOMUCHGOODQHLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164769,
+          "assignment_index": 2593,
+          "key": "LQWTLPHVDVTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANSDWNIMMEDIATELYFORTHEPARCEAHANDDIDWHATHEWASASKEDTODOHDQUICKLYANDWITHSOMUCHGOODLXLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164776,
+          "assignment_index": 14007,
+          "key": "LQWTLPHVUSTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANJAWNIMMEDIATELYFORTHEPARCEREANDDIDWHATHEWASASKEDTODOYAQUICKLYANDWITHSOMUCHGOODCULLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164781,
+          "assignment_index": 10089,
+          "key": "LQWTLPHVOYBCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDGENIMMEDIATELYFORTHEPARCELKINDDIDWHATHEWASASKEDTODOSGYUICKLYANDWITHSOMUCHGOODWATLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164809,
+          "assignment_index": 3009,
+          "key": "LQWTLPHVELTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANTTWNIMMEDIATELYFORTHEPARCEBXANDDIDWHATHEWASASKEDTODOITQUICKLYANDWITHSOMUCHGOODMNLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164839,
+          "assignment_index": 10055,
+          "key": "LQWTLPHVOWTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDEWNIMMEDIATELYFORTHEPARCELIANDDIDWHATHEWASASKEDTODOSEQUICKLYANDWITHSOMUCHGOODWYLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164875,
+          "assignment_index": 9847,
+          "key": "LQWTLPHVOOTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDWWNIMMEDIATELYFORTHEPARCELAANDDIDWHATHEWASASKEDTODOSWQUICKLYANDWITHSOMUCHGOODWQLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -164877,
+          "assignment_index": 2177,
+          "key": "LQWTLPHVDFTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANSNWNIMMEDIATELYFORTHEPARCEARANDDIDWHATHEWASASKEDTODOHNQUICKLYANDWITHSOMUCHGOODLHLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165043,
+          "assignment_index": 12915,
+          "key": "LQWTLPHVTCTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANIKWNIMMEDIATELYFORTHEPARCEQOANDDIDWHATHEWASASKEDTODOXKQUICKLYANDWITHSOMUCHGOODBELLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165120,
+          "assignment_index": 14527,
+          "key": "LQWTLPHVVMTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANKUWNIMMEDIATELYFORTHEPARCESYANDDIDWHATHEWASASKEDTODOZUQUICKLYANDWITHSOMUCHGOODDOLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165141,
+          "assignment_index": 10627,
+          "key": "LQWTLPHVPSTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANEAWNIMMEDIATELYFORTHEPARCEMEANDDIDWHATHEWASASKEDTODOTAQUICKLYANDWITHSOMUCHGOODXULLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165187,
+          "assignment_index": 3945,
+          "key": "LQWTLPHVFVTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANUDWNIMMEDIATELYFORTHEPARCECHANDDIDWHATHEWASASKEDTODOJDQUICKLYANDWITHSOMUCHGOODNXLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165243,
+          "assignment_index": 7455,
+          "key": "LQWTLPHVLATCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANAIWNIMMEDIATELYFORTHEPARCEIMANDDIDWHATHEWASASKEDTODOPIQUICKLYANDWITHSOMUCHGOODTCLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165261,
+          "assignment_index": 2125,
+          "key": "LQWTLPHVDDTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANSLWNIMMEDIATELYFORTHEPARCEAPANDDIDWHATHEWASASKEDTODOHLQUICKLYANDWITHSOMUCHGOODLFLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165283,
+          "assignment_index": 14345,
+          "key": "LQWTLPHVVFTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANKNWNIMMEDIATELYFORTHEPARCESRANDDIDWHATHEWASASKEDTODOZNQUICKLYANDWITHSOMUCHGOODDHLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165359,
+          "assignment_index": 14631,
+          "key": "LQWTLPHVVQTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANKYWNIMMEDIATELYFORTHEPARCESCANDDIDWHATHEWASASKEDTODOZYQUICKLYANDWITHSOMUCHGOODDSLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165417,
+          "assignment_index": 10887,
+          "key": "LQWTLPHVQCTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANFKWNIMMEDIATELYFORTHEPARCENOANDDIDWHATHEWASASKEDTODOUKQUICKLYANDWITHSOMUCHGOODYELLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165453,
+          "assignment_index": 3529,
+          "key": "LQWTLPHVFFTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANUNWNIMMEDIATELYFORTHEPARCECRANDDIDWHATHEWASASKEDTODOJNQUICKLYANDWITHSOMUCHGOODNHLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165802,
+          "assignment_index": 2437,
+          "key": "LQWTLPHVDPTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANSXWNIMMEDIATELYFORTHEPARCEABANDDIDWHATHEWASASKEDTODOHXQUICKLYANDWITHSOMUCHGOODLRLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165807,
+          "assignment_index": 7481,
+          "key": "LQWTLPHVLBTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANAJWNIMMEDIATELYFORTHEPARCEINANDDIDWHATHEWASASKEDTODOPJQUICKLYANDWITHSOMUCHGOODTDLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165811,
+          "assignment_index": 6389,
+          "key": "LQWTLPHVJLTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANYTWNIMMEDIATELYFORTHEPARCEGXANDDIDWHATHEWASASKEDTODONTQUICKLYANDWITHSOMUCHGOODRNLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165817,
+          "assignment_index": 955,
+          "key": "LQWTLPHVBKTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANQSWNIMMEDIATELYFORTHEPARCEYWANDDIDWHATHEWASASKEDTODOFSQUICKLYANDWITHSOMUCHGOODJMLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165871,
+          "assignment_index": 2233,
+          "key": "LQWTLPHVDHXCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANSPANIMMEDIATELYFORTHEPARCEATENDDIDWHATHEWASASKEDTODOHPUUICKLYANDWITHSOMUCHGOODLJPLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165898,
+          "assignment_index": 2983,
+          "key": "LQWTLPHVEKTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANTSWNIMMEDIATELYFORTHEPARCEBWANDDIDWHATHEWASASKEDTODOISQUICKLYANDWITHSOMUCHGOODMMLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165927,
+          "assignment_index": 9801,
+          "key": "LQWTLPHVOMZCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANDUCNIMMEDIATELYFORTHEPARCELYGNDDIDWHATHEWASASKEDTODOSUWUICKLYANDWITHSOMUCHGOODWORLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        },
+        {
+          "parent": 580,
+          "score": -165944,
+          "assignment_index": 15021,
+          "key": "LQWTLPHVWFTCHSQONVBKKTJAHD",
+          "reading": "SEJEMRANLNWNIMMEDIATELYFORTHEPARCETRANDDIDWHATHEWASASKEDTODOANQUICKLYANDWITHSOMUCHGOODEHLLTHATTHE",
+          "order_index": 1610,
+          "convention": 1
+        }
+      ],
+      "fit_outcome_sha256": "9742acecc0b75347b6f30ae10f343c29b636cc54e9f543786cfb47f1344c6ac0",
+      "parent_winners_sha256": "c98c685c90d61d96aa5cf7ba1b7143e2ecf52636e8700c6c47300c8a104a6c30",
+      "fit_seconds": 4.071545441000126,
+      "native_seconds": 14.027284145000522,
+      "seconds": 31.95648634799909
+    },
+    {
+      "trial": 2,
+      "sample": "whitman-leaves@33885",
+      "seed": 51015,
+      "truth": "CESREJECTIONSWITHCONVEXLIPSIMINDTHEMORTHESHOWORRESONANCEOFTHEMICOMEANDIDEPARTTHEBIGDOORSOFTHECOUN",
+      "ciphertext": "QNWVQMABISZNOVYFAPOVTNAOVOKTOOPNZQKIMLDOLRBAWTIAXPKHFCEQUTEAQFNBNOSNMBJQZTIWOLBKOEICRYIEZXCMQOAQG",
+      "cribs": [
+        [
+          22,
+          "E"
+        ],
+        [
+          23,
+          "X"
+        ],
+        [
+          24,
+          "L"
+        ],
+        [
+          25,
+          "I"
+        ],
+        [
+          26,
+          "P"
+        ],
+        [
+          27,
+          "S"
+        ],
+        [
+          28,
+          "I"
+        ],
+        [
+          29,
+          "M"
+        ],
+        [
+          30,
+          "I"
+        ],
+        [
+          31,
+          "N"
+        ],
+        [
+          32,
+          "D"
+        ],
+        [
+          33,
+          "T"
+        ],
+        [
+          34,
+          "H"
+        ],
+        [
+          64,
+          "C"
+        ],
+        [
+          65,
+          "O"
+        ],
+        [
+          66,
+          "M"
+        ],
+        [
+          67,
+          "E"
+        ],
+        [
+          68,
+          "A"
+        ],
+        [
+          69,
+          "N"
+        ],
+        [
+          70,
+          "D"
+        ],
+        [
+          71,
+          "I"
+        ],
+        [
+          72,
+          "D"
+        ],
+        [
+          73,
+          "E"
+        ],
+        [
+          74,
+          "P"
+        ]
+      ],
+      "planted_order": [
+        4,
+        3,
+        5,
+        2,
+        1,
+        6,
+        7,
+        0
+      ],
+      "planted_key": [
+        13,
+        22,
+        18,
+        11,
+        19,
+        17,
+        15,
+        13,
+        18,
+        6,
+        17,
+        14,
+        12,
+        13,
+        3,
+        15,
+        24,
+        5,
+        15,
+        19,
+        13,
+        14,
+        15,
+        13,
+        4,
+        2
+      ],
+      "planted_convention": 2,
+      "settings": 322560,
+      "fitting_parents": 13680,
+      "completions": 240439680,
+      "truth_score": -146992,
+      "exact": true,
+      "hidden_correct": 73,
+      "parents_whose_best_outscores_truth": 0,
+      "true_parent_best": {
+        "parent": 6438,
+        "score": -146992,
+        "assignment_index": 12341,
+        "key": "NWSLTRPNSGROMNDPYFPTNOPNEC",
+        "reading": "CESREJECTIONSWITHCONVEXLIPSIMINDTHEMORTHESHOWORRESONANCEOFTHEMICOMEANDIDEPARTTHEBIGDOORSOFTHECOUN"
+      },
+      "top100": [
+        {
+          "parent": 6438,
+          "score": -146992,
+          "assignment_index": 12341,
+          "key": "NWSLTRPNSGROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTIONSWITHCONVEXLIPSIMINDTHEMORTHESHOWORRESONANCEOFTHEMICOMEANDIDEPARTTHEBIGDOORSOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -159587,
+          "assignment_index": 12523,
+          "key": "NWSLTRPNSNROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTBONSWITHCONVEXLIPSIMINDTHEFORTHESHOWORRESONANCEOFTHEFICOMEANDIDEPARTTHEBIGDOORLOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -159850,
+          "assignment_index": 12185,
+          "key": "NWSLTRPNSAROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTOONSWITHCONVEXLIPSIMINDTHESORTHESHOWORRESONANCEOFTHESICOMEANDIDEPARTTHEBIGDOORYOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -161056,
+          "assignment_index": 12497,
+          "key": "NWSLTRPNSMROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTCONSWITHCONVEXLIPSIMINDTHEGORTHESHOWORRESONANCEOFTHEGICOMEANDIDEPARTTHEBIGDOORMOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -162351,
+          "assignment_index": 12757,
+          "key": "NWSLTRPNSWROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTSONSWITHCONVEXLIPSIMINDTHEWORTHESHOWORRESONANCEOFTHEWICOMEANDIDEPARTTHEBIGDOORCOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -163835,
+          "assignment_index": 12315,
+          "key": "NWSLTRPNSFROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTJONSWITHCONVEXLIPSIMINDTHENORTHESHOWORRESONANCEOFTHENICOMEANDIDEPARTTHEBIGDOORTOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -164168,
+          "assignment_index": 12329,
+          "key": "NWSLTRPNSGFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTIANSWITHCONVEXLIPSIMINDTHEMARTHESHOWORRESONANCEOFTHEMUCOMEANDIDEPARTTHEBIGDOORSAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -164509,
+          "assignment_index": 12659,
+          "key": "NWSLTRPNSSXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTWINSWITHCONVEXLIPSIMINDTHEAIRTHESHOWORRESONANCEOFTHEACCOMEANDIDEPARTTHEBIGDOORGIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -166018,
+          "assignment_index": 12211,
+          "key": "NWSLTRPNSBROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTNONSWITHCONVEXLIPSIMINDTHERORTHESHOWORRESONANCEOFTHERICOMEANDIDEPARTTHEBIGDOORXOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -166933,
+          "assignment_index": 12471,
+          "key": "NWSLTRPNSLROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTDONSWITHCONVEXLIPSIMINDTHEHORTHESHOWORRESONANCEOFTHEHICOMEANDIDEPARTTHEBIGDOORNOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -167196,
+          "assignment_index": 12705,
+          "key": "NWSLTRPNSUROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTUONSWITHCONVEXLIPSIMINDTHEYORTHESHOWORRESONANCEOFTHEYICOMEANDIDEPARTTHEBIGDOOREOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -169245,
+          "assignment_index": 12485,
+          "key": "NWSLTRPNSMFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTCANSWITHCONVEXLIPSIMINDTHEGARTHESHOWORRESONANCEOFTHEGUCOMEANDIDEPARTTHEBIGDOORMAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -169255,
+          "assignment_index": 12783,
+          "key": "NWSLTRPNSXROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTRONSWITHCONVEXLIPSIMINDTHEVORTHESHOWORRESONANCEOFTHEVICOMEANDIDEPARTTHEBIGDOORBOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -169467,
+          "assignment_index": 12191,
+          "key": "NWSLTRPNSAXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTOINSWITHCONVEXLIPSIMINDTHESIRTHESHOWORRESONANCEOFTHESCCOMEANDIDEPARTTHEBIGDOORYIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -169535,
+          "assignment_index": 12442,
+          "key": "NWSLTRPNSKOOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTERNSWITHCONVEXLIPSIMINDTHEIRRTHESHOWORRESONANCEOFTHEILCOMEANDIDEPARTTHEBIGDOORORFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -169644,
+          "assignment_index": 12173,
+          "key": "NWSLTRPNSAFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTOANSWITHCONVEXLIPSIMINDTHESARTHESHOWORRESONANCEOFTHESUCOMEANDIDEPARTTHEBIGDOORYAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -169875,
+          "assignment_index": 12263,
+          "key": "NWSLTRPNSDROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTLONSWITHCONVEXLIPSIMINDTHEPORTHESHOWORRESONANCEOFTHEPICOMEANDIDEPARTTHEBIGDOORVOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -169886,
+          "assignment_index": 12347,
+          "key": "NWSLTRPNSGXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTIINSWITHCONVEXLIPSIMINDTHEMIRTHESHOWORRESONANCEOFTHEMCCOMEANDIDEPARTTHEBIGDOORSIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -170297,
+          "assignment_index": 12767,
+          "key": "NWSLTRPNSXBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTRENSWITHCONVEXLIPSIMINDTHEVERTHESHOWORRESONANCEOFTHEVYCOMEANDIDEPARTTHEBIGDOORBEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -170464,
+          "assignment_index": 12585,
+          "key": "NWSLTRPNSQBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTYENSWITHCONVEXLIPSIMINDTHECERTHESHOWORRESONANCEOFTHECYCOMEANDIDEPARTTHEBIGDOORIEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -170560,
+          "assignment_index": 12731,
+          "key": "NWSLTRPNSVROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTTONSWITHCONVEXLIPSIMINDTHEXORTHESHOWORRESONANCEOFTHEXICOMEANDIDEPARTTHEBIGDOORDOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -170796,
+          "assignment_index": 12549,
+          "key": "NWSLTRPNSOROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTAONSWITHCONVEXLIPSIMINDTHEEORTHESHOWORRESONANCEOFTHEEICOMEANDIDEPARTTHEBIGDOORKOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -171560,
+          "assignment_index": 12367,
+          "key": "NWSLTRPNSHROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTHONSWITHCONVEXLIPSIMINDTHELORTHESHOWORRESONANCEOFTHELICOMEANDIDEPARTTHEBIGDOORROFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -171890,
+          "assignment_index": 12355,
+          "key": "NWSLTRPNSHFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTHANSWITHCONVEXLIPSIMINDTHELARTHESHOWORRESONANCEOFTHELUCOMEANDIDEPARTTHEBIGDOORRAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -172120,
+          "assignment_index": 12835,
+          "key": "NWSLTRPNSZROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTPONSWITHCONVEXLIPSIMINDTHETORTHESHOWORRESONANCEOFTHETICOMEANDIDEPARTTHEBIGDOORZOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -172627,
+          "assignment_index": 12511,
+          "key": "NWSLTRPNSNFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTBANSWITHCONVEXLIPSIMINDTHEFARTHESHOWORRESONANCEOFTHEFUCOMEANDIDEPARTTHEBIGDOORLAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -172706,
+          "assignment_index": 12741,
+          "key": "NWSLTRPNSWBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTSENSWITHCONVEXLIPSIMINDTHEWERTHESHOWORRESONANCEOFTHEWYCOMEANDIDEPARTTHEBIGDOORCEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -172877,
+          "assignment_index": 12325,
+          "key": "NWSLTRPNSGBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTIENSWITHCONVEXLIPSIMINDTHEMERTHESHOWORRESONANCEOFTHEMYCOMEANDIDEPARTTHEBIGDOORSEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -172974,
+          "assignment_index": 12195,
+          "key": "NWSLTRPNSBBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTNENSWITHCONVEXLIPSIMINDTHERERTHESHOWORRESONANCEOFTHERYCOMEANDIDEPARTTHEBIGDOORXEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -173012,
+          "assignment_index": 12693,
+          "key": "NWSLTRPNSUFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTUANSWITHCONVEXLIPSIMINDTHEYARTHESHOWORRESONANCEOFTHEYUCOMEANDIDEPARTTHEBIGDOOREAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -173018,
+          "assignment_index": 12529,
+          "key": "NWSLTRPNSNXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTBINSWITHCONVEXLIPSIMINDTHEFIRTHESHOWORRESONANCEOFTHEFCCOMEANDIDEPARTTHEBIGDOORLIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -173089,
+          "assignment_index": 12595,
+          "key": "NWSLTRPNSQLOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTYUNSWITHCONVEXLIPSIMINDTHECURTHESHOWORRESONANCEOFTHECOCOMEANDIDEPARTTHEBIGDOORIUFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -173148,
+          "assignment_index": 12169,
+          "key": "NWSLTRPNSABOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTOENSWITHCONVEXLIPSIMINDTHESERTHESHOWORRESONANCEOFTHESYCOMEANDIDEPARTTHEBIGDOORYEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -173161,
+          "assignment_index": 12789,
+          "key": "NWSLTRPNSXXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTRINSWITHCONVEXLIPSIMINDTHEVIRTHESHOWORRESONANCEOFTHEVCCOMEANDIDEPARTTHEBIGDOORBIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -173214,
+          "assignment_index": 12627,
+          "key": "NWSLTRPNSRROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTXONSWITHCONVEXLIPSIMINDTHEBORTHESHOWORRESONANCEOFTHEBICOMEANDIDEPARTTHEBIGDOORHOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -173345,
+          "assignment_index": 12575,
+          "key": "NWSLTRPNSPROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTZONSWITHCONVEXLIPSIMINDTHEDORTHESHOWORRESONANCEOFTHEDICOMEANDIDEPARTTHEBIGDOORJOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -173360,
+          "assignment_index": 12771,
+          "key": "NWSLTRPNSXFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTRANSWITHCONVEXLIPSIMINDTHEVARTHESHOWORRESONANCEOFTHEVUCOMEANDIDEPARTTHEBIGDOORBAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -173445,
+          "assignment_index": 12819,
+          "key": "NWSLTRPNSZBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTPENSWITHCONVEXLIPSIMINDTHETERTHESHOWORRESONANCEOFTHETYCOMEANDIDEPARTTHEBIGDOORZEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -173819,
+          "assignment_index": 12507,
+          "key": "NWSLTRPNSNBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTBENSWITHCONVEXLIPSIMINDTHEFERTHESHOWORRESONANCEOFTHEFYCOMEANDIDEPARTTHEBIGDOORLEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -173868,
+          "assignment_index": 12251,
+          "key": "NWSLTRPNSDFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTLANSWITHCONVEXLIPSIMINDTHEPARTHESHOWORRESONANCEOFTHEPUCOMEANDIDEPARTTHEBIGDOORVAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -173974,
+          "assignment_index": 14889,
+          "key": "NWSLTRPNWAROMNDPYFPTNOPNEC",
+          "reading": "CESREJECPOONSWITHCONVEXLIPSIMINDTHASORTHESHOWORRESONANCEOFTHASICOMEANDIDEPARTTHEBIGDOONYOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -174025,
+          "assignment_index": 12459,
+          "key": "NWSLTRPNSLFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTDANSWITHCONVEXLIPSIMINDTHEHARTHESHOWORRESONANCEOFTHEHUCOMEANDIDEPARTTHEBIGDOORNAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -174398,
+          "assignment_index": 15019,
+          "key": "NWSLTRPNWFROMNDPYFPTNOPNEC",
+          "reading": "CESREJECPJONSWITHCONVEXLIPSIMINDTHANORTHESHOWORRESONANCEOFTHANICOMEANDIDEPARTTHEBIGDOONTOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -174619,
+          "assignment_index": 12555,
+          "key": "NWSLTRPNSOXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTAINSWITHCONVEXLIPSIMINDTHEEIRTHESHOWORRESONANCEOFTHEECCOMEANDIDEPARTTHEBIGDOORKIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -174708,
+          "assignment_index": 12373,
+          "key": "NWSLTRPNSHXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTHINSWITHCONVEXLIPSIMINDTHELIRTHESHOWORRESONANCEOFTHELCCOMEANDIDEPARTTHEBIGDOORRIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -174923,
+          "assignment_index": 12351,
+          "key": "NWSLTRPNSHBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTHENSWITHCONVEXLIPSIMINDTHELERTHESHOWORRESONANCEOFTHELYCOMEANDIDEPARTTHEBIGDOORREFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -174954,
+          "assignment_index": 12303,
+          "key": "NWSLTRPNSFFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTJANSWITHCONVEXLIPSIMINDTHENARTHESHOWORRESONANCEOFTHENUCOMEANDIDEPARTTHEBIGDOORTAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -174959,
+          "assignment_index": 12309,
+          "key": "NWSLTRPNSFLOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTJUNSWITHCONVEXLIPSIMINDTHENURTHESHOWORRESONANCEOFTHENOCOMEANDIDEPARTTHEBIGDOORTUFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -175523,
+          "assignment_index": 12601,
+          "key": "NWSLTRPNSQROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTYONSWITHCONVEXLIPSIMINDTHECORTHESHOWORRESONANCEOFTHECICOMEANDIDEPARTTHEBIGDOORIOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -175599,
+          "assignment_index": 12179,
+          "key": "NWSLTRPNSALOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTOUNSWITHCONVEXLIPSIMINDTHESURTHESHOWORRESONANCEOFTHESOCOMEANDIDEPARTTHEBIGDOORYUFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -175794,
+          "assignment_index": 12633,
+          "key": "NWSLTRPNSRXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTXINSWITHCONVEXLIPSIMINDTHEBIRTHESHOWORRESONANCEOFTHEBCCOMEANDIDEPARTTHEBIGDOORHIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -175981,
+          "assignment_index": 12335,
+          "key": "NWSLTRPNSGLOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTIUNSWITHCONVEXLIPSIMINDTHEMURTHESHOWORRESONANCEOFTHEMOCOMEANDIDEPARTTHEBIGDOORSUFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -176062,
+          "assignment_index": 12702,
+          "key": "NWSLTRPNSUOOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTURNSWITHCONVEXLIPSIMINDTHEYRRTHESHOWORRESONANCEOFTHEYLCOMEANDIDEPARTTHEBIGDOORERFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -176239,
+          "assignment_index": 12715,
+          "key": "NWSLTRPNSVBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTTENSWITHCONVEXLIPSIMINDTHEXERTHESHOWORRESONANCEOFTHEXYCOMEANDIDEPARTTHEBIGDOORDEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -176417,
+          "assignment_index": 12189,
+          "key": "NWSLTRPNSAVOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTOKNSWITHCONVEXLIPSIMINDTHESKRTHESHOWORRESONANCEOFTHESECOMEANDIDEPARTTHEBIGDOORYKFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -176459,
+          "assignment_index": 12763,
+          "key": "NWSLTRPNSWXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTSINSWITHCONVEXLIPSIMINDTHEWIRTHESHOWORRESONANCEOFTHEWCCOMEANDIDEPARTTHEBIGDOORCIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -176720,
+          "assignment_index": 12559,
+          "key": "NWSLTRPNSPBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTZENSWITHCONVEXLIPSIMINDTHEDERTHESHOWORRESONANCEOFTHEDYCOMEANDIDEPARTTHEBIGDOORJEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -176723,
+          "assignment_index": 12445,
+          "key": "NWSLTRPNSKROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTEONSWITHCONVEXLIPSIMINDTHEIORTHESHOWORRESONANCEOFTHEIICOMEANDIDEPARTTHEBIGDOOROOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -176870,
+          "assignment_index": 12611,
+          "key": "NWSLTRPNSRBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTXENSWITHCONVEXLIPSIMINDTHEBERTHESHOWORRESONANCEOFTHEBYCOMEANDIDEPARTTHEBIGDOORHEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -176915,
+          "assignment_index": 12745,
+          "key": "NWSLTRPNSWFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTSANSWITHCONVEXLIPSIMINDTHEWARTHESHOWORRESONANCEOFTHEWUCOMEANDIDEPARTTHEBIGDOORCAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -176984,
+          "assignment_index": 12829,
+          "key": "NWSLTRPNSZLOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTPUNSWITHCONVEXLIPSIMINDTHETURTHESHOWORRESONANCEOFTHETOCOMEANDIDEPARTTHEBIGDOORZUFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -176989,
+          "assignment_index": 12393,
+          "key": "NWSLTRPNSIROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTGONSWITHCONVEXLIPSIMINDTHEKORTHESHOWORRESONANCEOFTHEKICOMEANDIDEPARTTHEBIGDOORQOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -177020,
+          "assignment_index": 12537,
+          "key": "NWSLTRPNSOFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTAANSWITHCONVEXLIPSIMINDTHEEARTHESHOWORRESONANCEOFTHEEUCOMEANDIDEPARTTHEBIGDOORKAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -177057,
+          "assignment_index": 5581,
+          "key": "NWSLTRPNIGROMNDPYFPTNOPNEC",
+          "reading": "CESREJECDIONSWITHCONVEXLIPSIMINDTHOMORTHESHOWORRESONANCEOFTHOMICOMEANDIDEPARTTHEBIGDOOBSOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -177116,
+          "assignment_index": 12589,
+          "key": "NWSLTRPNSQFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTYANSWITHCONVEXLIPSIMINDTHECARTHESHOWORRESONANCEOFTHECUCOMEANDIDEPARTTHEBIGDOORIAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -177149,
+          "assignment_index": 12653,
+          "key": "NWSLTRPNSSROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTWONSWITHCONVEXLIPSIMINDTHEAORTHESHOWORRESONANCEOFTHEAICOMEANDIDEPARTTHEBIGDOORGOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -177155,
+          "assignment_index": 12477,
+          "key": "NWSLTRPNSLXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTDINSWITHCONVEXLIPSIMINDTHEHIRTHESHOWORRESONANCEOFTHEHCCOMEANDIDEPARTTHEBIGDOORNIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -177163,
+          "assignment_index": 12563,
+          "key": "NWSLTRPNSPFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTZANSWITHCONVEXLIPSIMINDTHEDARTHESHOWORRESONANCEOFTHEDUCOMEANDIDEPARTTHEBIGDOORJAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -177292,
+          "assignment_index": 12413,
+          "key": "NWSLTRPNSJLOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTFUNSWITHCONVEXLIPSIMINDTHEJURTHESHOWORRESONANCEOFTHEJOCOMEANDIDEPARTTHEBIGDOORPUFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -177318,
+          "assignment_index": 12481,
+          "key": "NWSLTRPNSMBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTCENSWITHCONVEXLIPSIMINDTHEGERTHESHOWORRESONANCEOFTHEGYCOMEANDIDEPARTTHEBIGDOORMEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -177483,
+          "assignment_index": 12419,
+          "key": "NWSLTRPNSJROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTFONSWITHCONVEXLIPSIMINDTHEJORTHESHOWORRESONANCEOFTHEJICOMEANDIDEPARTTHEBIGDOORPOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -177610,
+          "assignment_index": 15045,
+          "key": "NWSLTRPNWGROMNDPYFPTNOPNEC",
+          "reading": "CESREJECPIONSWITHCONVEXLIPSIMINDTHAMORTHESHOWORRESONANCEOFTHAMICOMEANDIDEPARTTHEBIGDOONSOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -177832,
+          "assignment_index": 12546,
+          "key": "NWSLTRPNSOOOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTARNSWITHCONVEXLIPSIMINDTHEERRTHESHOWORRESONANCEOFTHEELCOMEANDIDEPARTTHEBIGDOORKRFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -177920,
+          "assignment_index": 12455,
+          "key": "NWSLTRPNSLBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTDENSWITHCONVEXLIPSIMINDTHEHERTHESHOWORRESONANCEOFTHEHYCOMEANDIDEPARTTHEBIGDOORNEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -177937,
+          "assignment_index": 9481,
+          "key": "NWSLTRPNOAROMNDPYFPTNOPNEC",
+          "reading": "CESREJECXOONSWITHCONVEXLIPSIMINDTHISORTHESHOWORRESONANCEOFTHISICOMEANDIDEPARTTHEBIGDOOVYOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -178135,
+          "assignment_index": 12237,
+          "key": "NWSLTRPNSCROMNDPYFPTNOPNEC",
+          "reading": "CESREJECTMONSWITHCONVEXLIPSIMINDTHEQORTHESHOWORRESONANCEOFTHEQICOMEANDIDEPARTTHEBIGDOORWOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -178401,
+          "assignment_index": 12225,
+          "key": "NWSLTRPNSCFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTMANSWITHCONVEXLIPSIMINDTHEQARTHESHOWORRESONANCEOFTHEQUCOMEANDIDEPARTTHEBIGDOORWAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -178544,
+          "assignment_index": 12299,
+          "key": "NWSLTRPNSFBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTJENSWITHCONVEXLIPSIMINDTHENERTHESHOWORRESONANCEOFTHENYCOMEANDIDEPARTTHEBIGDOORTEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -178550,
+          "assignment_index": 12247,
+          "key": "NWSLTRPNSDBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTLENSWITHCONVEXLIPSIMINDTHEPERTHESHOWORRESONANCEOFTHEPYCOMEANDIDEPARTTHEBIGDOORVEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -178651,
+          "assignment_index": 12517,
+          "key": "NWSLTRPNSNLOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTBUNSWITHCONVEXLIPSIMINDTHEFURTHESHOWORRESONANCEOFTHEFOCOMEANDIDEPARTTHEBIGDOORLUFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -178704,
+          "assignment_index": 12503,
+          "key": "NWSLTRPNSMXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTCINSWITHCONVEXLIPSIMINDTHEGIRTHESHOWORRESONANCEOFTHEGCCOMEANDIDEPARTTHEBIGDOORMIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -178782,
+          "assignment_index": 12321,
+          "key": "NWSLTRPNSFXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTJINSWITHCONVEXLIPSIMINDTHENIRTHESHOWORRESONANCEOFTHENCCOMEANDIDEPARTTHEBIGDOORTIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -178827,
+          "assignment_index": 12243,
+          "key": "NWSLTRPNSCXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTMINSWITHCONVEXLIPSIMINDTHEQIRTHESHOWORRESONANCEOFTHEQCCOMEANDIDEPARTTHEBIGDOORWIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -178889,
+          "assignment_index": 12451,
+          "key": "NWSLTRPNSKXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTEINSWITHCONVEXLIPSIMINDTHEIIRTHESHOWORRESONANCEOFTHEICCOMEANDIDEPARTTHEBIGDOOROIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179002,
+          "assignment_index": 12336,
+          "key": "NWSLTRPNSGMOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTITNSWITHCONVEXLIPSIMINDTHEMTRTHESHOWORRESONANCEOFTHEMNCOMEANDIDEPARTTHEBIGDOORSTFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179070,
+          "assignment_index": 12199,
+          "key": "NWSLTRPNSBFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTNANSWITHCONVEXLIPSIMINDTHERARTHESHOWORRESONANCEOFTHERUCOMEANDIDEPARTTHEBIGDOORXAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179077,
+          "assignment_index": 12407,
+          "key": "NWSLTRPNSJFOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTFANSWITHCONVEXLIPSIMINDTHEJARTHESHOWORRESONANCEOFTHEJUCOMEANDIDEPARTTHEBIGDOORPAFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179193,
+          "assignment_index": 12257,
+          "key": "NWSLTRPNSDLOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTLUNSWITHCONVEXLIPSIMINDTHEPURTHESHOWORRESONANCEOFTHEPOCOMEANDIDEPARTTHEBIGDOORVUFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179199,
+          "assignment_index": 9637,
+          "key": "NWSLTRPNOGROMNDPYFPTNOPNEC",
+          "reading": "CESREJECXIONSWITHCONVEXLIPSIMINDTHIMORTHESHOWORRESONANCEOFTHIMICOMEANDIDEPARTTHEBIGDOOVSOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179251,
+          "assignment_index": 12491,
+          "key": "NWSLTRPNSMLOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTCUNSWITHCONVEXLIPSIMINDTHEGURTHESHOWORRESONANCEOFTHEGOCOMEANDIDEPARTTHEBIGDOORMUFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179335,
+          "assignment_index": 1369,
+          "key": "NWSLTRPNCAROMNDPYFPTNOPNEC",
+          "reading": "CESREJECJOONSWITHCONVEXLIPSIMINDTHUSORTHESHOWORRESONANCEOFTHUSICOMEANDIDEPARTTHEBIGDOOHYOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179412,
+          "assignment_index": 12569,
+          "key": "NWSLTRPNSPLOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTZUNSWITHCONVEXLIPSIMINDTHEDURTHESHOWORRESONANCEOFTHEDOCOMEANDIDEPARTTHEBIGDOORJUFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179554,
+          "assignment_index": 12711,
+          "key": "NWSLTRPNSUXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTUINSWITHCONVEXLIPSIMINDTHEYIRTHESHOWORRESONANCEOFTHEYCCOMEANDIDEPARTTHEBIGDOOREIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179572,
+          "assignment_index": 16241,
+          "key": "NWSLTRPNYAROMNDPYFPTNOPNEC",
+          "reading": "CESREJECNOONSWITHCONVEXLIPSIMINDTHYSORTHESHOWORRESONANCEOFTHYSICOMEANDIDEPARTTHEBIGDOOLYOFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179632,
+          "assignment_index": 12205,
+          "key": "NWSLTRPNSBLOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTNUNSWITHCONVEXLIPSIMINDTHERURTHESHOWORRESONANCEOFTHEROCOMEANDIDEPARTTHEBIGDOORXUFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179838,
+          "assignment_index": 12342,
+          "key": "NWSLTRPNSGSOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTINNSWITHCONVEXLIPSIMINDTHEMNRTHESHOWORRESONANCEOFTHEMHCOMEANDIDEPARTTHEBIGDOORSNFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179846,
+          "assignment_index": 12349,
+          "key": "NWSLTRPNSGZOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTIGNSWITHCONVEXLIPSIMINDTHEMGRTHESHOWORRESONANCEOFTHEMACOMEANDIDEPARTTHEBIGDOORSGFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179859,
+          "assignment_index": 15523,
+          "key": "NWSLTRPNWZBOMNDPYFPTNOPNEC",
+          "reading": "CESREJECPPENSWITHCONVEXLIPSIMINDTHATERTHESHOWORRESONANCEOFTHATYCOMEANDIDEPARTTHEBIGDOONZEFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179985,
+          "assignment_index": 12841,
+          "key": "NWSLTRPNSZXOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTPINSWITHCONVEXLIPSIMINDTHETIRTHESHOWORRESONANCEOFTHETCCOMEANDIDEPARTTHEBIGDOORZIFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        },
+        {
+          "parent": 6438,
+          "score": -179996,
+          "assignment_index": 12751,
+          "key": "NWSLTRPNSWLOMNDPYFPTNOPNEC",
+          "reading": "CESREJECTSUNSWITHCONVEXLIPSIMINDTHEWURTHESHOWORRESONANCEOFTHEWOCOMEANDIDEPARTTHEBIGDOORCUFTHECOUN",
+          "order_index": 22737,
+          "convention": 2
+        }
+      ],
+      "fit_outcome_sha256": "6dc764c057288d1a39eea1736aeff34cb211491003f26c2467a19125cf8ce191",
+      "parent_winners_sha256": "1a027a7b0a6c0b65d5b354e7f70bd18bc385aaafb527da7a3e0f4d8b174b4cff",
+      "fit_seconds": 4.33609801899911,
+      "native_seconds": 17.196703916999468,
+      "seconds": 36.68159660799938
+    }
+  ]
+}

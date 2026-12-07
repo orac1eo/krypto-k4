@@ -1,0 +1,29 @@
+{
+  "archive_sha256": "2d3c3ab548c653944310f37f536443ec85d0a0ad855fcae217a0c9efdce2d611",
+  "selection": "floor((normalized_length-97)/16)",
+  "normalization": "omit first line; retain uppercase ASCII letters",
+  "disjoint_from_sha256": {
+    "english-windows.json": "1bb0fc064d481d855f78899db7ecc3deb3c6255e1dc8272280d1fe2c4c1c7fe5",
+    "english-validation-windows.json": "6a676f973e9a4c10d85c9559458469bfe9fa6228983138367c013e7fc0c24681"
+  },
+  "samples": [
+    {
+      "work": "carroll-alice",
+      "start": 6721,
+      "sample": "carroll-alice@6721",
+      "text": "IRSTHOWEVERSHEWAITEDFORAFEWMINUTESTOSEEIFSHEWASGOINGTOSHRINKANYFURTHERSHEFELTALITTLENERVOUSABOUTT"
+    },
+    {
+      "work": "edgeworth-parents",
+      "start": 43337,
+      "sample": "edgeworth-parents@43337",
+      "text": "SEJEMRANDOWNIMMEDIATELYFORTHEPARCELSANDDIDWHATHEWASASKEDTODOSOQUICKLYANDWITHSOMUCHGOODWILLTHATTHE"
+    },
+    {
+      "work": "whitman-leaves",
+      "start": 33885,
+      "sample": "whitman-leaves@33885",
+      "text": "CESREJECTIONSWITHCONVEXLIPSIMINDTHEMORTHESHOWORRESONANCEOFTHEMICOMEANDIDEPARTTHEBIGDOORSOFTHECOUN"
+    }
+  ]
+}

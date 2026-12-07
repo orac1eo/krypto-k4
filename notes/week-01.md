@@ -500,6 +500,11 @@ All 202,475,520 completions of the period-26 survivors are scored under the froz
 Conservative photographic readings support 97 upper-copy and 43 lower-copy letters; 54 lower positions remain unknown. Independent visual review corrected unsupported crop prefixes. No observed letter differs from the reference, and boundary spacing does not justify changing the ciphertext.
 [Research record](antipodes-collation.md)
 
+## Stage 51 and recovery with column order withheld
+
+All three newly selected disjoint passages are recovered exactly with column order, numerical key and outer convention withheld. The search exhausts 696,009,600 completions under the frozen objective. Architecture and period remain supplied; the weekly checkpoint records this limitation and the unsolved K4 objective.
+[Research record](keyed-spiral-discovery.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
