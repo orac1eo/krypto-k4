@@ -620,6 +620,11 @@ All 80 length-23 catalogue parents are optimized exactly over six free primer va
 A fixed 192-parent sample gives identical exact optima, keys, ties and work counts in serial and six-worker execution. Measured wall times are 26.64 and 5.21 seconds. Independent checks reproduce all results and the complete parent ordering. The full 15,224-parent run remains separate from this performance pilot.
 [Research record](progressive24-pilot.md)
 
+## Stage 75 and durable execution of the complete progressive length-24 family
+
+A bounded interruption/resume pilot validates immutable result chunks, verified orphan adoption, exact coverage and independent rescoring. The audited plan assigns all 15,224 parents to six workers in 32-parent chunks, with a fifteen-minute execution budget. Full production is a separate prepared invocation, and every parent optimum is retained.
+[Research record](progressive24-run.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
