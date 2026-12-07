@@ -403,6 +403,11 @@ All positive periods and independent phases reduce to 2,401 full carry vectors. 
 Both orders of the 42- and 14-column worksheet turns, before or after substitution, reject all positive two-carry periods and phases for ordinary or KRYPTOS plaintext ranks. The ciphertext alphabet remains unrestricted.
 [Research record](notes/worksheet-phased-wheels.md)
 
+## Stage 36 — A rotor under moving coordinates
+
+An arbitrary rotor permutation is constrained by partial-bijection consistency. All 6,492,304 tested linear-plus-carry schedules conflict with the public letters, covering every positive carry period and phase within this single-rotor model.
+[Research record](notes/rotor-conjugation.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -489,5 +494,6 @@ python3 experiments/origin_wheels.py
 python3 experiments/phased_keyword_wheels.py
 python3 experiments/phased_alphabet_audit.py
 python3 experiments/worksheet_phased_wheels.py
+python3 experiments/rotor_conjugation.py
 python3 -m unittest discover -s experiments
 ```
