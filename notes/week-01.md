@@ -420,6 +420,11 @@ Origins 0, 336 and 771 cover the K4 start, preceding K3 letters and preceding pa
 All positive periods and independent phases reduce to 2,401 full carry vectors. The exact join rejects the fixed keyword catalogue across 541,416,850 cycle-consistent labels. Independent field elimination confirms the ordinary and KRYPTOS alphabet exclusions.
 [Research record](phased-keyword-wheels.md)
 
+## Stage 35 and worksheet routes and phased clocks
+
+Both orders of the 42- and 14-column worksheet turns, before or after substitution, reject all positive two-carry periods and phases for ordinary or KRYPTOS plaintext ranks. The ciphertext alphabet remains unrestricted.
+[Research record](worksheet-phased-wheels.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
