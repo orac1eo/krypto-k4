@@ -1,0 +1,4210 @@
+{
+  "source": "data/native-k4-search.json",
+  "source_sha256": "a1d3a954d4c58cb753be6bd9e8215f1bfcae51dbc8ab9aea3c6f3dd3f51655d4",
+  "lexical_model": "data/english-words.json",
+  "max_steps": 20,
+  "parent_readings": 40,
+  "selection": "union of the two saved top-twenty lists, deduplicated by reading, fourgram list first",
+  "move": "strictly improving best legal single swap of unused alphabet letters",
+  "max_lexical_improvement": 30.055006229466017,
+  "distinct_endpoints": 40,
+  "local_optima": 40,
+  "endpoints": [
+    {
+      "reading": "OAOFSRMBWWXXCMWXJUSTLEASTNORTHEASTOWASSHEHXKURYIYZJRSXGRMXLDIDWBERLINCLOCKKAPMJWBAJMYVERYBYTURNSA",
+      "alphabets": [
+        "EQDAUMFJGKXLPHWTSBZRIYCVON",
+        "KWJZBVDCNREXPMSTQFYIULGHOA"
+      ],
+      "lexical_score": -273.2562335378386,
+      "accepted_steps": 8,
+      "stop": "local optimum",
+      "labelled_evaluations": 1305,
+      "distinct_readings_scored": 1279,
+      "trajectory": [
+        {
+          "score": -283.50444499352915,
+          "reading": "OAOZSRXBMMGGCXMGJUSTLEASTNORTHEASTOMASSHUHGKURYIYWJVSGPTXGLQIQMBERLINCLOCKKAPXJMBJJDYVERYBYTURNSA",
+          "move": null
+        },
+        {
+          "score": -281.09577587164955,
+          "reading": "OAOZSRXBMMGGCXMGJUSTLEASTNORTHEASTOMASSHEHGKURYIYWJRSGPRXGLQIQMBERLINCLOCKKAFXJMBAJXYVERYBYTURNSA",
+          "move": [
+            1,
+            2,
+            6
+          ]
+        },
+        {
+          "score": -277.0600928559091,
+          "reading": "OAOZSRXBWWGGCXWGJUSTLEASTNORTHEASTOWASSHEHGKURYIYMJRSGPRXGLQIQWBERLINCLOCKKAFXJWBAJXYVERYBYTURNSA",
+          "move": [
+            0,
+            14,
+            18
+          ]
+        },
+        {
+          "score": -275.017763983264,
+          "reading": "OAOFSRXBWWGGCXWGJUSTLEASTNORTHEASTOWASSHEHGKURYIYMJRSGPRXGLQIQWBERLINCLOCKKAZXJWBAJXYVERYBYTURNSA",
+          "move": [
+            0,
+            6,
+            12
+          ]
+        },
+        {
+          "score": -273.447392482581,
+          "reading": "OAOFSRMBWWGGCMWGJUSTLEASTNORTHEASTOWASSHEHGKURYIYXJRSGPRMGLQIQWBERLINCLOCKKAZMJWBAJMYVERYBYTURNSA",
+          "move": [
+            0,
+            5,
+            18
+          ]
+        },
+        {
+          "score": -273.2566082211504,
+          "reading": "OAOFSRMBWWGGCMWGJUSTLEASTNORTHEASTOWASSHEHGKURYIYXJRSGPRMGLDIDWBERLINCLOCKKAZMJWBAJMYVERYBYTURNSA",
+          "move": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "score": -273.2562349966799,
+          "reading": "OAOFSRMBWWXXCMWXJUSTLEASTNORTHEASTOWASSHEHXKURYIYGJRSXPRMXLDIDWBERLINCLOCKKAZMJWBAJMYVERYBYTURNSA",
+          "move": [
+            0,
+            10,
+            18
+          ]
+        },
+        {
+          "score": -273.25623353787915,
+          "reading": "OAOFSRMBWWXXCMWXJUSTLEASTNORTHEASTOWASSHEHXKURYIYGJRSXZRMXLDIDWBERLINCLOCKKAPMJWBAJMYVERYBYTURNSA",
+          "move": [
+            0,
+            8,
+            12
+          ]
+        },
+        {
+          "score": -273.2562335378386,
+          "reading": "OAOFSRMBWWXXCMWXJUSTLEASTNORTHEASTOWASSHEHXKURYIYZJRSXGRMXLDIDWBERLINCLOCKKAPMJWBAJMYVERYBYTURNSA",
+          "move": [
+            0,
+            8,
+            18
+          ]
+        }
+      ],
+      "parent_index": 34,
+      "setting": [
+        12,
+        68,
+        1,
+        22,
+        20
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 15
+        }
+      ],
+      "initial_reading": "OAOZSRXBMMGGCXMGJUSTLEASTNORTHEASTOMASSHUHGKURYIYWJVSGPTXGLQIQMBERLINCLOCKKAPXJMBJJDYVERYBYTURNSA",
+      "initial_alphabets": [
+        "EDQAUXZJPKGLFHMTSBWRIYCVON",
+        "KWDZBVJCNREXPMSTQFYIULGHOA"
+      ],
+      "initial_lexical_score": -283.50444499352915,
+      "lexical_improvement": 10.248211455690523,
+      "fourgram_score": -235145
+    },
+    {
+      "reading": "OYSPIEBXARKTSXTTVCYULEASTNORTHEASTOKSBVWRQJBWCRIAMWEATHERALLOFABERLINCLOCKSVDVKOGLIWCYLJTANDEXHAU",
+      "alphabets": [
+        "EKAFBUJYCLONWIQRTMSVZGXHPD",
+        "DPMTRZAHFBOYLNSWXIGJQUKVEC"
+      ],
+      "lexical_score": -274.60351647768834,
+      "accepted_steps": 9,
+      "stop": "local optimum",
+      "labelled_evaluations": 1450,
+      "distinct_readings_scored": 1424,
+      "trajectory": [
+        {
+          "score": -281.0429014869425,
+          "reading": "OUSFIEHXAKKTTXTTQCUVLEASTNORTHEASTOKSBQWWGZBWCRIAMWHATHERALLOVEBERLINCLOCKSQDQKVPZIWCJLZAANDEXHAU",
+          "move": null
+        },
+        {
+          "score": -278.7193018398615,
+          "reading": "OUSVIEHXAKKTTXTTQCUFLEASTNORTHEASTOKSBQWWGZBWCRIAMWHATHERALLOFEBERLINCLOCKSQDQKFPZIWCJLZAANDEXHAU",
+          "move": [
+            0,
+            3,
+            24
+          ]
+        },
+        {
+          "score": -277.04134676753915,
+          "reading": "OUSVIEHXAVKTTXTTQCUFLEASTNORTHEASTOKSBQWRGZBWCRIAMWEATHERALLOFEBERLINCLOCKSQDQKFPLIWCJLZDANDEXHAU",
+          "move": [
+            1,
+            16,
+            19
+          ]
+        },
+        {
+          "score": -275.40180709626424,
+          "reading": "OJSVIEPXAVKTSXTTQCJULEASTNORTHEASTOKSBQWRGZBWCRIAMWEATHERALLOFABERLINCLOCKSQDQKKPLIWCJLZDANDEXHAU",
+          "move": [
+            1,
+            7,
+            9
+          ]
+        },
+        {
+          "score": -274.7076183516508,
+          "reading": "OYSVIEPXAVKTSXTTQCYULEASTNORTHEASTOKSBQWRGZBWCRIAMWEATHERALLOFABERLINCLOCKSQDQKKPLIWCYLZDANDEXHAU",
+          "move": [
+            0,
+            7,
+            20
+          ]
+        },
+        {
+          "score": -274.64129697550646,
+          "reading": "OYSPIEVXAPKTSXTTQCYULEASTNORTHEASTOKSBQWRGZBWCRIAMWEATHERALLOFABERLINCLOCKSQDQKKVLIWCYLZDANDEXHAU",
+          "move": [
+            0,
+            21,
+            24
+          ]
+        },
+        {
+          "score": -274.6036934208211,
+          "reading": "OYSPIEBXARKTSXTTQCYULEASTNORTHEASTOKSBQWRGZBWCRIAMWEATHERALLOFABERLINCLOCKSQDQKOVLIWCYLZTANDEXHAU",
+          "move": [
+            1,
+            7,
+            16
+          ]
+        },
+        {
+          "score": -274.6035308426901,
+          "reading": "OYSPIEBXARKTSXTTVCYULEASTNORTHEASTOKSBVWRGZBWCRIAMWEATHERALLOFABERLINCLOCKSVDVKOQLIWCYLZTANDEXHAU",
+          "move": [
+            0,
+            19,
+            21
+          ]
+        },
+        {
+          "score": -274.60351647870306,
+          "reading": "OYSPIEBXARKTSXTTVCYULEASTNORTHEASTOKSBVWRGJBWCRIAMWEATHERALLOFABERLINCLOCKSVDVKOQLIWCYLJTANDEXHAU",
+          "move": [
+            0,
+            6,
+            20
+          ]
+        },
+        {
+          "score": -274.60351647768834,
+          "reading": "OYSPIEBXARKTSXTTVCYULEASTNORTHEASTOKSBVWRQJBWCRIAMWEATHERALLOFABERLINCLOCKSVDVKOGLIWCYLJTANDEXHAU",
+          "move": [
+            0,
+            14,
+            21
+          ]
+        }
+      ],
+      "parent_index": 23,
+      "setting": [
+        12,
+        13,
+        2,
+        19,
+        25
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 4
+        }
+      ],
+      "initial_reading": "OUSFIEHXAKKTTXTTQCUVLEASTNORTHEASTOKSBQWWGZBWCRIAMWHATHERALLOVEBERLINCLOCKSQDQKVPZIWCJLZAANDEXHAU",
+      "initial_alphabets": [
+        "EKAVBUZJCLONWIGRTMSQYPXHFD",
+        "DPMTRZABFXOYLNSWJIGHQUKVEC"
+      ],
+      "initial_lexical_score": -281.0429014869425,
+      "lexical_improvement": 6.439385009254181,
+      "fourgram_score": -238032
+    },
+    {
+      "reading": "WYPYXBVHPONBRHGETBYBREASTNORTHEASTRPLTGGTWWNMUSTBEIWASBUTRQUIETBERLINCLOCKXGUCAPVEPKFSMICOLDCONFI",
+      "alphabets": [
+        "EJTFSGDQCXOVNZWHAPRBMYUKLI",
+        "IRUGPZJDXWYLVMOTNEAFQKSBHC"
+      ],
+      "lexical_score": -274.6792268073977,
+      "accepted_steps": 6,
+      "stop": "local optimum",
+      "labelled_evaluations": 1015,
+      "distinct_readings_scored": 986,
+      "trajectory": [
+        {
+          "score": -278.323397251839,
+          "reading": "WYZYPBMHZONBRHXETBYBREASTNORTHEASTRZLTXXTWWNJUSTBEIWASBUTRQUIETBERLINCLOCKPXUCAZMEZKVSJICOLDCONVI",
+          "move": null
+        },
+        {
+          "score": -275.62917267269734,
+          "reading": "WYZYPBMHZONBRHGETBYBREASTNORTHEASTRZLTGGTWWNJUSTBEIWASBUTRQUIETBERLINCLOCKPGUCAZMEZKVSJICOLDCONVI",
+          "move": [
+            0,
+            5,
+            13
+          ]
+        },
+        {
+          "score": -274.7671338600395,
+          "reading": "WYZYPBJHZONBRHGETBYBREASTNORTHEASTRZLTGGTWWNMUSTBEIWASBUTRQUIETBERLINCLOCKPGUCAZJEZKVSMICOLDCONVI",
+          "move": [
+            0,
+            11,
+            20
+          ]
+        },
+        {
+          "score": -274.6837082628779,
+          "reading": "WYZYPBJHZONBRHGETBYBREASTNORTHEASTRZLTGGTWWNMUSTBEIWASBUTRQUIETBERLINCLOCKPGUCAZJEZKFSMICOLDCONFI",
+          "move": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "score": -274.68094359976345,
+          "reading": "WYPYZBJHPONBRHGETBYBREASTNORTHEASTRPLTGGTWWNMUSTBEIWASBUTRQUIETBERLINCLOCKZGUCAPJEPKFSMICOLDCONFI",
+          "move": [
+            0,
+            9,
+            17
+          ]
+        },
+        {
+          "score": -274.6796704110591,
+          "reading": "WYPYZBVHPONBRHGETBYBREASTNORTHEASTRPLTGGTWWNMUSTBEIWASBUTRQUIETBERLINCLOCKZGUCAPVEPKFSMICOLDCONFI",
+          "move": [
+            0,
+            1,
+            11
+          ]
+        },
+        {
+          "score": -274.6792268073977,
+          "reading": "WYPYXBVHPONBRHGETBYBREASTNORTHEASTRPLTGGTWWNMUSTBEIWASBUTRQUIETBERLINCLOCKXGUCAPVEPKFSMICOLDCONFI",
+          "move": [
+            0,
+            9,
+            13
+          ]
+        }
+      ],
+      "parent_index": 20,
+      "setting": [
+        4,
+        25,
+        2,
+        11,
+        22
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 1
+        }
+      ],
+      "initial_reading": "WYZYPBMHZONBRHXETBYBREASTNORTHEASTRZLTXXTWWNJUSTBEIWASBUTRQUIETBERLINCLOCKPXUCAZMEZKVSJICOLDCONVI",
+      "initial_alphabets": [
+        "EFTVSXDQCPOMNGWHAZRBJYUKLI",
+        "IRUGPZJDXWYLVMOTNEAFQKSBHC"
+      ],
+      "initial_lexical_score": -278.323397251839,
+      "lexical_improvement": 3.644170444441329,
+      "fourgram_score": -237748
+    },
+    {
+      "reading": "GIBYHISMUMGVCTSHERNOTEASTNORTHEASTSUPPLIEDBRIEFCOINNGBDPEUFGKEWBERLINCLOCKEXYIOUSSJQKHSAWLVKEKSPR",
+      "alphabets": [
+        "EYUWMVIDQXACFZPHRBONKJLGTS",
+        "WTJFRUZBGPQHIDLAVXYKMSNOEC"
+      ],
+      "lexical_score": -274.8906170405079,
+      "accepted_steps": 7,
+      "stop": "local optimum",
+      "labelled_evaluations": 1160,
+      "distinct_readings_scored": 1132,
+      "trajectory": [
+        {
+          "score": -304.9456232699739,
+          "reading": "MIBYHISGUQMJCTSHERNOTEASTNORTHEASTSUPPLICFBRIEDCOUNGMBFZETDMKEZBERLINCLOCKEXRIOUSAWMKHSAFLYKEKSAR",
+          "move": null
+        },
+        {
+          "score": -301.3318555815275,
+          "reading": "MIBYHISGUQMJCTSHERNOTEASTNORTHEASTSUPPLICDBRIEFCOUNGMBDZETFMKEZBERLINCLOCKEXRIOUSAWMKHSADLYKEKSAR",
+          "move": [
+            0,
+            7,
+            12
+          ]
+        },
+        {
+          "score": -279.23179243397453,
+          "reading": "MIBYHISGUQMJCTSHERNOTEASTNORTHEASTSUPPLIEDBRIEFCOUNNMBDPETFMKEZBERLINCLOCKEXYIOUSSWQKHSADLYKEKSAR",
+          "move": [
+            1,
+            2,
+            13
+          ]
+        },
+        {
+          "score": -275.86387965522385,
+          "reading": "MIBYHISGUGMJCTSHERNOTEASTNORTHEASTSUPPLIEDBRIEFCOINNMBDPEUFMKEZBERLINCLOCKEXYIOUSSWQKHSAZLJKEKSPR",
+          "move": [
+            1,
+            11,
+            15
+          ]
+        },
+        {
+          "score": -275.11608037663547,
+          "reading": "GIBYHISMUMGJCTSHERNOTEASTNORTHEASTSUPPLIEDBRIEFCOINNGBDPEUFGKEZBERLINCLOCKEXYIOUSSWQKHSAZLJKEKSPR",
+          "move": [
+            0,
+            4,
+            23
+          ]
+        },
+        {
+          "score": -274.89062156177795,
+          "reading": "GIBYHISMUMGJCTSHERNOTEASTNORTHEASTSUPPLIEDBRIEFCOINNGBDPEUFGKEWBERLINCLOCKEXYIOUSSZQKHSAWLJKEKSPR",
+          "move": [
+            0,
+            3,
+            21
+          ]
+        },
+        {
+          "score": -274.89061780824903,
+          "reading": "GIBYHISMUMGJCTSHERNOTEASTNORTHEASTSUPPLIEDBRIEFCOINNGBDPEUFGKEWBERLINCLOCKEXYIOUSSVQKHSAWLJKEKSPR",
+          "move": [
+            0,
+            13,
+            21
+          ]
+        },
+        {
+          "score": -274.8906170405079,
+          "reading": "GIBYHISMUMGVCTSHERNOTEASTNORTHEASTSUPPLIEDBRIEFCOINNGBDPEUFGKEWBERLINCLOCKEXYIOUSSJQKHSAWLVKEKSPR",
+          "move": [
+            0,
+            5,
+            21
+          ]
+        }
+      ],
+      "parent_index": 16,
+      "setting": [
+        4,
+        25,
+        1,
+        12,
+        24
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 17
+        }
+      ],
+      "initial_reading": "MIBYHISGUQMJCTSHERNOTEASTNORTHEASTSUPPLICFBRIEDCOUNGMBFZETDMKEZBERLINCLOCKEXRIOUSAWMKHSAFLYKEKSAR",
+      "initial_alphabets": [
+        "EYUZGJIFQXACDVPHRBONKWLMTS",
+        "WTDFRUZBGPQAIJLHVXYKMSNOEC"
+      ],
+      "initial_lexical_score": -304.9456232699739,
+      "lexical_improvement": 30.055006229466017,
+      "fourgram_score": -231536
+    },
+    {
+      "reading": "OKFORBIYANFYUZDYSXTGBEASTNORTHEASTOARMIFYUJQGXVSLCLAZYLUGABLEOFBERLINCLOCKPLAINLYOTLXZRCAINDAWNKN",
+      "alphabets": [
+        "EZONXQJLWFGTSVARMUDHIYCBKP",
+        "XVOADRLCPMSKHWNTEFYUQZGJIB"
+      ],
+      "lexical_score": -275.6138114918364,
+      "accepted_steps": 9,
+      "stop": "local optimum",
+      "labelled_evaluations": 1450,
+      "distinct_readings_scored": 1422,
+      "trajectory": [
+        {
+          "score": -283.4687955147898,
+          "reading": "OKFORBIYAAFYJXGYSQTMBEASTNORTHEASTOARDIFMJVWMQZSLCLNXYLJMABLEOFBERLINCLOCKPLAINLYJTLQXRCPINGAUNKN",
+          "move": null
+        },
+        {
+          "score": -280.2876250176329,
+          "reading": "OKFORBIYAAFYJXGYSQTDBEASTNORTHEASTOARMIFDJVWDQZSLCLNXYLJDABLEOFBERLINCLOCKPLAINLYJTLQXRCPINGAUNKN",
+          "move": [
+            0,
+            10,
+            16
+          ]
+        },
+        {
+          "score": -279.30670450654316,
+          "reading": "OKFORBIYAAFYJXDYSQTGBEASTNORTHEASTOARMIFGJVWGQZSLCLNXYLJGABLEOFBERLINCLOCKPLAINLYJTLQXRCPINDAUNKN",
+          "move": [
+            0,
+            10,
+            18
+          ]
+        },
+        {
+          "score": -276.7403429588738,
+          "reading": "OKFORBIYAAFYJXDYSQTGBEASTNORTHEASTOARMIFGJVUGQZSLCLNXYLJGABLEOFBERLINCLOCKPLAINLYJTLQXRCPINDAWNKN",
+          "move": [
+            0,
+            5,
+            8
+          ]
+        },
+        {
+          "score": -276.0432041689198,
+          "reading": "OKFORBIYANFYJXDYSQTGBEASTNORTHEASTOARMIFYJVUGQZSLCLAXYLJGABLEOFBERLINCLOCKPLAINLYOTLQXRCAINDAWNKN",
+          "move": [
+            1,
+            12,
+            23
+          ]
+        },
+        {
+          "score": -276.00108849668567,
+          "reading": "OKFORBIYANFYJZDYSQTGBEASTNORTHEASTOARMIFYJVUGQXSLCLAZYLJGABLEOFBERLINCLOCKPLAINLYOTLQZRCAINDAWNKN",
+          "move": [
+            0,
+            1,
+            13
+          ]
+        },
+        {
+          "score": -275.6138427316167,
+          "reading": "OKFORBIYANFYUZDYSQTGBEASTNORTHEASTOARMIFYUVJGQXSLCLAZYLUGABLEOFBERLINCLOCKPLAINLYOTLQZRCAINDAWNKN",
+          "move": [
+            0,
+            5,
+            17
+          ]
+        },
+        {
+          "score": -275.6138371080413,
+          "reading": "OKFORBIYANFYUZDYSVTGBEASTNORTHEASTOARMIFYUQJGVXSLCLAZYLUGABLEOFBERLINCLOCKPLAINLYOTLVZRCAINDAWNKN",
+          "move": [
+            0,
+            4,
+            6
+          ]
+        },
+        {
+          "score": -275.6138114919055,
+          "reading": "OKFORBIYANFYUZDYSXTGBEASTNORTHEASTOARMIFYUQJGXVSLCLAZYLUGABLEOFBERLINCLOCKPLAINLYOTLXZRCAINDAWNKN",
+          "move": [
+            0,
+            4,
+            13
+          ]
+        },
+        {
+          "score": -275.6138114918364,
+          "reading": "OKFORBIYANFYUZDYSXTGBEASTNORTHEASTOARMIFYUJQGXVSLCLAZYLUGABLEOFBERLINCLOCKPLAINLYOTLXZRCAINDAWNKN",
+          "move": [
+            0,
+            5,
+            6
+          ]
+        }
+      ],
+      "parent_index": 32,
+      "setting": [
+        12,
+        68,
+        1,
+        22,
+        16
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 13
+        }
+      ],
+      "initial_reading": "OKFORBIYAAFYJXGYSQTMBEASTNORTHEASTOARDIFMJVWMQZSLCLNXYLJMABLEOFBERLINCLOCKPLAINLYJTLQXRCPINGAUNKN",
+      "initial_alphabets": [
+        "EXONQWVLUFMTSZARDJGHIYCBKP",
+        "XVOADRLCPMSKJWNTEFYUQZGHIB"
+      ],
+      "initial_lexical_score": -283.4687955147898,
+      "lexical_improvement": 7.854984022953431,
+      "fourgram_score": -248021
+    },
+    {
+      "reading": "VFSKTZWCVIPGRMQLTQFCFEASTNORTHEASTOVERYBAIAHNPSTOHIMATHATSUDDENBERLINCLOCKEFAGBOEHLSAWJJNJKAEXSMA",
+      "alphabets": [
+        "EBRJWPVDQLOMNTISYGCXFKZHUA",
+        "WRHJTZOSFLYIMNPAXCGKQUBVED"
+      ],
+      "lexical_score": -276.1719957670505,
+      "accepted_steps": 7,
+      "stop": "local optimum",
+      "labelled_evaluations": 1160,
+      "distinct_readings_scored": 1138,
+      "trajectory": [
+        {
+          "score": -296.9349173750584,
+          "reading": "VSSKTZYCVRGFHPXLTXSTDEASTNORTHEASTOVERYBAIAHNGSTOHIPATHATSUMMEMBERLINCLOCKEDAFBZEHISAWJJEJKAEQDPA",
+          "move": null
+        },
+        {
+          "score": -293.9535021421665,
+          "reading": "VDSKTZYCVRGFRPXLTXDCDEASTNORTHEASTOVERYBAIAHNGSTOHIPATHATSUMMENBERLINCLOCKEDAFBZEHLSAWJJEJKAEQSPA",
+          "move": [
+            1,
+            17,
+            22
+          ]
+        },
+        {
+          "score": -284.78375755522393,
+          "reading": "VMSKTZYCVRGFRPXLTXMCMEASTNORTHEASTOVERYBAIAHNGSTOHIPATHATSUDDENBERLINCLOCKEMAFBZEHLSAWJJEJKAEQSPA",
+          "move": [
+            0,
+            7,
+            20
+          ]
+        },
+        {
+          "score": -278.4830300697635,
+          "reading": "VPSKTZYCVRGFRMXLTXPCPEASTNORTHEASTOVERYBAIAHNGSTOHIMATHATSUDDENBERLINCLOCKEPAFBZEHLSAWJJEJKAEQSMA",
+          "move": [
+            0,
+            11,
+            20
+          ]
+        },
+        {
+          "score": -276.19577268879965,
+          "reading": "VFSKTZYCVRGPRMXLTXFCFEASTNORTHEASTOVERYBAIAHNGSTOHIMATHATSUDDENBERLINCLOCKEFAPBZEHLSAWJJEJKAEQSMA",
+          "move": [
+            0,
+            17,
+            20
+          ]
+        },
+        {
+          "score": -276.17353465042197,
+          "reading": "VFSKTZYCVRGPRMQLTQFCFEASTNORTHEASTOVERYBAIAHNGSTOHIMATHATSUDDENBERLINCLOCKEFAPBZEHLSAWJJEJKAEXSMA",
+          "move": [
+            0,
+            8,
+            19
+          ]
+        },
+        {
+          "score": -276.1720362855455,
+          "reading": "VFSKTZWCVIGPRMQLTQFCFEASTNORTHEASTOVERYBAIAHNGSTOHIMATHATSUDDENBERLINCLOCKEFAPBOEHLSAWJJNJKAEXSMA",
+          "move": [
+            1,
+            2,
+            16
+          ]
+        },
+        {
+          "score": -276.1719957670505,
+          "reading": "VFSKTZWCVIPGRMQLTQFCFEASTNORTHEASTOVERYBAIAHNPSTOHIMATHATSUDDENBERLINCLOCKEFAGBOEHLSAWJJNJKAEXSMA",
+          "move": [
+            0,
+            5,
+            17
+          ]
+        }
+      ],
+      "parent_index": 3,
+      "setting": [
+        8,
+        25,
+        2,
+        22,
+        22
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 4
+        }
+      ],
+      "initial_reading": "VSSKTZYCVRGFHPXLTXSTDEASTNORTHEASTOVERYBAIAHNGSTOHIPATHATSUMMEMBERLINCLOCKEDAFBZEHISAWJJEJKAEQDPA",
+      "initial_alphabets": [
+        "EBRJWGVMXLOPNTISYFCQDKZHUA",
+        "WRXJTZOSFLYIMNPAHBGKQUCVED"
+      ],
+      "initial_lexical_score": -296.9349173750584,
+      "lexical_improvement": 20.7629216080079,
+      "fourgram_score": -225466
+    },
+    {
+      "reading": "OCEANGODTHYHFUPHNUSTEEASTNORTHEASTOOWITHGJKPLXWXTCSVOHSIXMEONLYBERLINCLOCKWRSACXSVEUKXEIYWFMESOME",
+      "alphabets": [
+        "ERCQUALJPKVDHGTSMYOZBXWNIF",
+        "VUKBZACNRIQDESYJWFOTPHGLXM"
+      ],
+      "lexical_score": -277.8040037597921,
+      "accepted_steps": 6,
+      "stop": "local optimum",
+      "labelled_evaluations": 1015,
+      "distinct_readings_scored": 982,
+      "trajectory": [
+        {
+          "score": -282.843484738677,
+          "reading": "OCEANDOUTHYHJGZHNGSTEEASTNORTHEASTOOWITHVQKZKXWXTCSQOHSIXMEONLYBERLINCLOCKWRSACXSQEGKXEIYWJMFSOME",
+          "move": null
+        },
+        {
+          "score": -280.96712985485414,
+          "reading": "OCEANDOGTHYHJUZHNUSTEEASTNORTHEASTOOWITHVQKZKXWXTCSQOHSIXMEONLYBERLINCLOCKWRSACXSQEUKXEIYWJMFSOME",
+          "move": [
+            0,
+            4,
+            11
+          ]
+        },
+        {
+          "score": -279.3057817849278,
+          "reading": "OCEANGODTHYHJUZHNUSTEEASTNORTHEASTOOWITHVQKZKXWXTCSQOHSIXMEONLYBERLINCLOCKWRSACXSQEUKXEIYWJMFSOME",
+          "move": [
+            0,
+            11,
+            13
+          ]
+        },
+        {
+          "score": -277.8109520981527,
+          "reading": "OCEANGODTHYHJUZHNUSTEEASTNORTHEASTOOWITHGQKZLXWXTCSVOHSIXMEONLYBERLINCLOCKWRSACXSVEUKXEIYWJMESOME",
+          "move": [
+            1,
+            12,
+            15
+          ]
+        },
+        {
+          "score": -277.8041206560322,
+          "reading": "OCEANGODTHYHJUPHNUSTEEASTNORTHEASTOOWITHGQKPLXWXTCSVOHSIXMEONLYBERLINCLOCKWRSACXSVEUKXEIYWJMESOME",
+          "move": [
+            0,
+            8,
+            19
+          ]
+        },
+        {
+          "score": -277.80400467461203,
+          "reading": "OCEANGODTHYHFUPHNUSTEEASTNORTHEASTOOWITHGQKPLXWXTCSVOHSIXMEONLYBERLINCLOCKWRSACXSVEUKXEIYWFMESOME",
+          "move": [
+            0,
+            3,
+            25
+          ]
+        },
+        {
+          "score": -277.8040037597921,
+          "reading": "OCEANGODTHYHFUPHNUSTEEASTNORTHEASTOOWITHGJKPLXWXTCSVOHSIXMEONLYBERLINCLOCKWRSACXSVEUKXEIYWFMESOME",
+          "move": [
+            0,
+            3,
+            7
+          ]
+        }
+      ],
+      "parent_index": 26,
+      "setting": [
+        12,
+        13,
+        1,
+        18,
+        4
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 7
+        }
+      ],
+      "initial_reading": "OCEANDOUTHYHJGZHNGSTEEASTNORTHEASTOOWITHVQKZKXWXTCSQOHSIXMEONLYBERLINCLOCKWRSACXSQEGKXEIYWJMFSOME",
+      "initial_alphabets": [
+        "ERCFGALQZKVUHDTSMYOPBXWNIJ",
+        "VUKBZACNRIQDJSYEWFOTPHGLXM"
+      ],
+      "initial_lexical_score": -282.843484738677,
+      "lexical_improvement": 5.039480978884853,
+      "fourgram_score": -241493
+    },
+    {
+      "reading": "AVUDDTZHRJHCYZXCVKVRLEASTNORTHEASTARSJHGMXIFHIMGODIKKMYUSYLHAVEBERLINCLOCKSHUEKWMYXWHALEAMEPARTYI",
+      "alphabets": [
+        "ERVJKONXLQHCTSBZDAWFIYPGMU",
+        "JKTBFYZPMGQWHCIVEONRUXLASD"
+      ],
+      "lexical_score": -278.0971161586942,
+      "accepted_steps": 8,
+      "stop": "local optimum",
+      "labelled_evaluations": 1305,
+      "distinct_readings_scored": 1278,
+      "trajectory": [
+        {
+          "score": -283.47705977489386,
+          "reading": "EVGXXFJZRUHCFJXCVKVRLEASTNORTHEASTERSUHDJYIZHIMDOXIFKMFGSFLHAVEBERLINCLOCKSHGEKWMTYWHALEAMEPARTFI",
+          "move": null
+        },
+        {
+          "score": -281.61998967327696,
+          "reading": "EVGXXYJZRUHCYJXCVKVRLEASTNORTHEASTERSUHDJFIZHIMDOXIYKMYGSYLHAVEBERLINCLOCKSHGEKWMTFWHALEAMEPARTYI",
+          "move": [
+            0,
+            7,
+            21
+          ]
+        },
+        {
+          "score": -280.50886400567515,
+          "reading": "EVGXXYJFRUHCYJXCVKVRLEASTNORTHEASTERSUHDJZIFHIMDOXIYKMYGSYLHAVEBERLINCLOCKSHGEKWMTZWHALEAMEPARTYI",
+          "move": [
+            0,
+            7,
+            19
+          ]
+        },
+        {
+          "score": -279.86098531570184,
+          "reading": "EVXGGYJFRUHCYJGCVKVRLEASTNORTHEASTERSUHDJZIFHIMDOGIYKMYXSYLHAVEBERLINCLOCKSHXEKWMTZWHALEAMEPARTYI",
+          "move": [
+            0,
+            16,
+            25
+          ]
+        },
+        {
+          "score": -278.71780704894167,
+          "reading": "EVXDDYJFRUHCYJDCVKVRLEASTNORTHEASTERSUHGJZIFHIMGODIYKMYXSYLHAVEBERLINCLOCKSHXEKWMTZWHALEAMEPARTYI",
+          "move": [
+            0,
+            16,
+            23
+          ]
+        },
+        {
+          "score": -278.3451623381388,
+          "reading": "AVXDDTJHRUHCYJZCVKVRLEASTNORTHEASTARSUHGMZIFHIMGODIKKMYXSYLHAVEBERLINCLOCKSHXEKWMYZWHALEAMEPARTYI",
+          "move": [
+            1,
+            0,
+            17
+          ]
+        },
+        {
+          "score": -278.09941160635697,
+          "reading": "AVUDDTJHRXHCYJZCVKVRLEASTNORTHEASTARSXHGMZIFHIMGODIKKMYUSYLHAVEBERLINCLOCKSHUEKWMYZWHALEAMEPARTYI",
+          "move": [
+            0,
+            3,
+            25
+          ]
+        },
+        {
+          "score": -278.0974001754656,
+          "reading": "AVUDDTJHRZHCYJXCVKVRLEASTNORTHEASTARSZHGMXIFHIMGODIKKMYUSYLHAVEBERLINCLOCKSHUEKWMYXWHALEAMEPARTYI",
+          "move": [
+            0,
+            3,
+            7
+          ]
+        },
+        {
+          "score": -278.0971161586942,
+          "reading": "AVUDDTZHRJHCYZXCVKVRLEASTNORTHEASTARSJHGMXIFHIMGODIKKMYUSYLHAVEBERLINCLOCKSHUEKWMYXWHALEAMEPARTYI",
+          "move": [
+            0,
+            3,
+            15
+          ]
+        }
+      ],
+      "parent_index": 33,
+      "setting": [
+        12,
+        17,
+        1,
+        22,
+        13
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 14
+        }
+      ],
+      "initial_reading": "EVGXXFJZRUHCFJXCVKVRLEASTNORTHEASTERSUHDJYIZHIMDOXIFKMFGSFLHAVEBERLINCLOCKSHGEKWMTYWHALEAMEPARTFI",
+      "initial_alphabets": [
+        "ERVUKONYLQHCTSBJXAWZIFPDMG",
+        "OKTBFYZPMGQWHCIVEJNRUXLASD"
+      ],
+      "initial_lexical_score": -283.47705977489386,
+      "lexical_improvement": 5.379943616199682,
+      "fourgram_score": -234033
+    },
+    {
+      "reading": "ONWEWKYYGMORXVJRDIBMEEASTNORTHEASTOGJBRFUPINENDSSOFHEREATREQUOGBERLINCLOCKOFSUCWYEMNNCGMEATDIFFIC",
+      "alphabets": [
+        "ECONILQFWTSDHAGMBPJURYXKZV",
+        "DXORBLENSAKCUPMTWFYZQJGIHV"
+      ],
+      "lexical_score": -278.2485788966346,
+      "accepted_steps": 9,
+      "stop": "local optimum",
+      "labelled_evaluations": 1450,
+      "distinct_readings_scored": 1418,
+      "trajectory": [
+        {
+          "score": -291.8941193595175,
+          "reading": "CKJEJXXRGZORBYMRDISTEEASTNORTHEASTCGVBRFUMINENDSSOFHEREATREQUOJBERLINCLOCKOFSUCTZEPNNCGPQATDIFFIC",
+          "move": null
+        },
+        {
+          "score": -287.72824147961614,
+          "reading": "CKGEGXXRJZORBYMRDISTEEASTNORTHEASTCJVBRFUMINENDSSOFHEREATREQUOGBERLINCLOCKOFSUCTZEPNNCJPQATDIFFIC",
+          "move": [
+            0,
+            8,
+            14
+          ]
+        },
+        {
+          "score": -285.2641794983848,
+          "reading": "OKGEGKZZJZORBYVRDISTEEASTNORTHEASTOJVBRFUMINENDSSOFHEREATREQUOGBERLINCLOCKOFSUCGZEPNNCJPQATDIFFIC",
+          "move": [
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "score": -284.14031913972985,
+          "reading": "OKGEGKZZJZORBYVRDISTEEASTNORTHEASTOJVBRFUPINENDSSOFHEREATREQUOGBERLINCLOCKOFSUCGZEMNNCJMQATDIFFIC",
+          "move": [
+            0,
+            15,
+            17
+          ]
+        },
+        {
+          "score": -281.9145465377466,
+          "reading": "ONGEGKZZJMORXYVRDIBMEEASTNORTHEASTOJVBRFUPINENDSSOFHEREATREQUOJBERLINCLOCKOFSUCGZEMNNCJMEATDIFFIC",
+          "move": [
+            1,
+            4,
+            24
+          ]
+        },
+        {
+          "score": -279.30097961758395,
+          "reading": "ONJEJKZZGMORXYVRDIBMEEASTNORTHEASTOGVBRFUPINENDSSOFHEREATREQUOGBERLINCLOCKOFSUCJZEMNNCGMEATDIFFIC",
+          "move": [
+            0,
+            8,
+            14
+          ]
+        },
+        {
+          "score": -278.2523140386392,
+          "reading": "ONWEWKZZGMORXYVRDIBMEEASTNORTHEASTOGVBRFUPINENDSSOFHEREATREQUOGBERLINCLOCKOFSUCWZEMNNCGMEATDIFFIC",
+          "move": [
+            0,
+            8,
+            24
+          ]
+        },
+        {
+          "score": -278.2486848381063,
+          "reading": "ONWEWKYYGMORXZVRDIBMEEASTNORTHEASTOGVBRFUPINENDSSOFHEREATREQUOGBERLINCLOCKOFSUCWYEMNNCGMEATDIFFIC",
+          "move": [
+            0,
+            21,
+            25
+          ]
+        },
+        {
+          "score": -278.24858073842637,
+          "reading": "ONWEWKYYGMORXVZRDIBMEEASTNORTHEASTOGZBRFUPINENDSSOFHEREATREQUOGBERLINCLOCKOFSUCWYEMNNCGMEATDIFFIC",
+          "move": [
+            0,
+            18,
+            25
+          ]
+        },
+        {
+          "score": -278.2485788966346,
+          "reading": "ONWEWKYYGMORXVJRDIBMEEASTNORTHEASTOGJBRFUPINENDSSOFHEREATREQUOGBERLINCLOCKOFSUCWYEMNNCGMEATDIFFIC",
+          "move": [
+            0,
+            18,
+            24
+          ]
+        }
+      ],
+      "parent_index": 2,
+      "setting": [
+        12,
+        67,
+        1,
+        22,
+        16
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 3
+        }
+      ],
+      "initial_reading": "CKJEJXXRGZORBYMRDISTEEASTNORTHEASTCGVBRFUMINENDSSOFHEREATREQUOJBERLINCLOCKOFSUCTZEPNNCGPQATDIFFIC",
+      "initial_alphabets": [
+        "ECONILQFJTSDHAGPBMVURZXKWY",
+        "DOXRHLENSAKCUPMTWFYZQJGIBV"
+      ],
+      "initial_lexical_score": -291.8941193595175,
+      "lexical_improvement": 13.645540462882877,
+      "fourgram_score": -229951
+    },
+    {
+      "reading": "PXVXJYSWPJSQMEDMLDOASEASTNORTHEASTOPOFBROWINJUSTBROWSMYIVDDMQQFBERLINCLOCKOROYJPGDGSOKNTOFILEFTSU",
+      "alphabets": [
+        "EFKPDXJURMBGVQTSCAONIHWZYL",
+        "HPCOAWBDRLUIEMKTNFYVJXGZSQ"
+      ],
+      "lexical_score": -278.7391517376667,
+      "accepted_steps": 6,
+      "stop": "local optimum",
+      "labelled_evaluations": 1015,
+      "distinct_readings_scored": 997,
+      "trajectory": [
+        {
+          "score": -283.62448828653714,
+          "reading": "PJQGJYGWPQSVBEZMMZNOSEASTNORTHEASTOPOFBROWINJUSTBROWSMYVWZZNVVKBERLINCLOCKORXYJNXZXRKKNTYFILEFTSU",
+          "move": null
+        },
+        {
+          "score": -280.6742221566324,
+          "reading": "PJQGJYGWPJSVBEZMMZNOSEASTNORTHEASTOPOFBROWINJUSTBROWSMYNWZZNVVKBERLINCLOCKORAYJNXZXTKKNTOFILEFTSU",
+          "move": [
+            1,
+            0,
+            6
+          ]
+        },
+        {
+          "score": -279.9706931253456,
+          "reading": "PGQGJYGWPJSVMEZMMZOASEASTNORTHEASTOPOFBROWINJUSTBROWSMYIWZZNVVFBERLINCLOCKOROYJNXZXSKKNTOFILEFTSU",
+          "move": [
+            1,
+            6,
+            7
+          ]
+        },
+        {
+          "score": -278.7644180186609,
+          "reading": "PGQGJYGWPJSVMEDMMDOASEASTNORTHEASTOPOFBROWINJUSTBROWSMYIWDDNVVFBERLINCLOCKOROYJNXDXSKKNTOFILEFTSU",
+          "move": [
+            0,
+            4,
+            23
+          ]
+        },
+        {
+          "score": -278.7507740594255,
+          "reading": "PGQGJYSWPJSVMEDMLDOASEASTNORTHEASTOPOFBROWINJUSTBROWSMYIQDDMVVFBERLINCLOCKOROYJPXDXSOKNTOFILEFTSU",
+          "move": [
+            1,
+            11,
+            21
+          ]
+        },
+        {
+          "score": -278.739530033507,
+          "reading": "PGVGJYSWPJSQMEDMLDOASEASTNORTHEASTOPOFBROWINJUSTBROWSMYIVDDMQQFBERLINCLOCKOROYJPXDXSOKNTOFILEFTSU",
+          "move": [
+            0,
+            12,
+            13
+          ]
+        },
+        {
+          "score": -278.7391517376667,
+          "reading": "PXVXJYSWPJSQMEDMLDOASEASTNORTHEASTOPOFBROWINJUSTBROWSMYIVDDMQQFBERLINCLOCKOROYJPGDGSOKNTOFILEFTSU",
+          "move": [
+            0,
+            5,
+            11
+          ]
+        }
+      ],
+      "parent_index": 35,
+      "setting": [
+        8,
+        27,
+        1,
+        11,
+        11
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 16
+        }
+      ],
+      "initial_reading": "PJQGJYGWPQSVBEZMMZNOSEASTNORTHEASTOPOFBROWINJUSTBROWSMYVWZZNVVKBERLINCLOCKORXYJNXZXRKKNTYFILEFTSU",
+      "initial_alphabets": [
+        "EFKPZGJURMBXQVTSCAONIHWDYL",
+        "DPCOAWHBRLUXEMKTNFYVJIGZSQ"
+      ],
+      "initial_lexical_score": -283.62448828653714,
+      "lexical_improvement": 4.885336548870441,
+      "fourgram_score": -232824
+    },
+    {
+      "reading": "WSDOALOFTKRRRUVRMUSTLEASTNORTHEASTWASBWYXMJBYGRIMLYEARNTOCLSZXVBERLINCLOCKSWASABQHFMXGCPITXIKQRCD",
+      "alphabets": [
+        "EQTHSVPAUXOFKGMLBNJICRZDYW",
+        "SKDVHYBPFTEZIJMURLGNQWXCAO"
+      ],
+      "lexical_score": -279.04864542200147,
+      "accepted_steps": 5,
+      "stop": "local optimum",
+      "labelled_evaluations": 870,
+      "distinct_readings_scored": 855,
+      "trajectory": [
+        {
+          "score": -283.21489553824523,
+          "reading": "WSDOALOFTGRRRUZRMUSTLEASTNORTHEASTWASBWYXMGBFPRIMLYEARNTOCLSVXZBERLINCLOCKSWASABQHGMXPCJWTXIWQTCD",
+          "move": null
+        },
+        {
+          "score": -280.9132825205684,
+          "reading": "WSDOALOFTPRRRUZRMUSTLEASTNORTHEASTWASBWYXMPBFGRIMLYEARNTOCLSVXZBERLINCLOCKSWASABQHPMXGCJWTXIWQTCD",
+          "move": [
+            0,
+            13,
+            18
+          ]
+        },
+        {
+          "score": -279.10539679188645,
+          "reading": "WSDOALOFTZRRRUZRMUSTLEASTNORTHEASTWASBWYXMPBYGRIMLYEARNTOCLSVXZBERLINCLOCKSWASABQHPMXGCJKTXIKQTCD",
+          "move": [
+            1,
+            10,
+            23
+          ]
+        },
+        {
+          "score": -279.0588383641615,
+          "reading": "WSDOALOFTKRRRUZRMUSTLEASTNORTHEASTWASBWYXMPBYGRIMLYEARNTOCLSVXZBERLINCLOCKSWASABQHFMXGCJITXIKQRCD",
+          "move": [
+            1,
+            4,
+            23
+          ]
+        },
+        {
+          "score": -279.0506116711834,
+          "reading": "WSDOALOFTKRRRUVRMUSTLEASTNORTHEASTWASBWYXMPBYGRIMLYEARNTOCLSZXVBERLINCLOCKSWASABQHFMXGCJITXIKQRCD",
+          "move": [
+            0,
+            5,
+            22
+          ]
+        },
+        {
+          "score": -279.04864542200147,
+          "reading": "WSDOALOFTKRRRUVRMUSTLEASTNORTHEASTWASBWYXMJBYGRIMLYEARNTOCLSZXVBERLINCLOCKSWASABQHFMXGCPITXIKQRCD",
+          "move": [
+            0,
+            6,
+            18
+          ]
+        }
+      ],
+      "parent_index": 27,
+      "setting": [
+        12,
+        13,
+        2,
+        13,
+        5
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 8
+        }
+      ],
+      "initial_reading": "WSDOALOFTGRRRUZRMUSTLEASTNORTHEASTWASBWYXMGBFPRIMLYEARNTOCLSVXZBERLINCLOCKSWASABQHGMXPCJWTXIWQTCD",
+      "initial_alphabets": [
+        "EQTHSZJAUXOFKPMLBNGICRVDYW",
+        "SKDVCYBPFTHZIJMURLGNQWXEAO"
+      ],
+      "initial_lexical_score": -283.21489553824523,
+      "lexical_improvement": 4.166250116243759,
+      "fourgram_score": -229000
+    },
+    {
+      "reading": "KTODOORSDEALLIFTOPRIDEASTNORTHEASTIGBWGFXOGJHRHLSGGVMKMOFGMGSBTBERLINCLOCKBYALLBUTHBWBOWIDNTENAGA",
+      "alphabets": [
+        "ELHCPABMYSZOWJGUKFXNIRVTQD",
+        "CXRYWDFGNHATIKQUOVSEJZMLBP"
+      ],
+      "lexical_score": -279.1252518549084,
+      "accepted_steps": 4,
+      "stop": "local optimum",
+      "labelled_evaluations": 725,
+      "distinct_readings_scored": 699,
+      "trajectory": [
+        {
+          "score": -279.12891955172466,
+          "reading": "KTODOORSDEALLIFTOPRIDEASTNORTHEASTIGBXGFQOGVHRHLSGGJZKZOFGZGSBTBERLINCLOCKBYALLBUTHBXBOXIDNTENAGA",
+          "move": null
+        },
+        {
+          "score": -279.1258464331177,
+          "reading": "KTODOORSDEALLIFTOPRIDEASTNORTHEASTIGBWGFQOGVHRHLSGGJZKZOFGZGSBTBERLINCLOCKBYALLBUTHBWBOWIDNTENAGA",
+          "move": [
+            0,
+            12,
+            24
+          ]
+        },
+        {
+          "score": -279.125253209286,
+          "reading": "KTODOORSDEALLIFTOPRIDEASTNORTHEASTIGBWGFQOGVHRHLSGGJMKMOFGMGSBTBERLINCLOCKBYALLBUTHBWBOWIDNTENAGA",
+          "move": [
+            0,
+            7,
+            10
+          ]
+        },
+        {
+          "score": -279.1252518638724,
+          "reading": "KTODOORSDEALLIFTOPRIDEASTNORTHEASTIGBWGFXOGVHRHLSGGJMKMOFGMGSBTBERLINCLOCKBYALLBUTHBWBOWIDNTENAGA",
+          "move": [
+            0,
+            18,
+            24
+          ]
+        },
+        {
+          "score": -279.1252518549084,
+          "reading": "KTODOORSDEALLIFTOPRIDEASTNORTHEASTIGBWGFXOGJHRHLSGGVMKMOFGMGSBTBERLINCLOCKBYALLBUTHBWBOWIDNTENAGA",
+          "move": [
+            0,
+            13,
+            22
+          ]
+        }
+      ],
+      "parent_index": 21,
+      "setting": [
+        11,
+        26,
+        1,
+        11,
+        7
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 2
+        }
+      ],
+      "initial_reading": "KTODOORSDEALLIFTOPRIDEASTNORTHEASTIGBXGFQOGVHRHLSGGJZKZOFGZGSBTBERLINCLOCKBYALLBUTHBXBOXIDNTENAGA",
+      "initial_alphabets": [
+        "ELHCPABZYSMOXVGUKFQNIRJTWD",
+        "CXRYWDFGNHATIKQUOVSEJZMLBP"
+      ],
+      "initial_lexical_score": -279.12891955172466,
+      "lexical_improvement": 0.0036676968162510093,
+      "fourgram_score": -230214
+    },
+    {
+      "reading": "SLTGWCXDMJXZHRGZDUTOBEASTNORTHEASTSWPHTXQKMDJMPBMBJMVZCNVUBHAVEBERLINCLOCKPLAINSSREHUEAIRYOFTHOUG",
+      "alphabets": [
+        "EYNIUZLKHRGVQDMCFXOTSBPWAJ",
+        "VUPNZECBHYQWMRJDLFSAOKGXTI"
+      ],
+      "lexical_score": -279.5566812974451,
+      "accepted_steps": 3,
+      "stop": "local optimum",
+      "labelled_evaluations": 580,
+      "distinct_readings_scored": 571,
+      "trajectory": [
+        {
+          "score": -279.5567940218994,
+          "reading": "SLTGWCXZQJXMHRGMZUTOBEASTNORTHEASTSWPHTXDKQZJQPBQBJQVMCNVUBHAVEBERLINCLOCKPLAINSSREHUEAIRYOFTHOUG",
+          "move": null
+        },
+        {
+          "score": -279.5566913037878,
+          "reading": "SLTGWCXZDJXMHRGMZUTOBEASTNORTHEASTSWPHTXQKDZJDPBDBJDVMCNVUBHAVEBERLINCLOCKPLAINSSREHUEAIRYOFTHOUG",
+          "move": [
+            0,
+            12,
+            14
+          ]
+        },
+        {
+          "score": -279.5566901665587,
+          "reading": "SLTGWCXMDJXZHRGZMUTOBEASTNORTHEASTSWPHTXQKDMJDPBDBJDVZCNVUBHAVEBERLINCLOCKPLAINSSREHUEAIRYOFTHOUG",
+          "move": [
+            0,
+            5,
+            13
+          ]
+        },
+        {
+          "score": -279.5566812974451,
+          "reading": "SLTGWCXDMJXZHRGZDUTOBEASTNORTHEASTSWPHTXQKMDJMPBMBJMVZCNVUBHAVEBERLINCLOCKPLAINSSREHUEAIRYOFTHOUG",
+          "move": [
+            0,
+            13,
+            14
+          ]
+        }
+      ],
+      "parent_index": 22,
+      "setting": [
+        12,
+        13,
+        1,
+        13,
+        9
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 3
+        }
+      ],
+      "initial_reading": "SLTGWCXZQJXMHRGMZUTOBEASTNORTHEASTSWPHTXDKQZJQPBQBJQVMCNVUBHAVEBERLINCLOCKPLAINSSREHUEAIRYOFTHOUG",
+      "initial_alphabets": [
+        "EYNIUMLKHRGVDZQCFXOTSBPWAJ",
+        "VUPNZECBHYQWMRJDLFSAOKGXTI"
+      ],
+      "initial_lexical_score": -279.5567940218994,
+      "lexical_improvement": 0.00011272445431131928,
+      "fourgram_score": -224544
+    },
+    {
+      "reading": "OGIVEMEXDHBUTCRUNNINGEASTNORTHEASTOJACKFKGWIFESTVVGDPUGEVBGJPVOBERLINCLOCKKYMUODLORUPVSYVWANDITIN",
+      "alphabets": [
+        "ECVONIWLYFATSZDQHUGRBKXPMJ",
+        "TVLOURXKWASNPDCEIFYBZQGJMH"
+      ],
+      "lexical_score": -280.131076483404,
+      "accepted_steps": 7,
+      "stop": "local optimum",
+      "labelled_evaluations": 1160,
+      "distinct_readings_scored": 1128,
+      "trajectory": [
+        {
+          "score": -283.4211194708962,
+          "reading": "OGIVEWRZDYBUTCRUNNINGEASTNORTHEASTOPACKFKGMILESTVVGDYUGVVBGPYVOBERLINCLOCKKXEUOLLORRYVSXFMANSITIN",
+          "move": null
+        },
+        {
+          "score": -282.2130976816226,
+          "reading": "OGIVEWEZDHBUTCRUNNINGEASTNORTHEASTOPACKFKGMILESTVVGDYUGVVBGPYVOBERLINCLOCKKXEUODLORRYVSXVMANSITIN",
+          "move": [
+            1,
+            6,
+            25
+          ]
+        },
+        {
+          "score": -281.3983660634442,
+          "reading": "OGIVEWEZDHBUTCRUNNINGEASTNORTHEASTOJACKFKGMILESTVVGDYUGVVBGJYVOBERLINCLOCKKXEUODLORRYVSXVMANSITIN",
+          "move": [
+            0,
+            13,
+            25
+          ]
+        },
+        {
+          "score": -281.2608402604358,
+          "reading": "OGIVEWEZDHBUTCRUNNINGEASTNORTHEASTOJACKFKGMIFESTVVGDYUGEVBGJYVOBERLINCLOCKKXWUODLORUYVSXVMANDITIN",
+          "move": [
+            1,
+            13,
+            15
+          ]
+        },
+        {
+          "score": -280.16302530171345,
+          "reading": "OGIVEMEZDHBUTCRUNNINGEASTNORTHEASTOJACKFKGWIFESTVVGDYUGEVBGJYVOBERLINCLOCKKXMUODLORUYVSXVWANDITIN",
+          "move": [
+            0,
+            6,
+            24
+          ]
+        },
+        {
+          "score": -280.13136648806477,
+          "reading": "OGIVEMEZDHBUTCRUNNINGEASTNORTHEASTOJACKFKGWIFESTVVGDPUGEVBGJPVOBERLINCLOCKKXMUODLORUPVSXVWANDITIN",
+          "move": [
+            0,
+            13,
+            23
+          ]
+        },
+        {
+          "score": -280.13107752925356,
+          "reading": "OGIVEMEXDHBUTCRUNNINGEASTNORTHEASTOJACKFKGWIFESTVVGDPUGEVBGJPVOBERLINCLOCKKZMUODLORUPVSZVWANDITIN",
+          "move": [
+            0,
+            8,
+            22
+          ]
+        },
+        {
+          "score": -280.131076483404,
+          "reading": "OGIVEMEXDHBUTCRUNNINGEASTNORTHEASTOJACKFKGWIFESTVVGDPUGEVBGJPVOBERLINCLOCKKYMUODLORUPVSYVWANDITIN",
+          "move": [
+            0,
+            8,
+            13
+          ]
+        }
+      ],
+      "parent_index": 29,
+      "setting": [
+        12,
+        70,
+        1,
+        22,
+        15
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 10
+        }
+      ],
+      "initial_reading": "OGIVEWRZDYBUTCRUNNINGEASTNORTHEASTOPACKFKGMILESTVVGDYUGVVBGPYVOBERLINCLOCKKXEUOLLORRYVSXFMANSITIN",
+      "initial_alphabets": [
+        "ECVONIMLXFATSJDQHUGRBKZYWP",
+        "TVLOURHKWASNPECDIFYBZQGJMX"
+      ],
+      "initial_lexical_score": -283.4211194708962,
+      "lexical_improvement": 3.2900429874921997,
+      "fourgram_score": -239642
+    },
+    {
+      "reading": "SSNOTWAYTOYXDUOXBUSTBEASTNORTHEASTSPOTFZKGKYXPBPWJOBAXRVQFBFXBQBERLINCLOCKOFGODPARTBYMEANVEGLDRFV",
+      "alphabets": [
+        "EDTVSFJAULOQRPGBYCKMWXHNZI",
+        "SKHDOZBEFAUMNICTRLGXQWJVPY"
+      ],
+      "lexical_score": -280.36022698245483,
+      "accepted_steps": 6,
+      "stop": "local optimum",
+      "labelled_evaluations": 1015,
+      "distinct_readings_scored": 997,
+      "trajectory": [
+        {
+          "score": -283.44611161022607,
+          "reading": "SSNOTWAYTOYQDUOQJUSTBEASTNORTHEASTSPOTFMKGKYDPBPWSOBAQRXAXBDQBJBERLINCLOCKOFGODPARTBRZEANXMGBDRXX",
+          "move": null
+        },
+        {
+          "score": -282.5000106751068,
+          "reading": "SSNOTWAYTOYQDUOQJUSTBEASTNORTHEASTSPOTFZKGKYDPBPWSOBAQRXAXBDQBJBERLINCLOCKOFGODPARTBRMEANXZGBDRXX",
+          "move": [
+            0,
+            19,
+            24
+          ]
+        },
+        {
+          "score": -280.61427267733035,
+          "reading": "SSNOTWAYTOYQDUOQBUSTBEASTNORTHEASTSPOTFZKGKYNPBPWSOBAQRXJXBFQBJBERLINCLOCKOFGODPARTBYMEANXZGJDRXX",
+          "move": [
+            1,
+            9,
+            13
+          ]
+        },
+        {
+          "score": -280.55135574551707,
+          "reading": "SSNOTWAYTOYQDUOQBUSTBEASTNORTHEASTSPOTFZKGKYNPBPWSOBAQRVJVBFQBJBERLINCLOCKOFGODPARTBYMEANVZGJDRVV",
+          "move": [
+            0,
+            3,
+            6
+          ]
+        },
+        {
+          "score": -280.38264362383023,
+          "reading": "SSNOTWAYTOYQDUOQBUSTBEASTNORTHEASTSPOTFZKGKYQPBPWXOBAQRVJFBFQBJBERLINCLOCKOFGODPARTBYMEANVEGLDRFV",
+          "move": [
+            1,
+            7,
+            9
+          ]
+        },
+        {
+          "score": -280.36829662992074,
+          "reading": "SSNOTWAYTOYXDUOXBUSTBEASTNORTHEASTSPOTFZKGKYXPBPWQOBAXRVJFBFXBJBERLINCLOCKOFGODPARTBYMEANVEGLDRFV",
+          "move": [
+            0,
+            6,
+            21
+          ]
+        },
+        {
+          "score": -280.36022698245483,
+          "reading": "SSNOTWAYTOYXDUOXBUSTBEASTNORTHEASTSPOTFZKGKYXPBPWJOBAXRVQFBFXBQBERLINCLOCKOFGODPARTBYMEANVEGLDRFV",
+          "move": [
+            0,
+            6,
+            11
+          ]
+        }
+      ],
+      "parent_index": 31,
+      "setting": [
+        12,
+        13,
+        2,
+        7,
+        11
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 12
+        }
+      ],
+      "initial_reading": "SSNOTWAYTOYQDUOQJUSTBEASTNORTHEASTSPOTFMKGKYDPBPWSOBAQRXAXBDQBJBERLINCLOCKOFGODPARTBRZEANXMGBDRXX",
+      "initial_alphabets": [
+        "EDTXSFVAULOJRPGBYCKZWQHNMI",
+        "SKHDOZBAFIUMNECTRLGXQWJVPY"
+      ],
+      "initial_lexical_score": -283.44611161022607,
+      "lexical_improvement": 3.085884627771236,
+      "fourgram_score": -232912
+    },
+    {
+      "reading": "OKBROWELSOFFHADFIRSTBEASTNORTHEASTOGOSVWAMVJUPKEVAMYOFVDOUBTKQGBERLINCLOCKSUNXMKJBAFBZIWZLBJTWUPP",
+      "alphabets": [
+        "EKQARMDJVLFWGTSZONIPHUYXBC",
+        "KEBVIJXRQZACSTWNOFYDULGPMH"
+      ],
+      "lexical_score": -280.4766359098197,
+      "accepted_steps": 9,
+      "stop": "local optimum",
+      "labelled_evaluations": 1450,
+      "distinct_readings_scored": 1420,
+      "trajectory": [
+        {
+          "score": -282.7463810320851,
+          "reading": "OKBROWELSOFFHADFIRSTBEASTNORTHEASTOMOSJWAPJVPZKEJAPYOFJDOUBTKGMBERLINCLOCKSUNQPKVBZFBXIWXLBVQWWZZ",
+          "move": null
+        },
+        {
+          "score": -281.740636997558,
+          "reading": "OKBROWELSOFFHADFIRSTBEASTNORTHEASTOPOSJWAMJVMZKEJAMYOFJDOUBTKGPBERLINCLOCKSUNQMKVBZFBXIWXLBVQWWZZ",
+          "move": [
+            0,
+            5,
+            12
+          ]
+        },
+        {
+          "score": -281.0536397799703,
+          "reading": "OKBROWELSOFFHADFIRSTBEASTNORTHEASTOPOSJWAMJVMZKEJAMYOFJDOUBTKQPBERLINCLOCKSUNGMKVBZFBXIWXLBVGWWZZ",
+          "move": [
+            0,
+            2,
+            23
+          ]
+        },
+        {
+          "score": -280.988286114131,
+          "reading": "OKBROWELSOFFHADFIRSTBEASTNORTHEASTOPOSVWAMVJMZKEVAMYOFVDOUBTKQPBERLINCLOCKSUNGMKJBZFBXIWXLBJGWWZZ",
+          "move": [
+            0,
+            7,
+            8
+          ]
+        },
+        {
+          "score": -280.95608695960306,
+          "reading": "OKBROWELSOFFHADFIRSTBEASTNORTHEASTOPOSVWAMVZMJKEVAMYOFVDOUBTKQPBERLINCLOCKSUNGMKZBJFBXIWXLBZGWWJJ",
+          "move": [
+            0,
+            7,
+            19
+          ]
+        },
+        {
+          "score": -280.9537410735131,
+          "reading": "OKBROWELSOFFHADFIRSTBEASTNORTHEASTOPOSVWAMVZUJKEVAMYOFVDOUBTKQPBERLINCLOCKSUNGMKZBAFBXIWXLBZTWUJJ",
+          "move": [
+            1,
+            1,
+            11
+          ]
+        },
+        {
+          "score": -280.5309220587764,
+          "reading": "OKBROWELSOFFHADFIRSTBEASTNORTHEASTOJOSVWAMVZUPKEVAMYOFVDOUBTKQJBERLINCLOCKSUNGMKZBAFBXIWXLBZTWUPP",
+          "move": [
+            0,
+            12,
+            19
+          ]
+        },
+        {
+          "score": -280.4767397641812,
+          "reading": "OKBROWELSOFFHADFIRSTBEASTNORTHEASTOGOSVWAMVZUPKEVAMYOFVDOUBTKQGBERLINCLOCKSUNJMKZBAFBXIWXLBZTWUPP",
+          "move": [
+            0,
+            12,
+            23
+          ]
+        },
+        {
+          "score": -280.4766384306814,
+          "reading": "OKBROWELSOFFHADFIRSTBEASTNORTHEASTOGOSVWAMVZUPKEVAMYOFVDOUBTKQGBERLINCLOCKSUNXMKZBAFBJIWJLBZTWUPP",
+          "move": [
+            0,
+            15,
+            23
+          ]
+        },
+        {
+          "score": -280.4766359098197,
+          "reading": "OKBROWELSOFFHADFIRSTBEASTNORTHEASTOGOSVWAMVJUPKEVAMYOFVDOUBTKQGBERLINCLOCKSUNXMKJBAFBZIWZLBJTWUPP",
+          "move": [
+            0,
+            7,
+            15
+          ]
+        }
+      ],
+      "parent_index": 25,
+      "setting": [
+        12,
+        69,
+        1,
+        22,
+        2
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 6
+        }
+      ],
+      "initial_reading": "OKBROWELSOFFHADFIRSTBEASTNORTHEASTOMOSJWAPJVPZKEJAPYOFJDOUBTKGMBERLINCLOCKSUNQPKVBZFBXIWXLBVQWWZZ",
+      "initial_alphabets": [
+        "EKGARPDVJLFWMTSXONIZHUYQBC",
+        "KCBVIJXRQZAESTWNOFYDULGPMH"
+      ],
+      "initial_lexical_score": -282.7463810320851,
+      "lexical_improvement": 2.2697451222653626,
+      "fourgram_score": -240176
+    },
+    {
+      "reading": "SHMEALSHOOIHAVEHYXINCEASTNORTHEASTSSXCQBHHXHDCVJAWHATHOWDECKSGOBERLINCLOCKERMOUTHASSUPTNFPUFFGGAP",
+      "alphabets": [
+        "EUGHXLQBWTSFCPONIMKRZDAYJV",
+        "UEWRBJQZSIOTPMLAXFYKCDGHNV"
+      ],
+      "lexical_score": -280.5161666466202,
+      "accepted_steps": 4,
+      "stop": "local optimum",
+      "labelled_evaluations": 725,
+      "distinct_readings_scored": 707,
+      "trajectory": [
+        {
+          "score": -286.2245206893936,
+          "reading": "SHMEALSHOOIHAVEHJXINCEASTNORTHEASTSSXCGBHHXHDCVFAWHATHOWDECKSQOBERLINCLOCKERMOUTHASSUPTNZPUZZQQAP",
+          "move": null
+        },
+        {
+          "score": -280.5782722937441,
+          "reading": "SHMEALSHOOIHAVEHJXINCEASTNORTHEASTSSXCQBHHXHDCVFAWHATHOWDECKSGOBERLINCLOCKERMOUTHASSUPTNZPUZZGGAP",
+          "move": [
+            0,
+            2,
+            6
+          ]
+        },
+        {
+          "score": -280.522549086335,
+          "reading": "SHMEALSHOOIHAVEHJXINCEASTNORTHEASTSSXCQBHHXHDCVZAWHATHOWDECKSGOBERLINCLOCKERMOUTHASSUPTNFPUFFGGAP",
+          "move": [
+            0,
+            11,
+            24
+          ]
+        },
+        {
+          "score": -280.5161671462501,
+          "reading": "SHMEALSHOOIHAVEHZXINCEASTNORTHEASTSSXCQBHHXHDCVJAWHATHOWDECKSGOBERLINCLOCKERMOUTHASSUPTNFPUFFGGAP",
+          "move": [
+            0,
+            23,
+            24
+          ]
+        },
+        {
+          "score": -280.5161666466202,
+          "reading": "SHMEALSHOOIHAVEHYXINCEASTNORTHEASTSSXCQBHHXHDCVJAWHATHOWDECKSGOBERLINCLOCKERMOUTHASSUPTNFPUFFGGAP",
+          "move": [
+            0,
+            20,
+            23
+          ]
+        }
+      ],
+      "parent_index": 15,
+      "setting": [
+        12,
+        69,
+        1,
+        22,
+        4
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 16
+        }
+      ],
+      "initial_reading": "SHMEALSHOOIHAVEHJXINCEASTNORTHEASTSSXCGBHHXHDCVFAWHATHOWDECKSQOBERLINCLOCKERMOUTHASSUPTNZPUZZQQAP",
+      "initial_alphabets": [
+        "EUQHXLGBWTSZCPONIMKRYDAJFV",
+        "UEWRBJQZSIOTPMLAXFYKCDGHNV"
+      ],
+      "initial_lexical_score": -286.2245206893936,
+      "lexical_improvement": 5.708354042773408,
+      "fourgram_score": -218290
+    },
+    {
+      "reading": "EYREVGTIFHDXRQMXXCHPLEASTNORTHEASTEADYTWOBCVFVJGYOBSEXGENTLYTHEBERLINCLOCKJJKRPUTALLPMVQHDAGWJDRM",
+      "alphabets": [
+        "EPHVCLBWRTSUKAFYMONIXGJDZQ",
+        "OPMRZLIUSQKHCDTXBFYJEWGNAV"
+      ],
+      "lexical_score": -281.3228777513918,
+      "accepted_steps": 5,
+      "stop": "local optimum",
+      "labelled_evaluations": 870,
+      "distinct_readings_scored": 854,
+      "trajectory": [
+        {
+          "score": -294.5845040584976,
+          "reading": "EYREMUTIFHDQRGVQQCHPLEASTNORTHEASTEADYTWOBCMFMZUYOBSEQUENTLYTHEBERLINCLOCKZZKRPXTALLPVMGHDAUWZDRV",
+          "move": null
+        },
+        {
+          "score": -283.8662709935884,
+          "reading": "EYREMGTIFHDQRUVQQCHPLEASTNORTHEASTEADYTWOBCMFMZGYOBSEQGENTLYTHEBERLINCLOCKZZKRPXTALLPVMUHDAGWZDRV",
+          "move": [
+            0,
+            21,
+            25
+          ]
+        },
+        {
+          "score": -282.1603392140768,
+          "reading": "EYREMGTIFHDQRXVQQCHPLEASTNORTHEASTEADYTWOBCMFMZGYOBSEQGENTLYTHEBERLINCLOCKZZKRPUTALLPVMXHDAGWZDRV",
+          "move": [
+            0,
+            11,
+            25
+          ]
+        },
+        {
+          "score": -281.67699178736194,
+          "reading": "EYREMGTIFHDXRQVXXCHPLEASTNORTHEASTEADYTWOBCMFMZGYOBSEXGENTLYTHEBERLINCLOCKZZKRPUTALLPVMQHDAGWZDRV",
+          "move": [
+            0,
+            20,
+            25
+          ]
+        },
+        {
+          "score": -281.32318350027896,
+          "reading": "EYREVGTIFHDXRQMXXCHPLEASTNORTHEASTEADYTWOBCVFVZGYOBSEXGENTLYTHEBERLINCLOCKZZKRPUTALLPMVQHDAGWZDRM",
+          "move": [
+            0,
+            3,
+            16
+          ]
+        },
+        {
+          "score": -281.3228777513918,
+          "reading": "EYREVGTIFHDXRQMXXCHPLEASTNORTHEASTEADYTWOBCVFVJGYOBSEXGENTLYTHEBERLINCLOCKJJKRPUTALLPMVQHDAGWJDRM",
+          "move": [
+            0,
+            22,
+            24
+          ]
+        }
+      ],
+      "parent_index": 12,
+      "setting": [
+        12,
+        69,
+        1,
+        22,
+        1
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 13
+        }
+      ],
+      "initial_reading": "EYREMUTIFHDQRGVQQCHPLEASTNORTHEASTEADYTWOBCMFMZUYOBSEQUENTLYTHEBERLINCLOCKZZKRPXTALLPVMGHDAUWZDRV",
+      "initial_alphabets": [
+        "EPHMCLBWRTSXKAFYVONIQUZDJG",
+        "OPMRZLIUSQKHCDTXBFYJEWGNAV"
+      ],
+      "initial_lexical_score": -294.5845040584976,
+      "lexical_improvement": 13.261626307105814,
+      "fourgram_score": -232343
+    },
+    {
+      "reading": "TFMGPUOBSERVEAKWIGINLEASTNORTHEASTEPSAWMYFRIENDXNWFHKVNKCQYHYQOBERLINCLOCKSVADOUMNUYHJIMPLIIIEEQU",
+      "alphabets": [
+        "EFPUQYKWGXODNTISRHLAVJMCZB",
+        "KZCBMGDQAJUWEORPLTHVNFXYSI"
+      ],
+      "lexical_score": -281.49414457690864,
+      "accepted_steps": 6,
+      "stop": "local optimum",
+      "labelled_evaluations": 1015,
+      "distinct_readings_scored": 997,
+      "trajectory": [
+        {
+          "score": -283.8559186477374,
+          "reading": "TFMXPZOBSERVEAKWIXINLEASTNORTHEASTEPSAWMYFRIENDUNWFHKVNPCJYHYJOBERLINCLOCKSVSDOZMNWFHGIMPLIIIEJJZ",
+          "move": null
+        },
+        {
+          "score": -283.12104007977734,
+          "reading": "TFMGPZOBSERVEAKWIGINLEASTNORTHEASTEPSAWMYFRIENDUNWFHKVNPCJYHYJOBERLINCLOCKSVSDOZMNWFHXIMPLIIIEJJZ",
+          "move": [
+            0,
+            8,
+            21
+          ]
+        },
+        {
+          "score": -282.72559234251327,
+          "reading": "TFMGPUOBSERVEAKWIGINLEASTNORTHEASTEPSAWMYFRIENDZNWFHKVNPCJYHYJOBERLINCLOCKSVSDOUMNWFHXIMPLIIIEJJU",
+          "move": [
+            0,
+            3,
+            9
+          ]
+        },
+        {
+          "score": -282.4759291715528,
+          "reading": "TFMGPUOBSERVEAKWIGINLEASTNORTHEASTEPSAWMYFRIENDZNWFHKVNPCQYHYQOBERLINCLOCKSVSDOUMNWFHXIMPLIIIEQQU",
+          "move": [
+            0,
+            4,
+            24
+          ]
+        },
+        {
+          "score": -281.494556243097,
+          "reading": "TFMGPUOBSERVEAKWIGINLEASTNORTHEASTEPSAWMYFRIENDZNWFHKVNKCQYHYQOBERLINCLOCKSVADOUMNUYHXIMPLIIIEEQU",
+          "move": [
+            1,
+            2,
+            6
+          ]
+        },
+        {
+          "score": -281.49414596798135,
+          "reading": "TFMGPUOBSERVEAKWIGINLEASTNORTHEASTEPSAWMYFRIENDXNWFHKVNKCQYHYQOBERLINCLOCKSVADOUMNUYHZIMPLIIIEEQU",
+          "move": [
+            0,
+            9,
+            21
+          ]
+        },
+        {
+          "score": -281.49414457690864,
+          "reading": "TFMGPUOBSERVEAKWIGINLEASTNORTHEASTEPSAWMYFRIENDXNWFHKVNKCQYHYQOBERLINCLOCKSVADOUMNUYHJIMPLIIIEEQU",
+          "move": [
+            0,
+            21,
+            24
+          ]
+        }
+      ],
+      "parent_index": 37,
+      "setting": [
+        12,
+        25,
+        2,
+        5,
+        13
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 18
+        }
+      ],
+      "initial_reading": "TFMXPZOBSERVEAKWIXINLEASTNORTHEASTEPSAWMYFRIENDUNWFHKVNPCJYHYJOBERLINCLOCKSVSDOZMNWFHGIMPLIIIEJJZ",
+      "initial_alphabets": [
+        "EFPZJYKWXUODNTISRHLAVGMCQB",
+        "KZDBMGCQAJUWEORPLTHVNFXYSI"
+      ],
+      "initial_lexical_score": -283.8559186477374,
+      "lexical_improvement": 2.3617740708287442,
+      "fourgram_score": -229325
+    },
+    {
+      "reading": "ELFATHATMAULATMUDVOFLEASTNORTHEASTMMYGCUTTEPZEYKPMNEWFPXDJNHGEMBERLINCLOCKTHEIRXPIOTIUPMHGRDWKCAP",
+      "alphabets": [
+        "ERMZQLITSHABDXGUVFONKYCWJP",
+        "OTXFSMBWGJQADRLZNHYKPECUIV"
+      ],
+      "lexical_score": -281.6391182514723,
+      "accepted_steps": 7,
+      "stop": "local optimum",
+      "labelled_evaluations": 1160,
+      "distinct_readings_scored": 1129,
+      "trajectory": [
+        {
+          "score": -283.42794546507815,
+          "reading": "ELFATHATPAULATPUAXOFLEASTNORTHEASTPPGYCUTTEMWEGKMPNEZFMQAVNTYEPBERLINCLOCKTHEIRQMIKTJUMPHYRDZKVAM",
+          "move": null
+        },
+        {
+          "score": -282.1057266322713,
+          "reading": "ELFATHATPAULATPUDXOFLEASTNORTHEASTPPGYCUTTEMWEGKMPNEZFMQDVNHYEPBERLINCLOCKTHEIRQMIOTIUMPHYRDZKCAM",
+          "move": [
+            1,
+            22,
+            24
+          ]
+        },
+        {
+          "score": -281.8401623841062,
+          "reading": "ELFATHATMAULATMUDXOFLEASTNORTHEASTMMGYCUTTEPWEGKPMNEZFPQDVNHYEMBERLINCLOCKTHEIRQPIOTIUPMHYRDZKCAP",
+          "move": [
+            0,
+            2,
+            25
+          ]
+        },
+        {
+          "score": -281.69152140902173,
+          "reading": "ELFATHATMAULATMUDXOFLEASTNORTHEASTMMYGCUTTEPWEYKPMNEZFPQDVNHGEMBERLINCLOCKTHEIRQPIOTIUPMHGRDZKCAP",
+          "move": [
+            0,
+            14,
+            21
+          ]
+        },
+        {
+          "score": -281.65889316424034,
+          "reading": "ELFATHATMAULATMUDXOFLEASTNORTHEASTMMYGCUTTEPZEYKPMNEWFPQDVNHGEMBERLINCLOCKTHEIRQPIOTIUPMHGRDWKCAP",
+          "move": [
+            0,
+            3,
+            23
+          ]
+        },
+        {
+          "score": -281.6395485992066,
+          "reading": "ELFATHATMAULATMUDVOFLEASTNORTHEASTMMYGCUTTEPZEYKPMNEWFPQDXNHGEMBERLINCLOCKTHEIRQPIOTIUPMHGRDWKCAP",
+          "move": [
+            0,
+            16,
+            24
+          ]
+        },
+        {
+          "score": -281.63911915249895,
+          "reading": "ELFATHATMAULATMUDVOFLEASTNORTHEASTMMYGCUTTEPZEYKPMNEWFPXDQNHGEMBERLINCLOCKTHEIRXPIOTIUPMHGRDWKCAP",
+          "move": [
+            0,
+            13,
+            24
+          ]
+        },
+        {
+          "score": -281.6391182514723,
+          "reading": "ELFATHATMAULATMUDVOFLEASTNORTHEASTMMYGCUTTEPZEYKPMNEWFPXDJNHGEMBERLINCLOCKTHEIRXPIOTIUPMHGRDWKCAP",
+          "move": [
+            0,
+            4,
+            24
+          ]
+        }
+      ],
+      "parent_index": 30,
+      "setting": [
+        4,
+        25,
+        1,
+        12,
+        24
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 11
+        }
+      ],
+      "initial_reading": "ELFATHATPAULATPUAXOFLEASTNORTHEASTPPGYCUTTEMWEGKMPNEZFMQAVNTYEPBERLINCLOCKTHEIRQMIKTJUMPHYRDZKVAM",
+      "initial_alphabets": [
+        "ERPWJLITSHABDQYUXFONKGCZVM",
+        "OTXFSMBWGJQADRLZNHYKPEIUCV"
+      ],
+      "initial_lexical_score": -283.42794546507815,
+      "lexical_improvement": 1.7888272136058276,
+      "fourgram_score": -249017
+    },
+    {
+      "reading": "OORDWJMGFAPYGREYMUSTLEASTNORTHEASTOFOXHISWAXYVXZHDVXUYAEPJLXKHMBERLINCLOCKHZJJFXGRJYMKEFORHOOPSST",
+      "alphabets": [
+        "ECHGUJBVQKONRDFZXALPIMTSYW",
+        "HXQUEPMIWLOBVDKTRFYCASGNZJ"
+      ],
+      "lexical_score": -281.8478640519498,
+      "accepted_steps": 4,
+      "stop": "local optimum",
+      "labelled_evaluations": 725,
+      "distinct_readings_scored": 712,
+      "trajectory": [
+        {
+          "score": -284.08492220236883,
+          "reading": "OORQWZMGFADYGREYMUSTLEASTNORTHEASTOFOXHISWAXYPXJHQPXUYAEDZLXKHMBERLINCLOCKHJZZFXGRZYMKEFORHOODSST",
+          "move": null
+        },
+        {
+          "score": -281.85072375217,
+          "reading": "OORQWZMGFAPYGREYMUSTLEASTNORTHEASTOFOXHISWAXYDXJHQDXUYAEPZLXKHMBERLINCLOCKHJZZFXGRZYMKEFORHOOPSST",
+          "move": [
+            0,
+            7,
+            19
+          ]
+        },
+        {
+          "score": -281.84835119360446,
+          "reading": "OORDWZMGFAPYGREYMUSTLEASTNORTHEASTOFOXHISWAXYQXJHDQXUYAEPZLXKHMBERLINCLOCKHJZZFXGRZYMKEFORHOOPSST",
+          "move": [
+            0,
+            7,
+            13
+          ]
+        },
+        {
+          "score": -281.84786665136863,
+          "reading": "OORDWZMGFAPYGREYMUSTLEASTNORTHEASTOFOXHISWAXYVXJHDVXUYAEPZLXKHMBERLINCLOCKHJZZFXGRZYMKEFORHOOPSST",
+          "move": [
+            0,
+            7,
+            8
+          ]
+        },
+        {
+          "score": -281.8478640519498,
+          "reading": "OORDWJMGFAPYGREYMUSTLEASTNORTHEASTOFOXHISWAXYVXZHDVXUYAEPJLXKHMBERLINCLOCKHZJJFXGRJYMKEFORHOOPSST",
+          "move": [
+            0,
+            5,
+            15
+          ]
+        }
+      ],
+      "parent_index": 39,
+      "setting": [
+        12,
+        68,
+        1,
+        22,
+        8
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 20
+        }
+      ],
+      "initial_reading": "OORQWZMGFADYGREYMUSTLEASTNORTHEASTOFOXHISWAXYPXJHQPXUYAEDZLXKHMBERLINCLOCKHJZZFXGRZYMKEFORHOODSST",
+      "initial_alphabets": [
+        "ECHGUZBPVKONRQFJXALDIMTSYW",
+        "HXQUEPMIWLOBVDKTRFYCASGNZJ"
+      ],
+      "initial_lexical_score": -284.08492220236883,
+      "lexical_improvement": 2.2370581504190454,
+      "fourgram_score": -224825
+    },
+    {
+      "reading": "OFHEAGOHMWYYPJFYKXFIDEASTNORTHEASTOPKAYRXIXKXNFIVEISAYFCMLDDOWNBERLINCLOCKAYXJMVDPUSHCREADYTHEDOC",
+      "alphabets": [
+        "EIMFWZKYXHLQUGRPVBTASCDOJN",
+        "PUWLIBRQFXYCJKAMSTGZEDHOVN"
+      ],
+      "lexical_score": -282.11736037438914,
+      "accepted_steps": 1,
+      "stop": "local optimum",
+      "labelled_evaluations": 290,
+      "distinct_readings_scored": 285,
+      "trajectory": [
+        {
+          "score": -282.1173621673241,
+          "reading": "OFHEAGOHMWYYPZFYKXFIDEASTNORTHEASTOPKAYRXIXKXNFIVEISAYFCMLDDOWNBERLINCLOCKAYXZMVDPUSHCREADYTHEDOC",
+          "move": null
+        },
+        {
+          "score": -282.11736037438914,
+          "reading": "OFHEAGOHMWYYPJFYKXFIDEASTNORTHEASTOPKAYRXIXKXNFIVEISAYFCMLDDOWNBERLINCLOCKAYXJMVDPUSHCREADYTHEDOC",
+          "move": [
+            0,
+            5,
+            24
+          ]
+        }
+      ],
+      "parent_index": 24,
+      "setting": [
+        12,
+        70,
+        2,
+        18,
+        13
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 5
+        }
+      ],
+      "initial_reading": "OFHEAGOHMWYYPZFYKXFIDEASTNORTHEASTOPKAYRXIXKXNFIVEISAYFCMLDDOWNBERLINCLOCKAYXZMVDPUSHCREADYTHEDOC",
+      "initial_alphabets": [
+        "EIMFWJKYXHLQUGRPVBTASCDOZN",
+        "PUWLIBRQFXYCJKAMSTGZEDHOVN"
+      ],
+      "initial_lexical_score": -282.1173621673241,
+      "lexical_improvement": 1.7929349382939108e-06,
+      "fourgram_score": -220624
+    },
+    {
+      "reading": "MMFMAZYQCRTXNDJTIREDLEASTNORTHEASTEPSVSHJIGVWLYIKMIXATITLOOKCAWBERLINCLOCKSFTBPWBMOKKGQDOSSYOUFOR",
+      "alphabets": [
+        "EHPZAXJFRBOUNMICYKTVSGWLDQ",
+        "HLXSNGZPECJKUOABWTDRQFMYVI"
+      ],
+      "lexical_score": -282.64792640602616,
+      "accepted_steps": 10,
+      "stop": "local optimum",
+      "labelled_evaluations": 1595,
+      "distinct_readings_scored": 1565,
+      "trajectory": [
+        {
+          "score": -297.278786732466,
+          "reading": "GGWGAQLVCRTXNFDTIREFLEASTNORTHEASTEPSJSHFIZJMLYIKGILATITLOOKCAMBERLINCLOCKSWTBPQBXUKKZVFOSSYOUROR",
+          "move": null
+        },
+        {
+          "score": -289.50673598564265,
+          "reading": "GGWGAQLVCRTXNDFTIREDLEASTNORTHEASTEPSJSHDIZJMLYIKGILATITLOOKCAMBERLINCLOCKSWTBPQBXUKKZVDOSSYOUROR",
+          "move": [
+            0,
+            6,
+            24
+          ]
+        },
+        {
+          "score": -285.39623042248826,
+          "reading": "GGMGAQLVCRTXNDFTIREDLEASTNORTHEASTEPSJSHDIZJWLYIKGILATITLOOKCAWBERLINCLOCKSMTBPQBXUKKZVDOSSYOUROR",
+          "move": [
+            0,
+            7,
+            22
+          ]
+        },
+        {
+          "score": -283.91284849037885,
+          "reading": "GGMGAQDVCRTXNDFTIREDLEASTNORTHEASTEPSJSHDIZJWLYIKGILATITLOOKCAWBERLINCLOCKSMTBPABXOKKZVDOSSYOUMOR",
+          "move": [
+            1,
+            9,
+            10
+          ]
+        },
+        {
+          "score": -282.89731511633204,
+          "reading": "GGFGAQDVCRTXNDMTIREDLEASTNORTHEASTEPSJSHDIZJWLYIKGILATITLOOKCAWBERLINCLOCKSFTBPABXOKKZVDOSSYOUFOR",
+          "move": [
+            0,
+            6,
+            7
+          ]
+        },
+        {
+          "score": -282.8886995201895,
+          "reading": "GGFGAQYVCRTXNDMTIREDLEASTNORTHEASTEPSJSHMIZJWLYIKGIXATITLOOKCAWBERLINCLOCKSFTBPWBGOKKZVDOSSYOUFOR",
+          "move": [
+            1,
+            2,
+            10
+          ]
+        },
+        {
+          "score": -282.6582407183319,
+          "reading": "MMFMAQYVCRTXNDGTIREDLEASTNORTHEASTEPSJSHGIZJWLYIKMIXATITLOOKCAWBERLINCLOCKSFTBPWBMOKKZVDOSSYOUFOR",
+          "move": [
+            0,
+            6,
+            13
+          ]
+        },
+        {
+          "score": -282.64967107404493,
+          "reading": "MMFMAZYVCRTXNDGTIREDLEASTNORTHEASTEPSJSHGIQJWLYIKMIXATITLOOKCAWBERLINCLOCKSFTBPWBMOKKQVDOSSYOUFOR",
+          "move": [
+            0,
+            3,
+            21
+          ]
+        },
+        {
+          "score": -282.6489734615673,
+          "reading": "MMFMAZYGCRTXNDVTIREDLEASTNORTHEASTEPSJSHVIQJWLYIKMIXATITLOOKCAWBERLINCLOCKSFTBPWBMOKKQGDOSSYOUFOR",
+          "move": [
+            0,
+            6,
+            25
+          ]
+        },
+        {
+          "score": -282.64893653731616,
+          "reading": "MMFMAZYGCRTXNDJTIREDLEASTNORTHEASTEPSVSHJIQVWLYIKMIXATITLOOKCAWBERLINCLOCKSFTBPWBMOKKQGDOSSYOUFOR",
+          "move": [
+            0,
+            6,
+            19
+          ]
+        },
+        {
+          "score": -282.64792640602616,
+          "reading": "MMFMAZYQCRTXNDJTIREDLEASTNORTHEASTEPSVSHJIGVWLYIKMIXATITLOOKCAWBERLINCLOCKSFTBPWBMOKKGQDOSSYOUFOR",
+          "move": [
+            0,
+            21,
+            25
+          ]
+        }
+      ],
+      "parent_index": 19,
+      "setting": [
+        12,
+        27,
+        2,
+        5,
+        13
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 20
+        }
+      ],
+      "initial_reading": "GGWGAQLVCRTXNFDTIREFLEASTNORTHEASTEPSJSHFIZJMLYIKGILATITLOOKCAMBERLINCLOCKSWTBPQBXUKKZVFOSSYOUROR",
+      "initial_alphabets": [
+        "EHPQAXDWRBOUNGICYKTJSZMLFV",
+        "HLJSNGZPEXCKUOABWTDRQFMYVI"
+      ],
+      "initial_lexical_score": -297.278786732466,
+      "lexical_improvement": 14.630860326439858,
+      "fourgram_score": -233672
+    },
+    {
+      "reading": "OEIIUSDPGCFYNNAYJUSTLEASTNORTHEASTOMEAXRWHHDFFYGOCLHVYZHHLLUMPBBERLINCLOCKEDISVJBNRSEEAREASMOONLI",
+      "alphabets": [
+        "EQNIUWDHAJRPTSGYCKOXBVZMFL",
+        "LBNPEKRJUYQSXMAWCFOVDIGZTH"
+      ],
+      "lexical_score": -282.6755915169855,
+      "accepted_steps": 7,
+      "stop": "local optimum",
+      "labelled_evaluations": 1160,
+      "distinct_readings_scored": 1138,
+      "trajectory": [
+        {
+          "score": -283.3986536536218,
+          "reading": "OEIIUSXPQCWDNNADJUSTLEASTNORTHEASTOMEAGRVHHXWWDQOCLHZDFHHLLUMPBBERLINCLOCKEXISZJBNRSEEAREASMOONLI",
+          "move": null
+        },
+        {
+          "score": -283.20789484643666,
+          "reading": "OEIIUSXPQCWYNNAYJUSTLEASTNORTHEASTOMEAGRVHHXWWYQOCLHZYFHHLLUMPBBERLINCLOCKEXISZJBNRSEEAREASMOONLI",
+          "move": [
+            0,
+            1,
+            15
+          ]
+        },
+        {
+          "score": -282.6789527934231,
+          "reading": "OEIIUSDPQCWYNNAYJUSTLEASTNORTHEASTOMEAGRVHHDWWYQOCLHZYFHHLLUMPBBERLINCLOCKEDISZJBNRSEEAREASMOONLI",
+          "move": [
+            0,
+            1,
+            6
+          ]
+        },
+        {
+          "score": -282.67612214971234,
+          "reading": "OEIIUSDPGCWYNNAYJUSTLEASTNORTHEASTOMEAQRVHHDWWYGOCLHZYFHHLLUMPBBERLINCLOCKEDISZJBNRSEEAREASMOONLI",
+          "move": [
+            0,
+            14,
+            19
+          ]
+        },
+        {
+          "score": -282.6757521837788,
+          "reading": "OEIIUSDPGCWYNNAYJUSTLEASTNORTHEASTOMEAQRZHHDWWYGOCLHVYFHHLLUMPBBERLINCLOCKEDISVJBNRSEEAREASMOONLI",
+          "move": [
+            0,
+            5,
+            21
+          ]
+        },
+        {
+          "score": -282.67559196565026,
+          "reading": "OEIIUSDPGCWYNNAYJUSTLEASTNORTHEASTOMEAXRZHHDWWYGOCLHVYFHHLLUMPBBERLINCLOCKEDISVJBNRSEEAREASMOONLI",
+          "move": [
+            0,
+            1,
+            19
+          ]
+        },
+        {
+          "score": -282.675591516994,
+          "reading": "OEIIUSDPGCFYNNAYJUSTLEASTNORTHEASTOMEAXRZHHDFFYGOCLHVYWHHLLUMPBBERLINCLOCKEDISVJBNRSEEAREASMOONLI",
+          "move": [
+            0,
+            22,
+            24
+          ]
+        },
+        {
+          "score": -282.6755915169855,
+          "reading": "OEIIUSDPGCFYNNAYJUSTLEASTNORTHEASTOMEAXRWHHDFFYGOCLHVYZHHLLUMPBBERLINCLOCKEDISVJBNRSEEAREASMOONLI",
+          "move": [
+            0,
+            5,
+            22
+          ]
+        }
+      ],
+      "parent_index": 28,
+      "setting": [
+        12,
+        13,
+        1,
+        13,
+        9
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 9
+        }
+      ],
+      "initial_reading": "OEIIUSXPQCWDNNADJUSTLEASTNORTHEASTOMEAGRVHHXWWDQOCLHZDFHHLLUMPBBERLINCLOCKEXISZJBNRSEEAREASMOONLI",
+      "initial_alphabets": [
+        "EYNIUVXHAJRPTSQDCKOGBZFMWL",
+        "LBNPEKRJUYQSXMAWCFOVDIGZTH"
+      ],
+      "initial_lexical_score": -283.3986536536218,
+      "lexical_improvement": 0.7230621366363152,
+      "fourgram_score": -238307
+    },
+    {
+      "reading": "TYIPTMKEXLXNSKKNEBYVLEASTNORTHEASTTGSXJOFTMXLHWIEWOMANREPELSTHEBERLINCLOCKSJUDGEFWMDWYXYBHLEACTEH",
+      "alphabets": [
+        "EWXCMJQFBAOUDGTHSVZYKLPNRI",
+        "DWRKANXEFVPJSHOTCZGLQBUMIY"
+      ],
+      "lexical_score": -283.0032036966933,
+      "accepted_steps": 5,
+      "stop": "local optimum",
+      "labelled_evaluations": 870,
+      "distinct_readings_scored": 852,
+      "trajectory": [
+        {
+          "score": -283.67168560300297,
+          "reading": "SYIVTQKXXHXNSKVNEBYPLEASTNORTHEASTSGSXJOZTMXXHWIEWOMANREVELSTHEBERLINCLOCKSJUDGEZWWDWYXYXHLESCUEH",
+          "move": null
+        },
+        {
+          "score": -283.1566716868785,
+          "reading": "TYIVTMKEXHXNSKKNEBYPLEASTNORTHEASTTGSXJOZTMXMHWIEWOMANREVELSTHEBERLINCLOCKSJUDGEZWWDWYXYXHLEFCUEH",
+          "move": [
+            1,
+            14,
+            16
+          ]
+        },
+        {
+          "score": -283.05801326463353,
+          "reading": "TYIVTMKEXHXNSKKNEBYPLEASTNORTHEASTTGSXJOFTMXMHWIEWOMANREVELSTHEBERLINCLOCKSJUDGEFWWDWYXYXHLEZCUEH",
+          "move": [
+            0,
+            7,
+            18
+          ]
+        },
+        {
+          "score": -283.0557823030854,
+          "reading": "TYIVTMKEXRXNSKKNEBYPLEASTNORTHEASTTGSXJOFTMXLHWIEWOMANREVELSTHEBERLINCLOCKSJUDGEFWWDWYXYUHLEACUEH",
+          "move": [
+            1,
+            7,
+            16
+          ]
+        },
+        {
+          "score": -283.0051487226633,
+          "reading": "TYIVTMKEXLXNSKKNEBYPLEASTNORTHEASTTGSXJOFTMXLHWIEWOMANREVELSTHEBERLINCLOCKSJUDGEFWMDWYXYBHLEACTEH",
+          "move": [
+            1,
+            13,
+            16
+          ]
+        },
+        {
+          "score": -283.0032036966933,
+          "reading": "TYIPTMKEXLXNSKKNEBYVLEASTNORTHEASTTGSXJOFTMXLHWIEWOMANREPELSTHEBERLINCLOCKSJUDGEFWMDWYXYBHLEACTEH",
+          "move": [
+            0,
+            17,
+            22
+          ]
+        }
+      ],
+      "parent_index": 36,
+      "setting": [
+        12,
+        13,
+        2,
+        7,
+        11
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 17
+        }
+      ],
+      "initial_reading": "SYIVTQKXXHXNSKVNEBYPLEASTNORTHEASTSGSXJOZTMXXHWIEWOMANREVELSTHEBERLINCLOCKSJUDGEZWWDWYXYXHLESCUEH",
+      "initial_alphabets": [
+        "EWXCMJQZBAOUDGTHSPFYKLVNRI",
+        "DWRKANXHFVPJSCETOZGLQBUMIY"
+      ],
+      "initial_lexical_score": -283.67168560300297,
+      "lexical_improvement": 0.6684819063096938,
+      "fourgram_score": -257375
+    },
+    {
+      "reading": "BRXIWVRNRPXHKNWHEVOECEASTNORTHEASTBUTWXFNPKYKRGRVKPMJHDRAWCMTNWBERLINCLOCKMYFIVEILLIDEAHEISOFDELI",
+      "alphabets": [
+        "EONIVHYKLBFJTSRGPDQXCMZUAW",
+        "NDVUJCRPMOWSIEABLFYQXKGZTH"
+      ],
+      "lexical_score": -283.8763193915158,
+      "accepted_steps": 5,
+      "stop": "local optimum",
+      "labelled_evaluations": 870,
+      "distinct_readings_scored": 845,
+      "trajectory": [
+        {
+          "score": -283.9358350666519,
+          "reading": "BRQIGVRNRXQHKNGHEVOECEASTNORTHEASTBUTGQFNXKYKRJRVKXMZHDRAGCMTNGBERLINCLOCKMYFIVEILLIDEAHEISOFDELI",
+          "move": null
+        },
+        {
+          "score": -283.8763532725528,
+          "reading": "BRQIWVRNRXQHKNWHEVOECEASTNORTHEASTBUTWQFNXKYKRJRVKXMZHDRAWCMTNWBERLINCLOCKMYFIVEILLIDEAHEISOFDELI",
+          "move": [
+            0,
+            22,
+            25
+          ]
+        },
+        {
+          "score": -283.87632232022025,
+          "reading": "BRXIWVRNRQXHKNWHEVOECEASTNORTHEASTBUTWXFNQKYKRJRVKQMZHDRAWCMTNWBERLINCLOCKMYFIVEILLIDEAHEISOFDELI",
+          "move": [
+            0,
+            16,
+            19
+          ]
+        },
+        {
+          "score": -283.8763196345818,
+          "reading": "BRXIWVRNRPXHKNWHEVOECEASTNORTHEASTBUTWXFNPKYKRJRVKPMZHDRAWCMTNWBERLINCLOCKMYFIVEILLIDEAHEISOFDELI",
+          "move": [
+            0,
+            16,
+            18
+          ]
+        },
+        {
+          "score": -283.8763194063527,
+          "reading": "BRXIWVRNRPXHKNWHEVOECEASTNORTHEASTBUTWXFNPKYKRJRVKPMGHDRAWCMTNWBERLINCLOCKMYFIVEILLIDEAHEISOFDELI",
+          "move": [
+            0,
+            11,
+            22
+          ]
+        },
+        {
+          "score": -283.8763193915158,
+          "reading": "BRXIWVRNRPXHKNWHEVOECEASTNORTHEASTBUTWXFNPKYKRGRVKPMJHDRAWCMTNWBERLINCLOCKMYFIVEILLIDEAHEISOFDELI",
+          "move": [
+            0,
+            11,
+            15
+          ]
+        }
+      ],
+      "parent_index": 38,
+      "setting": [
+        12,
+        69,
+        1,
+        22,
+        17
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_lexical",
+          "rank": 19
+        }
+      ],
+      "initial_reading": "BRQIGVRNRXQHKNGHEVOECEASTNORTHEASTBUTGQFNXKYKRJRVKXMZHDRAGCMTNGBERLINCLOCKMYFIVEILLIDEAHEISOFDELI",
+      "initial_alphabets": [
+        "EONIVHYKLBFZTSRJXDPQCMWUAG",
+        "NDVUJCRPMOWSIEABLFYQXKGZTH"
+      ],
+      "initial_lexical_score": -283.9358350666519,
+      "lexical_improvement": 0.05951567513614009,
+      "fourgram_score": -234371
+    },
+    {
+      "reading": "AESWJSDMACFJRZXFVXVCFEASTNORTHEASTOASKTXCMYPJQGUYSHYWFRTVBUTTEMBERLINCLOCKSFFTPASSIONDHISITONETHA",
+      "alphabets": [
+        "EWPYXHQBLMTSCVKDARONIFZUGJ",
+        "NBVUREZSLMPWQKJTOFYHAXGDCI"
+      ],
+      "lexical_score": -284.0720396555555,
+      "accepted_steps": 9,
+      "stop": "local optimum",
+      "labelled_evaluations": 1450,
+      "distinct_readings_scored": 1423,
+      "trajectory": [
+        {
+          "score": -300.07041076592117,
+          "reading": "AJSWFSRZACYFYVJYMJRAYEASTNORTHEASTOASKTJCZQPYXDUQSHQWYRLMBUTTEMBERLINCLOCKSYNTPOSSIANGHISITOGETHA",
+          "move": null
+        },
+        {
+          "score": -291.2754976916335,
+          "reading": "AJSWFSGZACYFYVJYMJRAYEASTNORTHEASTOASKTJCZQPYXDUQSHQWYRTMBUTTEMBERLINCLOCKSYYTPASSIONGHISITOGETHA",
+          "move": [
+            1,
+            21,
+            23
+          ]
+        },
+        {
+          "score": -287.3796830731513,
+          "reading": "AESWFSGZACYFRVJYMJMCYEASTNORTHEASTOASKTJCZQPFXDUQSHQWYRTMBUTTEZBERLINCLOCKSYYTPASSIONGHISITONETHA",
+          "move": [
+            1,
+            1,
+            5
+          ]
+        },
+        {
+          "score": -286.0871661599709,
+          "reading": "AESWFSDZACYFRVJYMJMCYEASTNORTHEASTOASKTJCZQPFXGUQSHQWYRTMBUTTEZBERLINCLOCKSYYTPASSIONDHISITONETHA",
+          "move": [
+            0,
+            15,
+            24
+          ]
+        },
+        {
+          "score": -285.06390166280045,
+          "reading": "AESWYSDZACFYRVJFMJMCFEASTNORTHEASTOASKTJCZQPYXGUQSHQWFRTMBUTTEZBERLINCLOCKSFFTPASSIONDHISITONETHA",
+          "move": [
+            0,
+            21,
+            25
+          ]
+        },
+        {
+          "score": -284.0856410461665,
+          "reading": "AESWYSDMACFYRVJFZJZCFEASTNORTHEASTOASKTJCMQPYXGUQSHQWFRTZBUTTEMBERLINCLOCKSFFTPASSIONDHISITONETHA",
+          "move": [
+            0,
+            9,
+            13
+          ]
+        },
+        {
+          "score": -284.07275226591247,
+          "reading": "AESWQSDMACFQRVJFZJZCFEASTNORTHEASTOASKTJCMYPQXGUYSHYWFRTZBUTTEMBERLINCLOCKSFFTPASSIONDHISITONETHA",
+          "move": [
+            0,
+            3,
+            25
+          ]
+        },
+        {
+          "score": -284.07207171285853,
+          "reading": "AESWQSDMACFQRZJFVJVCFEASTNORTHEASTOASKTJCMYPQXGUYSHYWFRTVBUTTEMBERLINCLOCKSFFTPASSIONDHISITONETHA",
+          "move": [
+            0,
+            13,
+            22
+          ]
+        },
+        {
+          "score": -284.07204154380344,
+          "reading": "AESWQSDMACFQRZXFVXVCFEASTNORTHEASTOASKTXCMYPQJGUYSHYWFRTVBUTTEMBERLINCLOCKSFFTPASSIONDHISITONETHA",
+          "move": [
+            0,
+            4,
+            6
+          ]
+        },
+        {
+          "score": -284.0720396555555,
+          "reading": "AESWJSDMACFJRZXFVXVCFEASTNORTHEASTOASKTXCMYPJQGUYSHYWFRTVBUTTEMBERLINCLOCKSFFTPASSIONDHISITONETHA",
+          "move": [
+            0,
+            6,
+            25
+          ]
+        }
+      ],
+      "parent_index": 1,
+      "setting": [
+        8,
+        27,
+        1,
+        24,
+        24
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 2
+        }
+      ],
+      "initial_reading": "AJSWFSRZACYFYVJYMJRAYEASTNORTHEASTOASKTJCZQPYXDUQSHQWYRLMBUTTEMBERLINCLOCKSYNTPOSSIANGHISITOGETHA",
+      "initial_alphabets": [
+        "EWPQJHXBLZTSCMKGARONIYVUDF",
+        "NEVURBZSLMPWQKJTOFYHADGXCI"
+      ],
+      "initial_lexical_score": -300.07041076592117,
+      "lexical_improvement": 15.998371110365667,
+      "fourgram_score": -234268
+    },
+    {
+      "reading": "CRDCSJHGWQUITEDCRFRVLEASTNORTHEASTOWSBMRXVIDIBSTONITAOITRYHOPEDBERLINCLOCKEMTVXYJIMVWYEMFRONTRESO",
+      "alphabets": [
+        "EXBKYMCGPLOJNTVSRWUFZQADHI",
+        "WKPGAJOSUHYMRCITZLBFQXEVDN"
+      ],
+      "lexical_score": -284.4004267382555,
+      "accepted_steps": 11,
+      "stop": "local optimum",
+      "labelled_evaluations": 1740,
+      "distinct_readings_scored": 1704,
+      "trajectory": [
+        {
+          "score": -303.1966111010677,
+          "reading": "CRWCSGXJMQUITEWCHFRPLEASTNORTHEASTOMSBDRZPIWMBSTONICAOIOHVHUXEWBERLINCLOCKEDOPYPGUDGIVEDFRONDRESO",
+          "move": null
+        },
+        {
+          "score": -295.6742207291517,
+          "reading": "CRWCSGXJMQUITEWCRFRPLEASTNORTHEASTOMSBDRZPIWIBSTONICAOIORVHOXEWBERLINCLOCKEDOPYPGUDGMVEDFRONTRESO",
+          "move": [
+            1,
+            14,
+            22
+          ]
+        },
+        {
+          "score": -294.5946617248378,
+          "reading": "CRWCSGPJMQUITEWCRFRXLEASTNORTHEASTOMSBDRZXIWIBSTONICAOIORVHOPEWBERLINCLOCKEDOXYXGUDGMVEDFRONTRESO",
+          "move": [
+            0,
+            8,
+            14
+          ]
+        },
+        {
+          "score": -287.39725920111846,
+          "reading": "CRDCSGPJMQUITEDCRFRXLEASTNORTHEASTOMSBWRZXIDIBSTONICAOIORVHOPEDBERLINCLOCKEWOXYXGUWGMVEWFRONTRESO",
+          "move": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "score": -286.8982265850122,
+          "reading": "CRDCSGPJWQUITEDCRFRXLEASTNORTHEASTOWSBMRZXIDIBSTONICAOIORVHOPEDBERLINCLOCKEMOXYXGUMGWVEMFRONTRESO",
+          "move": [
+            0,
+            5,
+            17
+          ]
+        },
+        {
+          "score": -286.36581376412124,
+          "reading": "CRDCSGPJWQUITEDCRFRXLEASTNORTHEASTOWSBYRZXIDIBSTONICAOIORVHOPEDBERLINCLOCKEYOXMXGUYGWVEYFRONTRESO",
+          "move": [
+            0,
+            1,
+            5
+          ]
+        },
+        {
+          "score": -286.32096425784243,
+          "reading": "CRDCSGPJWQUITEDCRFRXLEASTNORTHEASTOWSBYRZXIDIBSTONICAOIORMHOPEDBERLINCLOCKEYOXVXGUYGWMEYFRONTRESO",
+          "move": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "score": -286.30346871099937,
+          "reading": "CRDCSGVJWQUITEDCRFRXLEASTNORTHEASTOWSBYRVXIDIBSTONITAOIORMHOPEDBERLINCLOCKEYOXVJGIYGWMEYFRONTRESO",
+          "move": [
+            1,
+            5,
+            24
+          ]
+        },
+        {
+          "score": -286.3011799985146,
+          "reading": "CRDCSGHJWQUITEDCRFRXLEASTNORTHEASTOWSBYRVXIDIBSTONITAOITRMHOPEDBERLINCLOCKEYTXVMGIYXWMEYFRONTRESO",
+          "move": [
+            1,
+            21,
+            24
+          ]
+        },
+        {
+          "score": -284.40525667473963,
+          "reading": "CRDCSGHJWQUITEDCRFRXLEASTNORTHEASTOWSBMRVXIDIBSTONITAOITRYHOPEDBERLINCLOCKEMTXVYGIMXWYEMFRONTRESO",
+          "move": [
+            0,
+            4,
+            5
+          ]
+        },
+        {
+          "score": -284.40042780092807,
+          "reading": "CRDCSGHJWQUITEDCRFRVLEASTNORTHEASTOWSBMRXVIDIBSTONITAOITRYHOPEDBERLINCLOCKEMTVXYGIMVWYEMFRONTRESO",
+          "move": [
+            0,
+            1,
+            14
+          ]
+        },
+        {
+          "score": -284.4004267382555,
+          "reading": "CRDCSJHGWQUITEDCRFRVLEASTNORTHEASTOWSBMRXVIDIBSTONITAOITRYHOPEDBERLINCLOCKEMTVXYJIMVWYEMFRONTRESO",
+          "move": [
+            0,
+            7,
+            11
+          ]
+        }
+      ],
+      "parent_index": 7,
+      "setting": [
+        4,
+        25,
+        2,
+        11,
+        22
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 8
+        }
+      ],
+      "initial_reading": "CRWCSGXJMQUITEWCHFRPLEASTNORTHEASTOMSBDRZPIWMBSTONICAOIOHVHUXEWBERLINCLOCKEDOPYPGUDGIVEDFRONDRESO",
+      "initial_alphabets": [
+        "EYBKVDCJXLOGNTPSRMUFZQAWHI",
+        "WKPGAXOSUHYMRCETZLBFQDIVJN"
+      ],
+      "initial_lexical_score": -303.1966111010677,
+      "lexical_improvement": 18.7961843628122,
+      "fourgram_score": -241836
+    },
+    {
+      "reading": "DIRXJOKFUTHWYTYOFFNOTEASTNORTHEASTYUBBLIMPVFQGHYOUNGERLEFTHAVEGBERLINCLOCKEDADOESDMRMCUSKYXDSKBMF",
+      "alphabets": [
+        "EXUGJQIPWDMYHABCFVONRZLKTS",
+        "WTIFRHZBGOQAJPCXVLYNUSKEMD"
+      ],
+      "lexical_score": -285.59360525769546,
+      "accepted_steps": 16,
+      "stop": "local optimum",
+      "labelled_evaluations": 2465,
+      "distinct_readings_scored": 2391,
+      "trajectory": [
+        {
+          "score": -310.26462747559225,
+          "reading": "QARZQWKBUTCXOTDOWWESTEASTNORTHEASTDUBBLIQQVWQGHYOUNEERSAWTHAVEMBERLINCLOCKEDEDOESIWQMCUUKBZHZKRMW",
+          "move": null
+        },
+        {
+          "score": -304.1487590298597,
+          "reading": "QARZQWKBUTCXOTDOWWESTEASTNORTHEASTDUBBLIMQVWQGHYOUNGERSMWTHAVEMBERLINCLOCKEDKDOESDWPMCUUKBZHZKRMW",
+          "move": [
+            1,
+            9,
+            12
+          ]
+        },
+        {
+          "score": -300.620332837354,
+          "reading": "QARZQDKBUTCXOTWODDESTEASTNORTHEASTWUBBLIMQVDQGHYOUNGERSMDTHAVEMBERLINCLOCKEWKWOESWDPMCUUKBZHZKRMD",
+          "move": [
+            0,
+            9,
+            16
+          ]
+        },
+        {
+          "score": -298.7179963663228,
+          "reading": "FARZFDKBUTCXOTWODDESTEASTNORTHEASTWUBBLIMFVDFGHYOUNGERSMDTHAVEMBERLINCLOCKEWKWOESWDPMCUUKBZHZKRMD",
+          "move": [
+            0,
+            5,
+            7
+          ]
+        },
+        {
+          "score": -298.0173960264244,
+          "reading": "FARZFDKBUTCXOTWODDESTEASTNORTHEASTWUBBLIMFVDVGHYOUNGERSEDTHAVEMBERLINCLOCKEWAWOESWDRMCUUKBZHYKRMD",
+          "move": [
+            1,
+            9,
+            25
+          ]
+        },
+        {
+          "score": -294.9720953981867,
+          "reading": "FARZPDKBUTHXOTWODDESTEASTNORTHEASTWUBBLIMFVDVGHYOUNGERLEDTHAVEMBERLINCLOCKEWAWOESWNRMCUSKYZWYKKMD",
+          "move": [
+            1,
+            20,
+            23
+          ]
+        },
+        {
+          "score": -294.9097678172237,
+          "reading": "FARZPDKBUTHXOTJODDESTEASTNORTHEASTJUBBLIMFVDVGHYOUNGERLEDTHAVEMBERLINCLOCKEJAJOESJNRMCUSKYZJYKKMD",
+          "move": [
+            0,
+            9,
+            21
+          ]
+        },
+        {
+          "score": -294.90589105383765,
+          "reading": "FARZXDKBUTHPOTJODDESTEASTNORTHEASTJUBBLIMFVDVGHYOUNGERLEDTHAVEMBERLINCLOCKEJAJOESJNRMCUSKYZJYKKMD",
+          "move": [
+            0,
+            4,
+            8
+          ]
+        },
+        {
+          "score": -293.0193141655195,
+          "reading": "KARZXIKXUTHPOTSODDESTEASTNORTHEASTSUBBLIMFVDVGHYOUNGERLEDTHAVEMBERLINCLOCKEJAJOESJGRMCUSKYZJYKFMD",
+          "move": [
+            1,
+            7,
+            23
+          ]
+        },
+        {
+          "score": -292.92912230971854,
+          "reading": "KARZXIKXUTHPOTSODDESTEASTNORTHEASTSUBBLIMJVDVGHYOUNGERLEDTHAVEMBERLINCLOCKEFAFOESFGRMCUSKYZFYKJMD",
+          "move": [
+            0,
+            7,
+            9
+          ]
+        },
+        {
+          "score": -291.2630133264693,
+          "reading": "KARZXIKXUTHPOTSOFFESTEASTNORTHEASTSUBBLIMJVFVGHYOUNGERLEFTHAVEMBERLINCLOCKEDADOESDGRMCUSKYZDYKJMF",
+          "move": [
+            0,
+            9,
+            16
+          ]
+        },
+        {
+          "score": -285.83806698468425,
+          "reading": "KIRZXIKXUTHPYTSOFFNOTEASTNORTHEASTSUBBLIMJVFVGHYOUNGERLEFTHAVEGBERLINCLOCKEDADOESDMRMCUSKYZDYKBMF",
+          "move": [
+            1,
+            7,
+            14
+          ]
+        },
+        {
+          "score": -285.5938686062097,
+          "reading": "DIRZXOKFUTHPYTYOFFNOTEASTNORTHEASTYUBBLIMJVFQGHYOUNGERLEFTHAVEGBERLINCLOCKEDADOESDMRMCUSKYZDSKBMF",
+          "move": [
+            1,
+            9,
+            23
+          ]
+        },
+        {
+          "score": -285.5936137763507,
+          "reading": "DIRZXOKFUTHJYTYOFFNOTEASTNORTHEASTYUBBLIMPVFQGHYOUNGERLEFTHAVEGBERLINCLOCKEDADOESDMRMCUSKYZDSKBMF",
+          "move": [
+            0,
+            7,
+            8
+          ]
+        },
+        {
+          "score": -285.59360638683626,
+          "reading": "DIRXZOKFUTHJYTYOFFNOTEASTNORTHEASTYUBBLIMPVFQGHYOUNGERLEFTHAVEGBERLINCLOCKEDADOESDMRMCUSKYXDSKBMF",
+          "move": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "score": -285.5936052656528,
+          "reading": "DIRXWOKFUTHJYTYOFFNOTEASTNORTHEASTYUBBLIMPVFQGHYOUNGERLEFTHAVEGBERLINCLOCKEDADOESDMRMCUSKYXDSKBMF",
+          "move": [
+            0,
+            4,
+            21
+          ]
+        },
+        {
+          "score": -285.59360525769546,
+          "reading": "DIRXJOKFUTHWYTYOFFNOTEASTNORTHEASTYUBBLIMPVFQGHYOUNGERLEFTHAVEGBERLINCLOCKEDADOESDMRMCUSKYXDSKBMF",
+          "move": [
+            0,
+            4,
+            8
+          ]
+        }
+      ],
+      "parent_index": 0,
+      "setting": [
+        4,
+        25,
+        1,
+        12,
+        24
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 1
+        }
+      ],
+      "initial_reading": "QARZQWKBUTCXOTDOWWESTEASTNORTHEASTDUBBLIQQVWQGHYOUNEERSAWTHAVEMBERLINCLOCKEDEDOESIWQMCUUKBZHZKRMW",
+      "initial_alphabets": [
+        "EZUGPFIQXDMYHABCWVONRJLKTS",
+        "WTIFRHZOGJQADPBXVLYNCSKUME"
+      ],
+      "initial_lexical_score": -310.26462747559225,
+      "lexical_improvement": 24.67102221789679,
+      "fourgram_score": -246778
+    },
+    {
+      "reading": "VEDFDQACVJLPZUZUMZEMXEASTNORTHEASTOVERYANIHKNGSTOHIMASALMDMCLECBERLINCLOCKEXLPAGEOFHOWJGBGKBEFATH",
+      "alphabets": [
+        "EGRLWUVTZSODNPIFYKCHXAQBMJ",
+        "WSBDTLOXFNYAMHPKJVGUQRICEZ"
+      ],
+      "lexical_score": -287.48522706626227,
+      "accepted_steps": 7,
+      "stop": "local optimum",
+      "labelled_evaluations": 1160,
+      "distinct_readings_scored": 1138,
+      "trajectory": [
+        {
+          "score": -303.0867548603037,
+          "reading": "VUWFWUACVQLYZJXJMXUDDEASTNORTHEASTOVERPANIHKPGSTOHIMASALMWMCLEIBERLINCLOCKEDLYAGEOFHOZQGBGKBZFATH",
+          "move": null
+        },
+        {
+          "score": -295.76638671218905,
+          "reading": "VUWFWUACVQLPZJXJMXUDDEASTNORTHEASTOVERYANIHKYGSTOHIMASALMWMCLEIBERLINCLOCKEDLPAGEOFHOZQGBGKBZFATH",
+          "move": [
+            0,
+            13,
+            16
+          ]
+        },
+        {
+          "score": -292.04466407821917,
+          "reading": "VUZFZUACVQLPWJXJMXUDDEASTNORTHEASTOVERYANIHKYGSTOHIMASALMZMCLEIBERLINCLOCKEDLPAGEOFHOWQGBGKBWFATH",
+          "move": [
+            0,
+            4,
+            11
+          ]
+        },
+        {
+          "score": -289.03981989196734,
+          "reading": "VEZFZUACVQLPXJXJMXEMDEASTNORTHEASTOVERYANIHKNGSTOHIMASALMZMCLECBERLINCLOCKEDLPAGEOFHOWQGBGKBEFATH",
+          "move": [
+            1,
+            2,
+            24
+          ]
+        },
+        {
+          "score": -287.5117906292177,
+          "reading": "VEDFDUACVQLPXJXJMXEMZEASTNORTHEASTOVERYANIHKNGSTOHIMASALMDMCLECBERLINCLOCKEZLPAGEOFHOWQGBGKBEFATH",
+          "move": [
+            0,
+            11,
+            20
+          ]
+        },
+        {
+          "score": -287.485604620447,
+          "reading": "VEDFDUACVQLPZJZJMZEMXEASTNORTHEASTOVERYANIHKNGSTOHIMASALMDMCLECBERLINCLOCKEXLPAGEOFHOWQGBGKBEFATH",
+          "move": [
+            0,
+            8,
+            20
+          ]
+        },
+        {
+          "score": -287.4853176878282,
+          "reading": "VEDFDUACVJLPZQZQMZEMXEASTNORTHEASTOVERYANIHKNGSTOHIMASALMDMCLECBERLINCLOCKEXLPAGEOFHOWJGBGKBEFATH",
+          "move": [
+            0,
+            5,
+            25
+          ]
+        },
+        {
+          "score": -287.48522706626227,
+          "reading": "VEDFDQACVJLPZUZUMZEMXEASTNORTHEASTOVERYANIHKNGSTOHIMASALMDMCLECBERLINCLOCKEXLPAGEOFHOWJGBGKBEFATH",
+          "move": [
+            0,
+            5,
+            22
+          ]
+        }
+      ],
+      "parent_index": 4,
+      "setting": [
+        8,
+        25,
+        2,
+        22,
+        22
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 5
+        }
+      ],
+      "initial_reading": "VUWFWUACVQLYZJXJMXUDDEASTNORTHEASTOVERPANIHKPGSTOHIMASALMWMCLEIBERLINCLOCKEDLYAGEOFHOZQGBGKBZFATH",
+      "initial_alphabets": [
+        "EGRLZJVTXSOWNYIFPKCHDAUBMQ",
+        "WSEDTLOXFNYAMHPKJVGUQRICBZ"
+      ],
+      "initial_lexical_score": -303.0867548603037,
+      "lexical_improvement": 15.60152779404143,
+      "fourgram_score": -232831
+    },
+    {
+      "reading": "VUXFXGYCVJLPSQZQMZUJDEASTNORTHEASTOVERYANIHKNUSTOHIMASATMXMCLEHBERLINCLOCKEDTPAGEOFBOWJUBUKBEFATH",
+      "alphabets": [
+        "ETRSWXVPZFOKNHIAYBCJDUGLMQ",
+        "WDXNTAOHFKYVMUPRJCGZQSIBEL"
+      ],
+      "lexical_score": -289.47343662501277,
+      "accepted_steps": 6,
+      "stop": "local optimum",
+      "labelled_evaluations": 1015,
+      "distinct_readings_scored": 998,
+      "trajectory": [
+        {
+          "score": -302.9027564877777,
+          "reading": "VGWFWGPCVXLYJUZUMZGDDEASTNORTHEASTOVERPANIHKAQSTOHIMASALMWMCLEIBERLINCLOCKEDLYAGEOFHOJXQBQKBSFATH",
+          "move": null
+        },
+        {
+          "score": -295.5823786567051,
+          "reading": "VGWFWGYCVXLPJUZUMZGDDEASTNORTHEASTOVERYANIHKAQSTOHIMASALMWMCLEIBERLINCLOCKEDLPAGEOFHOJXQBQKBSFATH",
+          "move": [
+            0,
+            7,
+            16
+          ]
+        },
+        {
+          "score": -291.860559756314,
+          "reading": "VGJFJGYCVXLPWUZUMZGDDEASTNORTHEASTOVERYANIHKAQSTOHIMASALMJMCLEIBERLINCLOCKEDLPAGEOFHOWXQBQKBSFATH",
+          "move": [
+            0,
+            4,
+            5
+          ]
+        },
+        {
+          "score": -290.33566243089865,
+          "reading": "VUJFJGYCVXLPPUZUMZULDEASTNORTHEASTOVERYANIHKNQSTOHIMASALMJMCLEBBERLINCLOCKEDLPAGEOFHOWXQBQKBEFATH",
+          "move": [
+            1,
+            1,
+            24
+          ]
+        },
+        {
+          "score": -289.74202805290264,
+          "reading": "VQJFJGYCVXLPPQZQMZQLDEASTNORTHEASTOVERYANIHKNUSTOHIMASALMJMCLEBBERLINCLOCKEDLPAGEOFHOWXUBUKBEFATH",
+          "move": [
+            0,
+            21,
+            25
+          ]
+        },
+        {
+          "score": -289.59002681019393,
+          "reading": "VQXFXGYCVJLPPQZQMZQLDEASTNORTHEASTOVERYANIHKNUSTOHIMASALMXMCLEBBERLINCLOCKEDLPAGEOFHOWJUBUKBEFATH",
+          "move": [
+            0,
+            5,
+            19
+          ]
+        },
+        {
+          "score": -289.47343662501277,
+          "reading": "VUXFXGYCVJLPSQZQMZUJDEASTNORTHEASTOVERYANIHKNUSTOHIMASATMXMCLEHBERLINCLOCKEDTPAGEOFBOWJUBUKBEFATH",
+          "move": [
+            1,
+            1,
+            23
+          ]
+        }
+      ],
+      "parent_index": 8,
+      "setting": [
+        8,
+        25,
+        2,
+        22,
+        22
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 9
+        }
+      ],
+      "initial_reading": "VGWFWGPCVXLYJUZUMZGDDEASTNORTHEASTOVERPANIHKAQSTOHIMASALMWMCLEIBERLINCLOCKEDLYAGEOFHOJXQBQKBSFATH",
+      "initial_alphabets": [
+        "ETRSJWVYZFOKNHIAPBCXDQGLMU",
+        "WEXNTAOHFKYVMUPRJCGZQSIDBL"
+      ],
+      "initial_lexical_score": -302.9027564877777,
+      "lexical_improvement": 13.429319862764942,
+      "fourgram_score": -238100
+    },
+    {
+      "reading": "ERHKAHOWPXZZVHPLDGRAVEASTNORTHEASTAPBXBYWTAXDOSTANYBELLEDATOFEMBERLINCLOCKSWCTXNZILWPAUSEHOWAJBFF",
+      "alphabets": [
+        "EWXVAHRZUBOKNMLFDPTGSYCQJI",
+        "OMVGAJNXBKYDSEITHRPFWZCUQL"
+      ],
+      "lexical_score": -289.5134198813979,
+      "accepted_steps": 3,
+      "stop": "local optimum",
+      "labelled_evaluations": 580,
+      "distinct_readings_scored": 571,
+      "trajectory": [
+        {
+          "score": -290.8077195609802,
+          "reading": "CRHKAWVJPXZZVHMLDGRAVEASTNORTHEASTEPBXBYWTAXDOSTANYBELLEDATOFEMBERLINCLOCKSWCTXHZIIWPAUSEHOWAQSFF",
+          "move": null
+        },
+        {
+          "score": -289.77093915964457,
+          "reading": "ERHKAHIWPXZZVHPLDGRAVEASTNORTHEASTAPBXBYWTAXDOSTANYBELLEDATOFEMBERLINCLOCKSWCTXWZIIWPAUSEHOWAQSFF",
+          "move": [
+            1,
+            0,
+            22
+          ]
+        },
+        {
+          "score": -289.5135440584193,
+          "reading": "ERHKAHOWPXZZVHPLDGRAVEASTNORTHEASTAPBXBYWTAXDOSTANYBELLEDATOFEMBERLINCLOCKSWCTXNZILWPAUSEHOWAQBFF",
+          "move": [
+            1,
+            7,
+            22
+          ]
+        },
+        {
+          "score": -289.5134198813979,
+          "reading": "ERHKAHOWPXZZVHPLDGRAVEASTNORTHEASTAPBXBYWTAXDOSTANYBELLEDATOFEMBERLINCLOCKSWCTXNZILWPAUSEHOWAJBFF",
+          "move": [
+            0,
+            23,
+            24
+          ]
+        }
+      ],
+      "parent_index": 13,
+      "setting": [
+        4,
+        27,
+        2,
+        11,
+        22
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 14
+        }
+      ],
+      "initial_reading": "CRHKAWVJPXZZVHMLDGRAVEASTNORTHEASTEPBXBYWTAXDOSTANYBELLEDATOFEMBERLINCLOCKSWCTXHZIIWPAUSEHOWAQSFF",
+      "initial_alphabets": [
+        "EWXVAHRZUBOKNMLFDPTGSYCJQI",
+        "XMVGAJNCBKYDSEITHRPFWZOUQL"
+      ],
+      "initial_lexical_score": -290.8077195609802,
+      "lexical_improvement": 1.2942996795823092,
+      "fourgram_score": -226427
+    },
+    {
+      "reading": "DQCQTQIFHOBYGYZNWVQKLEASTNORTHEASTOHSAYBELPANGSTUGINAWAYWECOMETBERLINCLOCKYYYSDYQJVDHPDGGVDUEXLQU",
+      "alphabets": [
+        "EMACPYDFGKOQNRLUWHTVSBXZJI",
+        "ACVGJWOKMEYUSBITDRNFQZXLHP"
+      ],
+      "lexical_score": -291.59499039999525,
+      "accepted_steps": 10,
+      "stop": "local optimum",
+      "labelled_evaluations": 1595,
+      "distinct_readings_scored": 1555,
+      "trajectory": [
+        {
+          "score": -296.6482271630013,
+          "reading": "JSCGTGFXHIBYHYPNWVSTLEASTNORTHEASTOHSAYBELFANDSTUDINAWAYWECOMEMBERLINCLOCKYYYSJOGZWJHFJDPVJUEQGGU",
+          "move": null
+        },
+        {
+          "score": -294.2214097369632,
+          "reading": "JGCGTGFXHDBYDYPNWVGKLEASTNORTHEASTOHSAYBELFANDSTUDINAWAYWECOMETBERLINCLOCKYYYSJOGZWJHFJDJVJUEQGGU",
+          "move": [
+            1,
+            13,
+            22
+          ]
+        },
+        {
+          "score": -292.6207294504252,
+          "reading": "JDCDTDFXHGBYGYPNWVDKLEASTNORTHEASTOHSAYBELFANGSTUGINAWAYWECOMETBERLINCLOCKYYYSJODZWJHFJGJVJUEQDDU",
+          "move": [
+            0,
+            8,
+            11
+          ]
+        },
+        {
+          "score": -291.85760089629275,
+          "reading": "DJCJTJFXHGBYGYPNWVJKLEASTNORTHEASTOHSAYBELFANGSTUGINAWAYWECOMETBERLINCLOCKYYYSDOJZWDHFDGDVDUEQJJU",
+          "move": [
+            0,
+            6,
+            11
+          ]
+        },
+        {
+          "score": -291.60805936463134,
+          "reading": "DQCQTQFXHGBYGYPNWVQKLEASTNORTHEASTOHSAYBELFANGSTUGINAWAYWECOMETBERLINCLOCKYYYSDOQZWDHFDGDVDUEJQQU",
+          "move": [
+            0,
+            11,
+            22
+          ]
+        },
+        {
+          "score": -291.6027825565254,
+          "reading": "DQCQTQPXHGBYGYFNWVQKLEASTNORTHEASTOHSAYBELPANGSTUGINAWAYWECOMETBERLINCLOCKYYYSDOQZWDHPDGDVDUEJQQU",
+          "move": [
+            0,
+            4,
+            23
+          ]
+        },
+        {
+          "score": -291.60083670652864,
+          "reading": "DQCQTQPXHOBYGYFNWVQKLEASTNORTHEASTOHSAYBELPANGSTUGINAWAYWECOMETBERLINCLOCKYYYSDOQZLDHPDGGVDUEJKQU",
+          "move": [
+            1,
+            22,
+            24
+          ]
+        },
+        {
+          "score": -291.6007655043741,
+          "reading": "DQCQTQPJHOBYGYFNWVQKLEASTNORTHEASTOHSAYBELPANGSTUGINAWAYWECOMETBERLINCLOCKYYYSDOQZLDHPDGGVDUEXKQU",
+          "move": [
+            0,
+            7,
+            22
+          ]
+        },
+        {
+          "score": -291.6007652480276,
+          "reading": "DQCQTQPFHOBYGYJNWVQKLEASTNORTHEASTOHSAYBELPANGSTUGINAWAYWECOMETBERLINCLOCKYYYSDOQZLDHPDGGVDUEXKQU",
+          "move": [
+            0,
+            7,
+            23
+          ]
+        },
+        {
+          "score": -291.594990400001,
+          "reading": "DQCQTQIFHOBYGYJNWVQKLEASTNORTHEASTOHSAYBELPANGSTUGINAWAYWECOMETBERLINCLOCKYYYSDYQZVDHPDGGVDUEXLQU",
+          "move": [
+            1,
+            1,
+            22
+          ]
+        },
+        {
+          "score": -291.59499039999525,
+          "reading": "DQCQTQIFHOBYGYZNWVQKLEASTNORTHEASTOHSAYBELPANGSTUGINAWAYWECOMETBERLINCLOCKYYYSDYQJVDHPDGGVDUEXLQU",
+          "move": [
+            0,
+            23,
+            24
+          ]
+        }
+      ],
+      "parent_index": 17,
+      "setting": [
+        4,
+        25,
+        2,
+        11,
+        22
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 18
+        }
+      ],
+      "initial_reading": "JSCGTGFXHIBYHYPNWVSTLEASTNORTHEASTOHSAYBELFANDSTUDINAWAYWECOMEMBERLINCLOCKYYYSJOGZWJHFJDPVJUEQGGU",
+      "initial_alphabets": [
+        "EMACFYJXDKOGNRLUWHTVSBQPZI",
+        "AXVGJWOKMEYUSHITDRNFQZBLCP"
+      ],
+      "initial_lexical_score": -296.6482271630013,
+      "lexical_improvement": 5.053236763006055,
+      "fourgram_score": -245218
+    },
+    {
+      "reading": "ONDWWPBGPRYBECBBRUNONEASTNORTHEASTOAGUMYCIFVLHYJUCILABLPCFNTGAHBERLINCLOCKEMAGREESWISHNXVTSYWELLL",
+      "alphabets": [
+        "EZPTASKXUCHWORNQIVBFDLMJGY",
+        "NSDMXHTEFVYIOJLZBRGUWCQAKP"
+      ],
+      "lexical_score": -291.986693668531,
+      "accepted_steps": 10,
+      "stop": "local optimum",
+      "labelled_evaluations": 1595,
+      "distinct_readings_scored": 1548,
+      "trajectory": [
+        {
+          "score": -314.3543508328666,
+          "reading": "RSZWWTBXYRXBVCFBRUSTNEASTNORTHEASTRAGUDXUIFVCHXJUYIZABLYCONTGAMBERLINCLOCKEDAGREEARISHNPVTGXXEJNL",
+          "move": null
+        },
+        {
+          "score": -309.12144529804397,
+          "reading": "RSZWWTBXYRXBVCFBRUSTNEASTNORTHEASTRAGUDXUIFVWHXJUYIZABLYCONTGAMBERLINCLOCKEDAGREEAWISHNPVTGXMELNL",
+          "move": [
+            1,
+            21,
+            23
+          ]
+        },
+        {
+          "score": -304.5462906479456,
+          "reading": "OSZWWYBGYRXBVCBBRUSTNEASTNORTHEASTOAGUDXCIFVWHXJUYILABLYCONTGAMBERLINCLOCKEDAGREESWISHNPVTGXMELNL",
+          "move": [
+            1,
+            12,
+            13
+          ]
+        },
+        {
+          "score": -298.29062220498673,
+          "reading": "ONZWWYBGYRXBECBBRUNONEASTNORTHEASTOAGUDXCIFVWHXJUFILABLYCTNTGAHBERLINCLOCKEDAGREESWISHNPVTQXMELSL",
+          "move": [
+            1,
+            7,
+            16
+          ]
+        },
+        {
+          "score": -292.7123682529769,
+          "reading": "ONZWWYBGYRXBECBBRUNONEASTNORTHEASTOAGUDXCIFVLHXJUCILABLYCFNTGAHBERLINCLOCKEDAGREESWISHNPVTSXWELLL",
+          "move": [
+            1,
+            7,
+            23
+          ]
+        },
+        {
+          "score": -292.52473136718515,
+          "reading": "ONYWWZBGZRXBECBBRUNONEASTNORTHEASTOAGUDXCIFVLHXJUCILABLZCFNTGAHBERLINCLOCKEDAGREESWISHNPVTSXWELLL",
+          "move": [
+            0,
+            2,
+            20
+          ]
+        },
+        {
+          "score": -292.4914289037727,
+          "reading": "ONYWWZBGZRXBECBBRUNONEASTNORTHEASTOAGUMXCIFVLHXJUCILABLZCFNTGAHBERLINCLOCKEMAGREESWISHNPVTSXWELLL",
+          "move": [
+            0,
+            1,
+            22
+          ]
+        },
+        {
+          "score": -292.00704740779605,
+          "reading": "ONDWWZBGZRXBECBBRUNONEASTNORTHEASTOAGUMXCIFVLHXJUCILABLZCFNTGAHBERLINCLOCKEMAGREESWISHNPVTSXWELLL",
+          "move": [
+            0,
+            1,
+            20
+          ]
+        },
+        {
+          "score": -291.9959295334503,
+          "reading": "ONDWWZBGZRYBECBBRUNONEASTNORTHEASTOAGUMYCIFVLHYJUCILABLZCFNTGAHBERLINCLOCKEMAGREESWISHNPVTSYWELLL",
+          "move": [
+            0,
+            1,
+            25
+          ]
+        },
+        {
+          "score": -291.98672438705665,
+          "reading": "ONDWWPBGPRYBECBBRUNONEASTNORTHEASTOAGUMYCIFVLHYJUCILABLPCFNTGAHBERLINCLOCKEMAGREESWISHNZVTSYWELLL",
+          "move": [
+            0,
+            2,
+            7
+          ]
+        },
+        {
+          "score": -291.986693668531,
+          "reading": "ONDWWPBGPRYBECBBRUNONEASTNORTHEASTOAGUMYCIFVLHYJUCILABLPCFNTGAHBERLINCLOCKEMAGREESWISHNXVTSYWELLL",
+          "move": [
+            0,
+            1,
+            7
+          ]
+        }
+      ],
+      "parent_index": 9,
+      "setting": [
+        12,
+        70,
+        2,
+        18,
+        24
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 10
+        }
+      ],
+      "initial_reading": "RSZWWTBXYRXBVCFBRUSTNEASTNORTHEASTRAGUDXUIFVCHXJUYIZABLYCONTGAMBERLINCLOCKEDAGREEARISHNPVTGXXEJNL",
+      "initial_alphabets": [
+        "EMYTASKPUCHWORNQIVBFZLDJGX",
+        "NSDMXHTBFVYIJOLZARGUWEQCKP"
+      ],
+      "initial_lexical_score": -314.3543508328666,
+      "lexical_improvement": 22.367657164335583,
+      "fourgram_score": -256657
+    },
+    {
+      "reading": "VFSKWZDCVRLWRPGLTGFCFEASTNORTHEASTOVERYBPIAHWDSTOOIHATBUTRUMMENBERLINCLOCKEFUWBPELTIAJXMEMGXDQQUA",
+      "alphabets": [
+        "EMRLJPVTGSOWNQIKYHCAFBZXUD",
+        "WSALTIONFJYXMKPCHVGUQRBEDZ"
+      ],
+      "lexical_score": -293.18064852181493,
+      "accepted_steps": 13,
+      "stop": "local optimum",
+      "labelled_evaluations": 2030,
+      "distinct_readings_scored": 1988,
+      "trajectory": [
+        {
+          "score": -304.81105652770714,
+          "reading": "VSSKYWZCVPXQHPXLTXSTDEASTNORTHEASTOVERYBAIAHOGSTOOIPATESTRUMMEMBERLINCLOCKEDSQBOEHTGAZJVLVXRUFFUA",
+          "move": null
+        },
+        {
+          "score": -300.05502030882644,
+          "reading": "VSSKYWZCVSXQHPXLTXSTDEASTNORTHEASTOVERYBKIAHOGSTOOIMATESTRUMMEMBERLINCLOCKEDSQBOEFTGAZJVTVXRUFFUA",
+          "move": [
+            1,
+            19,
+            23
+          ]
+        },
+        {
+          "score": -298.39929358238913,
+          "reading": "VSSKYWZCVSXQHPXLTXSTFEASTNORTHEASTOVERYBKIAHOGSTOOIMATESTRUMMEMBERLINCLOCKEFSQBOEDTGAZJVTVXRUDDUA",
+          "move": [
+            0,
+            13,
+            20
+          ]
+        },
+        {
+          "score": -296.87904891133576,
+          "reading": "VFSKYWZCVSXQRPXLTXFCFEASTNORTHEASTOVERYBKIAHGGSTOOIMATESTRUMMENBERLINCLOCKEFSQBOEDTGAZJVTVXRDDDUA",
+          "move": [
+            1,
+            11,
+            22
+          ]
+        },
+        {
+          "score": -295.6443726553503,
+          "reading": "VFSKYWZCVSXDRPXLTXFCFEASTNORTHEASTOVERYBKIAHGGSTOOIMATESTRUMMENBERLINCLOCKEFSDBOEQTGAZJVTVXRQQQUA",
+          "move": [
+            0,
+            11,
+            13
+          ]
+        },
+        {
+          "score": -295.3368684704118,
+          "reading": "VFSKYWZCVSXDRPXLTXFCFEASTNORTHEASTOVERYBPIAHGGSTOOIHATEATRUMMENBERLINCLOCKEFADBOELTSAZJVTVXRQQQUA",
+          "move": [
+            1,
+            9,
+            19
+          ]
+        },
+        {
+          "score": -293.23756039478974,
+          "reading": "VFSKDWZCVSLDRPXLTXFCFEASTNORTHEASTOVERYBPIAHGGSTOOIHATBUTRUMMENBERLINCLOCKEFUDBOELTIAZJMTMXJQQQUA",
+          "move": [
+            1,
+            19,
+            24
+          ]
+        },
+        {
+          "score": -293.18989822613344,
+          "reading": "VFSKDWDCVRLDRPXLTXFCFEASTNORTHEASTOVERYBPIAHGGSTOOIHATBUTRUMMENBERLINCLOCKEFUDBHELTIAZJMEMXJQQQUA",
+          "move": [
+            1,
+            16,
+            23
+          ]
+        },
+        {
+          "score": -293.1817434959432,
+          "reading": "VFSKDWGCVRLDRPXLTXFCFEASTNORTHEASTOVERYBPIAHDGSTOOIHATBUTRUMMENBERLINCLOCKEFUDBPELTIAZJMEMXJGQQUA",
+          "move": [
+            1,
+            11,
+            23
+          ]
+        },
+        {
+          "score": -293.18065501120975,
+          "reading": "VFSKGWDCVRLGRPXLTXFCFEASTNORTHEASTOVERYBPIAHGDSTOOIHATBUTRUMMENBERLINCLOCKEFUGBPELTIAZJMEMXJDQQUA",
+          "move": [
+            0,
+            11,
+            25
+          ]
+        },
+        {
+          "score": -293.1806506798727,
+          "reading": "VFSKGZDCVRLGRPXLTXFCFEASTNORTHEASTOVERYBPIAHGDSTOOIHATBUTRUMMENBERLINCLOCKEFUGBPELTIAWJMEMXJDQQUA",
+          "move": [
+            0,
+            4,
+            22
+          ]
+        },
+        {
+          "score": -293.1806487741139,
+          "reading": "VFSKXZDCVRLXRPGLTGFCFEASTNORTHEASTOVERYBPIAHXDSTOOIHATBUTRUMMENBERLINCLOCKEFUXBPELTIAWJMEMGJDQQUA",
+          "move": [
+            0,
+            8,
+            11
+          ]
+        },
+        {
+          "score": -293.18064852276274,
+          "reading": "VFSKJZDCVRLJRPGLTGFCFEASTNORTHEASTOVERYBPIAHJDSTOOIHATBUTRUMMENBERLINCLOCKEFUJBPELTIAWXMEMGXDQQUA",
+          "move": [
+            0,
+            11,
+            23
+          ]
+        },
+        {
+          "score": -293.18064852181493,
+          "reading": "VFSKWZDCVRLWRPGLTGFCFEASTNORTHEASTOVERYBPIAHWDSTOOIHATBUTRUMMENBERLINCLOCKEFUWBPELTIAJXMEMGXDQQUA",
+          "move": [
+            0,
+            4,
+            11
+          ]
+        }
+      ],
+      "parent_index": 11,
+      "setting": [
+        8,
+        25,
+        2,
+        22,
+        22
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 12
+        }
+      ],
+      "initial_reading": "VSSKYWZCVPXQHPXLTXSTDEASTNORTHEASTOVERYBAIAHOGSTOOIPATESTRUMMEMBERLINCLOCKEDSQBOEHTGAZJVLVXRUFFUA",
+      "initial_alphabets": [
+        "EMRLZPVTXSOQNFIKYHCADBWJUG",
+        "WSALTIONFDYBMKPCXVGHQREJUZ"
+      ],
+      "initial_lexical_score": -304.81105652770714,
+      "lexical_improvement": 11.630408005892207,
+      "fourgram_score": -248862
+    },
+    {
+      "reading": "BJRGNQKLBMGZTVWGMWINLEASTNORTHEASTOBMPARTLYDIESTYXOFXGTPSWTUZCBBERLINCLOCKMXMYBUTVFLOGSPTHISHIOFW",
+      "alphabets": [
+        "EPGBWRZJXUATSCHFDYONIKLVQM",
+        "EXLOARCKBNMIWJDTVFYHZSGUPQ"
+      ],
+      "lexical_score": -294.2182494878542,
+      "accepted_steps": 9,
+      "stop": "local optimum",
+      "labelled_evaluations": 1450,
+      "distinct_readings_scored": 1421,
+      "trajectory": [
+        {
+          "score": -312.88673751698906,
+          "reading": "BQRJNXKLBWJZTGMJIMINGEASTNORTHEASTOBEPARALYVIESTODOHDJTXQMSMZCBBERLINCLOCKEDLYBUTLGNCJSPTHISHIEFM",
+          "move": null
+        },
+        {
+          "score": -301.74435042299723,
+          "reading": "BQRJNXKLBWJZTGMJIMINLEASTNORTHEASTOBWPARTLYVIESTYDOFDJTXQMTMZCBBERLINCLOCKWDLYBUTGGNCJSPTHISHIEFM",
+          "move": [
+            1,
+            12,
+            13
+          ]
+        },
+        {
+          "score": -298.38909143454913,
+          "reading": "BQRJNXKLBWJZTGMJIMINLEASTNORTHEASTOBWPARTLYDIESTYVOFVJTXQMTMZCBBERLINCLOCKWVLYBUTGGNCJSPTHISHIEFM",
+          "move": [
+            0,
+            8,
+            16
+          ]
+        },
+        {
+          "score": -295.7559020394459,
+          "reading": "BQRJNXKLBWJZTGMJJMINLEASTNORTHEASTOBWPARTLYDIESTYVOFVJTXFMTSZCBBERLINCLOCKWVLYBUTGFNKJSPTHISHIOFM",
+          "move": [
+            1,
+            6,
+            14
+          ]
+        },
+        {
+          "score": -295.34073069217527,
+          "reading": "BQRJNXKLBMJZTGWJJWINLEASTNORTHEASTOBMPARTLYDIESTYVOFVJTXFWTSZCBBERLINCLOCKMVLYBUTGFNKJSPTHISHIOFW",
+          "move": [
+            0,
+            4,
+            25
+          ]
+        },
+        {
+          "score": -294.26873502050233,
+          "reading": "BQRJNXKLBMJZTGWJMWINLEASTNORTHEASTOBMPARTLYDIESTYVOFVJTPSWTUZCBBERLINCLOCKMVMYBUTGFLOJSPTHISHIOFW",
+          "move": [
+            1,
+            11,
+            14
+          ]
+        },
+        {
+          "score": -294.22078128368565,
+          "reading": "BQRGNXKLBMGZTJWGMWINLEASTNORTHEASTOBMPARTLYDIESTYVOFVGTPSWTUZCBBERLINCLOCKMVMYBUTJFLOGSPTHISHIOFW",
+          "move": [
+            0,
+            2,
+            23
+          ]
+        },
+        {
+          "score": -294.2185704745907,
+          "reading": "BQRGNXKLBMGZTVWGMWINLEASTNORTHEASTOBMPARTLYDIESTYJOFJGTPSWTUZCBBERLINCLOCKMJMYBUTVFLOGSPTHISHIOFW",
+          "move": [
+            0,
+            8,
+            23
+          ]
+        },
+        {
+          "score": -294.2182544585141,
+          "reading": "BQRGNJKLBMGZTVWGMWINLEASTNORTHEASTOBMPARTLYDIESTYXOFXGTPSWTUZCBBERLINCLOCKMXMYBUTVFLOGSPTHISHIOFW",
+          "move": [
+            0,
+            8,
+            24
+          ]
+        },
+        {
+          "score": -294.2182494878542,
+          "reading": "BJRGNQKLBMGZTVWGMWINLEASTNORTHEASTOBMPARTLYDIESTYXOFXGTPSWTUZCBBERLINCLOCKMXMYBUTVFLOGSPTHISHIOFW",
+          "move": [
+            0,
+            7,
+            24
+          ]
+        }
+      ],
+      "parent_index": 6,
+      "setting": [
+        8,
+        27,
+        1,
+        11,
+        11
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 7
+        }
+      ],
+      "initial_reading": "BQRJNXKLBWJZTGMJIMINGEASTNORTHEASTOBEPARALYVIESTODOHDJTXQMSMZCBBERLINCLOCKEDLYBUTLGNCJSPTHISHIEFM",
+      "initial_alphabets": [
+        "EPJBMRZQDUATSCHFVYONIKLGXW",
+        "EXLOARIKBNMDJWCTVFYHZSGUPQ"
+      ],
+      "initial_lexical_score": -312.88673751698906,
+      "lexical_improvement": 18.668488029134835,
+      "fourgram_score": -243402
+    },
+    {
+      "reading": "KUSKMXYMGVACFXJLWVUYYEASTNORTHEASTAGEBDRKIAJEWSTOHIMATCCWDHAVEIBERLINCLOCKEYCCREEPYMCFQJGJUPIPENA",
+      "alphabets": [
+        "ESBCFPGKVJOANRIQDWZMYLUXHT",
+        "WUCDTKXOFVYJERNIAZGSQLHMBP"
+      ],
+      "lexical_score": -294.4552905273377,
+      "accepted_steps": 7,
+      "stop": "local optimum",
+      "labelled_evaluations": 1160,
+      "distinct_readings_scored": 1139,
+      "trajectory": [
+        {
+          "score": -302.2800636988376,
+          "reading": "KSSKUXDMGVVCFXFLWVSTDEASTNORTHEASTAGEBURKIAFEWSTOHIMATESWUHAVEMBERLINCLOCKEDSCREEPDWCZQGGGJBIPENA",
+          "move": null
+        },
+        {
+          "score": -298.8964684863005,
+          "reading": "KJSKLXDMGVRCZXFLWVJDDEASTNORTHEASTAGEBURKIAFEWSTOHIMATPSWUHAVEIBERLINCLOCKEDSCREEPDWCZQAGAJKIPENA",
+          "move": [
+            1,
+            3,
+            24
+          ]
+        },
+        {
+          "score": -296.39524142066887,
+          "reading": "KJSKLXYMGVRCZXFLWVJYYEASTNORTHEASTAGEBURKIAFEWSTOHIMATPSWUHAVEIBERLINCLOCKEYSCREEPYWCZQAGAJKIPENA",
+          "move": [
+            0,
+            18,
+            20
+          ]
+        },
+        {
+          "score": -294.8477186603359,
+          "reading": "KJSKMXYMGVACZXFLWVJYYEASTNORTHEASTAGEBURKIAFEWSTOHIMATCCWUHAVEIBERLINCLOCKEYCCREEPYMCZQFGFJPIPENA",
+          "move": [
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "score": -294.6475956521752,
+          "reading": "KJSKMXYMGVACZXDLWVJYYEASTNORTHEASTAGEBURKIADEWSTOHIMATCCWUHAVEIBERLINCLOCKEYCCREEPYMCZQDGDJPIPENA",
+          "move": [
+            0,
+            9,
+            18
+          ]
+        },
+        {
+          "score": -294.4628665499717,
+          "reading": "KUSKMXYMGVACZXDLWVUYYEASTNORTHEASTAGEBJRKIADEWSTOHIMATCCWJHAVEIBERLINCLOCKEYCCREEPYMCZQDGDUPIPENA",
+          "move": [
+            0,
+            16,
+            22
+          ]
+        },
+        {
+          "score": -294.4552932105163,
+          "reading": "KUSKMXYMGVACZXJLWVUYYEASTNORTHEASTAGEBDRKIAJEWSTOHIMATCCWDHAVEIBERLINCLOCKEYCCREEPYMCZQJGJUPIPENA",
+          "move": [
+            0,
+            9,
+            16
+          ]
+        },
+        {
+          "score": -294.4552905273377,
+          "reading": "KUSKMXYMGVACFXJLWVUYYEASTNORTHEASTAGEBDRKIAJEWSTOHIMATCCWDHAVEIBERLINCLOCKEYCCREEPYMCFQJGJUPIPENA",
+          "move": [
+            0,
+            4,
+            18
+          ]
+        }
+      ],
+      "parent_index": 18,
+      "setting": [
+        8,
+        25,
+        2,
+        22,
+        22
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 19
+        }
+      ],
+      "initial_reading": "KSSKUXDMGVVCFXFLWVSTDEASTNORTHEASTAGEBURKIAFEWSTOHIMATESWUHAVEMBERLINCLOCKEDSCREEPDWCZQGGGJBIPENA",
+      "initial_alphabets": [
+        "ESBCZPGKVFOANRIQUWYMDLJXHT",
+        "WDCBTKXOFVYJERNIAZGSQLHMUP"
+      ],
+      "initial_lexical_score": -302.2800636988376,
+      "lexical_improvement": 7.824773171499885,
+      "fourgram_score": -235188
+    },
+    {
+      "reading": "HTBDSMYPOUPONFOOTUCJFEASTNORTHEASTHOURXIFKPRWSFZTTAGIONHIOFPGBABERLINCLOCKEMAWOEAGREEDIRYONFNDJVE",
+      "alphabets": [
+        "EYBKUGXAJCVZFDONRPLMIQTSHW",
+        "CUWAKEQXIPMDVHJTRFYNZSGBOL"
+      ],
+      "lexical_score": -294.5984270795025,
+      "accepted_steps": 8,
+      "stop": "local optimum",
+      "labelled_evaluations": 1305,
+      "distinct_readings_scored": 1279,
+      "trajectory": [
+        {
+          "score": -307.5166989521276,
+          "reading": "HBBZSDAYOHYOJFOOTUNOFEASTNORTHEASTHOURMIKKYRQSFXTRATIONHIQFYGBZBERLINCLOCKEDAWOMATREEZIRJOCFHZQUE",
+          "move": null
+        },
+        {
+          "score": -304.69782737003624,
+          "reading": "HBBZSDPYOUYOJFOOTUNOFEASTNORTHEASTHOURMIKKYRQSFXTRATIONHIQFYGBZBERLINCLOCKEDAWOEATREEZIRPOCFHZQUE",
+          "move": [
+            1,
+            7,
+            13
+          ]
+        },
+        {
+          "score": -301.8376848913248,
+          "reading": "HBBZSDPYOUYOJFOOTUNOFEASTNORTHEASTHOURMIFKYRWSFXTRAGIONHIQFYGBZBERLINCLOCKEDAWOEAGREEZIRPOCFNZQUE",
+          "move": [
+            1,
+            5,
+            14
+          ]
+        },
+        {
+          "score": -300.1253475977333,
+          "reading": "HBBDSZPYOUYOJFOOTUNOFEASTNORTHEASTHOURMIFKYRWSFXTRAGIONHIQFYGBDBERLINCLOCKEZAWOEAGREEDIRPOCFNDQUE",
+          "move": [
+            0,
+            13,
+            19
+          ]
+        },
+        {
+          "score": -297.4957478767862,
+          "reading": "HBBDSMPYOUYOJFOOTUNOFEASTNORTHEASTHOURZIFKYRWSFXTRAGIONHIQFYGBDBERLINCLOCKEMAWOEAGREEDIRPOCFNDQUE",
+          "move": [
+            0,
+            6,
+            19
+          ]
+        },
+        {
+          "score": -296.68987317587965,
+          "reading": "HTBDSMPYOUYONFOOTUCQFEASTNORTHEASTHOURZIFKYRWSFXTTAGIONHIOFYGBABERLINCLOCKEMAWOEAGREEDIRPONFNDQVE",
+          "move": [
+            1,
+            3,
+            23
+          ]
+        },
+        {
+          "score": -294.6012463922859,
+          "reading": "HTBDSMYPOUPONFOOTUCQFEASTNORTHEASTHOURZIFKPRWSFXTTAGIONHIOFPGBABERLINCLOCKEMAWOEAGREEDIRYONFNDQVE",
+          "move": [
+            0,
+            1,
+            17
+          ]
+        },
+        {
+          "score": -294.5988462720134,
+          "reading": "HTBDSMYPOUPONFOOTUCQFEASTNORTHEASTHOURXIFKPRWSFZTTAGIONHIOFPGBABERLINCLOCKEMAWOEAGREEDIRYONFNDQVE",
+          "move": [
+            0,
+            6,
+            11
+          ]
+        },
+        {
+          "score": -294.5984270795025,
+          "reading": "HTBDSMYPOUPONFOOTUCJFEASTNORTHEASTHOURXIFKPRWSFZTTAGIONHIOFPGBABERLINCLOCKEMAWOEAGREEDIRYONFNDJVE",
+          "move": [
+            0,
+            8,
+            21
+          ]
+        }
+      ],
+      "parent_index": 5,
+      "setting": [
+        12,
+        68,
+        1,
+        22,
+        4
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 6
+        }
+      ],
+      "initial_reading": "HBBZSDAYOHYOJFOOTUNOFEASTNORTHEASTHOURMIKKYRQSFXTRATIONHIQFYGBZBERLINCLOCKEDAWOMATREEZIRJOCFHZQUE",
+      "initial_alphabets": [
+        "EPBKUGMAQCVXFZONRYLDIJTSHW",
+        "CUWBKJQHIPMDVXETRFYNZSGAOL"
+      ],
+      "initial_lexical_score": -307.5166989521276,
+      "lexical_improvement": 12.918271872625098,
+      "fourgram_score": -266494
+    },
+    {
+      "reading": "WAXVLPVYURGHOTFORRESTEASTNORTHEASTFUPPLIWFJRIMYCOUNTEXPERTYAAEBBERLINCLOCKEDADOGSGDXBQUJQMVVEKABR",
+      "alphabets": [
+        "EVUMGWIFHDBCYAPQRJONXZLKTS",
+        "WTIFROZJGPQAUCBNVLYXMSKHED"
+      ],
+      "lexical_score": -294.8133809213919,
+      "accepted_steps": 7,
+      "stop": "local optimum",
+      "labelled_evaluations": 1160,
+      "distinct_readings_scored": 1137,
+      "trajectory": [
+        {
+          "score": -308.2974476324621,
+          "reading": "KAXQLIQGUZGHOTSORRESTEASTNORTHEASTSUPPLICFZRVMYCOUNGEXPERTYAAEBBERLINCLOCKEDADOGSBQXBVUZRMQQDKJBR",
+          "move": null
+        },
+        {
+          "score": -300.580073843637,
+          "reading": "KAXQLIQGUZGHOTSORRESTEASTNORTHEASTSUPPLIJFZRWMYCOUNTEXPERTYAAEBBERLINCLOCKEDADOGSGQXBVUZRMQQVKJBR",
+          "move": [
+            1,
+            7,
+            13
+          ]
+        },
+        {
+          "score": -296.0092405583742,
+          "reading": "JAXQLPQYUZGHOTFORRESTEASTNORTHEASTFUPPLIJFZRWMYCOUNTEXPERTYAAEBBERLINCLOCKEDADOGSGNXBVUZRMQQVKKBR",
+          "move": [
+            1,
+            5,
+            23
+          ]
+        },
+        {
+          "score": -295.4036855029115,
+          "reading": "JAXQLPQYUZGHOTFORRESTEASTNORTHEASTFUPPLIJFZRJMYCOUNTEXPERTYAAEBBERLINCLOCKEDADOGSGDXBVUZRMQQSKABR",
+          "move": [
+            1,
+            13,
+            23
+          ]
+        },
+        {
+          "score": -295.08649484852714,
+          "reading": "JAXQLPQYURGHOTFORRESTEASTNORTHEASTFUPPLIJFZRIMYCOUNTEXPERTYAAEBBERLINCLOCKEDADOGSGDXBVUZVMQQEKABR",
+          "move": [
+            1,
+            23,
+            24
+          ]
+        },
+        {
+          "score": -294.8146927785294,
+          "reading": "WAXQLPQYURGHOTFORRESTEASTNORTHEASTFUPPLIWFZRIMYCOUNTEXPERTYAAEBBERLINCLOCKEDADOGSGDXBVUZVMQQEKABR",
+          "move": [
+            0,
+            5,
+            21
+          ]
+        },
+        {
+          "score": -294.8133827434146,
+          "reading": "WAXVLPVYURGHOTFORRESTEASTNORTHEASTFUPPLIWFZRIMYCOUNTEXPERTYAAEBBERLINCLOCKEDADOGSGDXBQUZQMVVEKABR",
+          "move": [
+            0,
+            1,
+            15
+          ]
+        },
+        {
+          "score": -294.8133809213919,
+          "reading": "WAXVLPVYURGHOTFORRESTEASTNORTHEASTFUPPLIWFJRIMYCOUNTEXPERTYAAEBBERLINCLOCKEDADOGSGDXBQUJQMVVEKABR",
+          "move": [
+            0,
+            17,
+            21
+          ]
+        }
+      ],
+      "parent_index": 14,
+      "setting": [
+        4,
+        25,
+        1,
+        12,
+        24
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 15
+        }
+      ],
+      "initial_reading": "KAXQLIQGUZGHOTSORRESTEASTNORTHEASTSUPPLICFZRVMYCOUNGEXPERTYAAEBBERLINCLOCKEDADOGSBQXBVUZRMQQDKJBR",
+      "initial_alphabets": [
+        "EQUMGJIFHDBCYAPVRZONXWLKTS",
+        "WTIFRCZEGPQAUJBNVLYXMSKOHD"
+      ],
+      "initial_lexical_score": -308.2974476324621,
+      "lexical_improvement": 13.48406671107017,
+      "fourgram_score": -227408
+    },
+    {
+      "reading": "FHSKZJQYFXLZLVQLSQHALEASTNORTHEASTOFSUCHMYAWEBSTAROFKLHESJTLVEDBERLINCLOCKSGJTWOJJPGHRPXBXUPIDLYA",
+      "alphabets": [
+        "ELUVRTFSQZODNKIWGAYHCPJBMX",
+        "DLJCTIOWFNYKEHMVPUGRXBAZQS"
+      ],
+      "lexical_score": -296.4596843488151,
+      "accepted_steps": 5,
+      "stop": "local optimum",
+      "labelled_evaluations": 870,
+      "distinct_readings_scored": 855,
+      "trajectory": [
+        {
+          "score": -296.5956842308258,
+          "reading": "FHSKXZIYFJLXLVWLSWHALEASTNORTHEASTOFSUCHMYAGEBSTAROFKLHCSZTLVEDBERLINCLOCKSQQTGQZZPOHRPJBJUPIDLYA",
+          "move": null
+        },
+        {
+          "score": -296.55085968641475,
+          "reading": "FHSKXZWYFJLXLVWLSWHALEASTNORTHEASTOFSUCHMYAGEBSTAROFKLHESZTLVEDBERLINCLOCKSQZTGOZZPQHRPJBJUPIDLYA",
+          "move": [
+            1,
+            0,
+            20
+          ]
+        },
+        {
+          "score": -296.45987468406884,
+          "reading": "FHSKXZGYFJLXLVGLSGHALEASTNORTHEASTOFSUCHMYAWEBSTAROFKLHESZTLVEDBERLINCLOCKSQZTWOZZPQHRPJBJUPIDLYA",
+          "move": [
+            0,
+            8,
+            15
+          ]
+        },
+        {
+          "score": -296.4597034184376,
+          "reading": "FHSKZXGYFJLZLVGLSGHALEASTNORTHEASTOFSUCHMYAWEBSTAROFKLHESXTLVEDBERLINCLOCKSQXTWOXXPQHRPJBJUPIDLYA",
+          "move": [
+            0,
+            9,
+            22
+          ]
+        },
+        {
+          "score": -296.45969332141635,
+          "reading": "FHSKZJGYFXLZLVGLSGHALEASTNORTHEASTOFSUCHMYAWEBSTAROFKLHESJTLVEDBERLINCLOCKSQJTWOJJPQHRPXBXUPIDLYA",
+          "move": [
+            0,
+            22,
+            25
+          ]
+        },
+        {
+          "score": -296.4596843488151,
+          "reading": "FHSKZJQYFXLZLVQLSQHALEASTNORTHEASTOFSUCHMYAWEBSTAROFKLHESJTLVEDBERLINCLOCKSGJTWOJJPGHRPXBXUPIDLYA",
+          "move": [
+            0,
+            8,
+            16
+          ]
+        }
+      ],
+      "parent_index": 10,
+      "setting": [
+        8,
+        27,
+        2,
+        22,
+        22
+      ],
+      "selected_by": [
+        {
+          "ranking": "top_fourgram",
+          "rank": 11
+        }
+      ],
+      "initial_reading": "FHSKXZIYFJLXLVWLSWHALEASTNORTHEASTOFSUCHMYAGEBSTAROFKLHCSZTLVEDBERLINCLOCKSQQTGQZZPOHRPJBJUPIDLYA",
+      "initial_alphabets": [
+        "ELUVRTFSWXODNKIGQAYHCPZBMJ",
+        "XLJCTIOWFNYKEHMVPUGRDBAZQS"
+      ],
+      "initial_lexical_score": -296.5956842308258,
+      "lexical_improvement": 0.135999882010708,
+      "fourgram_score": -232743
+    }
+  ]
+}

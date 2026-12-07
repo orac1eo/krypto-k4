@@ -383,6 +383,11 @@ comparisons reduce two wrong-text margins without reversing them.
 An exact join excludes all 77,744 catalogue plaintext alphabets for the anchored two-carry schedules, even with an arbitrary ciphertext alphabet. Independent planted and exhaustive small cases validate the joins.
 [Research record](notes/keyword-wheels.md)
 
+## Stage 32 — Lexical refinement of K4 finalists
+
+All forty saved K4 finalists reach single-swap local optima under the fixed word model. Scores improve, but every endpoint remains incoherent. Full keys, trajectories and re-encryption checks are retained.
+[Research record](notes/k4-lexical-refinement.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -464,5 +469,6 @@ python3 experiments/lexical_precision.py
 python3 experiments/lexical_validation.py
 python3 experiments/bigram_lexical_model.py
 python3 experiments/keyword_wheels.py
+python3 experiments/k4_lexical_refinement.py
 python3 -m unittest discover -s experiments
 ```

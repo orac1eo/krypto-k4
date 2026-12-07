@@ -405,6 +405,11 @@ score above truth. Search recovery under this new objective remains untested.
 An exact join excludes all 77,744 catalogue plaintext alphabets for the anchored two-carry schedules, even with an arbitrary ciphertext alphabet. Independent planted and exhaustive small cases validate the joins.
 [Research record](keyword-wheels.md)
 
+## Stage 32 and lexical refinement of k4 finalists
+
+All forty saved K4 finalists reach single-swap local optima under the fixed word model. Scores improve, but every endpoint remains incoherent. Full keys, trajectories and re-encryption checks are retained.
+[Research record](k4-lexical-refinement.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
