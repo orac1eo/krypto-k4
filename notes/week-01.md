@@ -435,6 +435,11 @@ An arbitrary rotor permutation is constrained by partial-bijection consistency. 
 Published PK8, PK9 and PK10 constructions reproduce both directions exactly against the official ciphertexts. Pinned fixtures establish periodic-key addition, spiral transposition and a 21-layer composition as concrete experimental mechanisms, without asserting a connection to the K4 algorithm.
 [Research record](ctf-late-solutions.md)
 
+## Stage 38 and periodic sums and a short contradiction
+
+The PK8 periods 4, 5, 6 and 7 imply an integer identity predicting position 69 from the first public fragment. All eight alphabet/sign conventions contradict its known N. Broader period sets are classified by exact keystream-image dimension rather than raw key length.
+[Research record](periodic-key-sums.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
