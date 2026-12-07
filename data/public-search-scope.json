@@ -1,0 +1,429 @@
+{
+  "stage": 69,
+  "access_date": "2026-12-07",
+  "method": "Read-only pinned Git objects and published logs; no external Python, shell, make, or native program was imported or executed.",
+  "external_searches_rerun": false,
+  "sources": [
+    {
+      "repository": "https://github.com/keithadler/kryptos",
+      "commit": "714e7c252165e106b2b827eacab156c4005f2b90",
+      "release": "https://github.com/keithadler/kryptos/releases/tag/v1.0.0",
+      "files": [
+        {
+          "path": "README.md",
+          "git_blob_oid": "f226590ac78700540bb091f7586d898649ff006d",
+          "sha256": "d5b153efc006c212fdb8ee765f3513b07194416c442e7cd0feceff7d8b41fa11",
+          "bytes": 4365,
+          "url": "https://github.com/keithadler/kryptos/blob/714e7c252165e106b2b827eacab156c4005f2b90/README.md"
+        },
+        {
+          "path": "SEARCH.md",
+          "git_blob_oid": "0b2a8c653603f7d3e4630bdc7457a7bc9e7c109b",
+          "sha256": "07c5ee8a6d33221ee984fa081a53db7499ea609a1ba9080fd1691fc11d63c5e9",
+          "bytes": 16341,
+          "url": "https://github.com/keithadler/kryptos/blob/714e7c252165e106b2b827eacab156c4005f2b90/SEARCH.md"
+        },
+        {
+          "path": "dictalpha.py",
+          "git_blob_oid": "b8c6b89031e48e95397e1c094952a05d6d542abc",
+          "sha256": "9134640d0a3d2a7161743e4df3e8bc8e0b8f85aaea59d1ac28c1869c7424b5b3",
+          "bytes": 2648,
+          "url": "https://github.com/keithadler/kryptos/blob/714e7c252165e106b2b827eacab156c4005f2b90/dictalpha.py"
+        },
+        {
+          "path": "attacks.py",
+          "git_blob_oid": "5573eb18abb1572bf9ceffb1df8eff3969d55ba2",
+          "sha256": "58fa0bffa30b89c285e76d876f49437dbdf4cb8d543c9ac7ee103548be5e0273",
+          "bytes": 8340,
+          "url": "https://github.com/keithadler/kryptos/blob/714e7c252165e106b2b827eacab156c4005f2b90/attacks.py"
+        },
+        {
+          "path": "quag34.py",
+          "git_blob_oid": "111555408d34e7ddfa2fb8788c6d35b2eb052261",
+          "sha256": "2300a415fc709b12d8d4a7a4f1e1d9ec3f1b40e30e1a645f60f51f2a119cdffa",
+          "bytes": 4925,
+          "url": "https://github.com/keithadler/kryptos/blob/714e7c252165e106b2b827eacab156c4005f2b90/quag34.py"
+        },
+        {
+          "path": "results/09_dictionary_alphabets_summary.txt",
+          "git_blob_oid": "e5ae2c37e3b5f4a11f175d9c3626fbfa8f778211",
+          "sha256": "058146a34a348d893c26c28584f32cc9a26838bcf400fc32df0b7e355c591764",
+          "bytes": 803,
+          "url": "https://github.com/keithadler/kryptos/blob/714e7c252165e106b2b827eacab156c4005f2b90/results/09_dictionary_alphabets_summary.txt"
+        },
+        {
+          "path": "results/01_periodic_progressive_autokey_hill.txt",
+          "git_blob_oid": "0c7efb0a085bb9a95367e60189889bc31b9e36c9",
+          "sha256": "0f02c7f9f4a826b7f0fc0c77544cd348d90c7f8b8655e77eef137139ef82be0a",
+          "bytes": 3985,
+          "url": "https://github.com/keithadler/kryptos/blob/714e7c252165e106b2b827eacab156c4005f2b90/results/01_periodic_progressive_autokey_hill.txt"
+        },
+        {
+          "path": "results/14_quagmire_III_IV_python.txt",
+          "git_blob_oid": "03aa1f0fca6482ed0c4041073cda634df25c937b",
+          "sha256": "605f5f42e8e824ef9f201b5799f47581d4f3e3ae3b60d0c202e29e4be0325806",
+          "bytes": 3749,
+          "url": "https://github.com/keithadler/kryptos/blob/714e7c252165e106b2b827eacab156c4005f2b90/results/14_quagmire_III_IV_python.txt"
+        },
+        {
+          "path": "results/21b_period19_repeat_control.txt",
+          "git_blob_oid": "9cb9a1e852f47fa73cbf9ecd9886ffb16e688e2b",
+          "sha256": "456d39317154bcded44ddd9aee25edb484443d0b6d20b7b57c67edf2af7efbaf",
+          "bytes": 256,
+          "url": "https://github.com/keithadler/kryptos/blob/714e7c252165e106b2b827eacab156c4005f2b90/results/21b_period19_repeat_control.txt"
+        }
+      ]
+    },
+    {
+      "repository": "https://github.com/Barneyjm/kryptos-k4",
+      "commit": "2db2722cc3f18c52d4d8369d7adc5a1db7e859d7",
+      "release": null,
+      "files": [
+        {
+          "path": "README.md",
+          "git_blob_oid": "7ee69efd75148a59a9b319cbeb06513c9d4f7cca",
+          "sha256": "227575c7d725e446c974cdbea6caf615ac5d11490846637dd2085c6a3f533dba",
+          "bytes": 15392,
+          "url": "https://github.com/Barneyjm/kryptos-k4/blob/2db2722cc3f18c52d4d8369d7adc5a1db7e859d7/README.md"
+        },
+        {
+          "path": "scripts/round3.py",
+          "git_blob_oid": "bfa9e12630a4fa3cc1645e54f24ef7bf230b1f9e",
+          "sha256": "a76b0867fcce3ceac9209f592691d027a05613cf88c2a9f90b6fed0a28a4536a",
+          "bytes": 3256,
+          "url": "https://github.com/Barneyjm/kryptos-k4/blob/2db2722cc3f18c52d4d8369d7adc5a1db7e859d7/scripts/round3.py"
+        },
+        {
+          "path": "scripts/cokernel.py",
+          "git_blob_oid": "63481c1404b3ede1d1b7686a45dfe9acd5832f04",
+          "sha256": "91105ffbfffa873daac57706ec3a83db02abff11b17abc13e608b16741cc208c",
+          "bytes": 2988,
+          "url": "https://github.com/Barneyjm/kryptos-k4/blob/2db2722cc3f18c52d4d8369d7adc5a1db7e859d7/scripts/cokernel.py"
+        },
+        {
+          "path": "scripts/gap1.py",
+          "git_blob_oid": "16e7e4d12386a4dd223a3f9bc385cf611f491173",
+          "sha256": "a2c780b33222b6577bf33f1e73903e95898417676163513680866016c65cb21d",
+          "bytes": 2105,
+          "url": "https://github.com/Barneyjm/kryptos-k4/blob/2db2722cc3f18c52d4d8369d7adc5a1db7e859d7/scripts/gap1.py"
+        },
+        {
+          "path": "scripts/longper.py",
+          "git_blob_oid": "bf74970bbb9499a2e9315fca0825acfa926878ab",
+          "sha256": "8b0ebf5d77ba5361d754e85f9ae8cc083f88318c23bee01f1c6c6b91c74b1397",
+          "bytes": 2864,
+          "url": "https://github.com/Barneyjm/kryptos-k4/blob/2db2722cc3f18c52d4d8369d7adc5a1db7e859d7/scripts/longper.py"
+        },
+        {
+          "path": "scripts/rk_mixed.py",
+          "git_blob_oid": "1e780d0df03997c1db111055de63630eabc98c65",
+          "sha256": "ce1a8508b825d54c88404c05f080329af44af10fa2331e87a6daf97c8ec35d5e",
+          "bytes": 3219,
+          "url": "https://github.com/Barneyjm/kryptos-k4/blob/2db2722cc3f18c52d4d8369d7adc5a1db7e859d7/scripts/rk_mixed.py"
+        },
+        {
+          "path": "results/longper.out",
+          "git_blob_oid": "599798e8a240146adc6746b948ca4ae3cc7547c0",
+          "sha256": "d7ec51eaa82e618d961f590b9b6f76606fbf5f88d8b20fc0a5c1b29a42f056ef",
+          "bytes": 1071,
+          "url": "https://github.com/Barneyjm/kryptos-k4/blob/2db2722cc3f18c52d4d8369d7adc5a1db7e859d7/results/longper.out"
+        }
+      ]
+    }
+  ],
+  "keith_dictionary_scope": {
+    "reported_alphabet_count": 208671,
+    "reported_input_word_count": 234454,
+    "variable_alphabet": "one W at a time; unique keyword prefix followed by unused A-Z",
+    "ordered_roles": [
+      [
+        "W",
+        "AZ"
+      ],
+      [
+        "AZ",
+        "W"
+      ],
+      [
+        "W",
+        "W"
+      ],
+      [
+        "KRYPTOS",
+        "W"
+      ],
+      [
+        "W",
+        "KRYPTOS"
+      ]
+    ],
+    "sign_conventions": [
+      "difference",
+      "sum"
+    ],
+    "lengths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "reported_period26_survivors": {
+      "W-KA vig": 12205,
+      "Q2 vig": 239,
+      "KA-W vig": 1550,
+      "Q1 vig": 30315,
+      "Q1 beau": 1165,
+      "Q2 beau": 2334,
+      "Q3 beau": 964,
+      "W-KA beau": 16644,
+      "KA-W beau": 2857
+    },
+    "reported_survivor_sum": 68273,
+    "independent_keyword_cartesian_product": false,
+    "full_remaining_key_optimization_in_dictalpha": false
+  },
+  "keith_progressive_scope": {
+    "default_alphabets": [
+      "AZ",
+      "KRYPTOS"
+    ],
+    "optional_theme_extension": true,
+    "primer_lengths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "drifts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "reported_default_survivors": [
+      {
+        "convention": "difference",
+        "plain": "AZ",
+        "cipher": "KRYPTOS",
+        "period": 26,
+        "drifts": [
+          4,
+          17
+        ]
+      },
+      {
+        "convention": "difference",
+        "plain": "KRYPTOS",
+        "cipher": "AZ",
+        "period": 26,
+        "drifts": [
+          8,
+          21
+        ]
+      },
+      {
+        "convention": "sum",
+        "plain": "AZ",
+        "cipher": "KRYPTOS",
+        "period": 26,
+        "drifts": [
+          10,
+          23
+        ]
+      },
+      {
+        "convention": "sum",
+        "plain": "KRYPTOS",
+        "cipher": "AZ",
+        "period": 26,
+        "drifts": [
+          10,
+          23
+        ]
+      }
+    ]
+  },
+  "barney_scope": {
+    "linear_default_minimum_checks": 8,
+    "variable_alphabet_roles": [
+      [
+        "A",
+        "AZ"
+      ],
+      [
+        "A",
+        "KRYPTOS"
+      ],
+      [
+        "A",
+        "A"
+      ],
+      [
+        "AZ",
+        "A"
+      ],
+      [
+        "KRYPTOS",
+        "A"
+      ]
+    ],
+    "independent_dictionary_cartesian_product": false,
+    "longper_retested_lengths": [
+      17,
+      18,
+      23,
+      24
+    ],
+    "reported_alphabet_count_for_retest": 1801148,
+    "longper_completion_lengths": [
+      25,
+      26
+    ],
+    "longper_completion_alphabets": [
+      "AZ",
+      "KRYPTOS"
+    ],
+    "longper_completion_observed_crib_fits": 0
+  },
+  "resolved_reported_timeouts": {
+    "independent_arbitrary_alphabets": {
+      "periods": [
+        11,
+        12,
+        14,
+        18,
+        21
+      ],
+      "local_artifact": "data/arbitrary-periodic-alphabets.json"
+    },
+    "shared_alphabet_beaufort": {
+      "periods": [
+        13,
+        18
+      ],
+      "local_artifact": "data/common-beaufort.json"
+    }
+  },
+  "counterexample": {
+    "source": "data/period26-bound-pilot.json",
+    "source_sha256": "027a97892006545e4bad58529b3aa6a9a52e1c23f439a3c306e5901baa961f29",
+    "reference_sha256": "b97e7188936ee2b3725923dc59cf971b2976161b117a9c9f52709542e6ee8263",
+    "period": 26,
+    "plain_alphabet": "BOREKYPTSACDFGHIJLMNQUVWXZ",
+    "cipher_alphabet": "CLIFKRYPTOSABDEGHJMNQUVWXZ",
+    "plain_recipe": [
+      "BORE",
+      "KRYPTOS",
+      false
+    ],
+    "cipher_recipe": [
+      "CLIFF",
+      "KRYPTOS",
+      false
+    ],
+    "key": [
+      19,
+      5,
+      24,
+      5,
+      12,
+      21,
+      2,
+      3,
+      8,
+      8,
+      20,
+      19,
+      3,
+      5,
+      5,
+      19,
+      15,
+      8,
+      8,
+      2,
+      23,
+      0,
+      18,
+      23,
+      15,
+      1
+    ],
+    "reading": "JTPBAHVPTSOSAYKSGUKCBEASTNORTHEASTOBEILYFOURPRRZYHNJDVWSJJUZDUMBERLINCLOCKYMXEPNCFHMBFVGVRSJADDEW",
+    "all_97_ciphertext_letters_verified": true,
+    "all_24_public_letters_verified": true,
+    "affine_rank_relations": {
+      "plaintext_to_AZ": [],
+      "plaintext_to_KRYPTOS": [],
+      "ciphertext_to_AZ": [],
+      "ciphertext_to_KRYPTOS": [],
+      "plaintext_to_ciphertext": []
+    },
+    "interpretation": "An existing incoherent feasible construction outside the five single-variable dictionary roles, not a K4 solution or a claim about inclusion in an unretained external dictionary."
+  }
+}

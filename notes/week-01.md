@@ -590,6 +590,11 @@ All 26 drifts at primer length five have zero matching independent alphabet pair
 One shared-input native process completes all 468 length/drift settings for primer lengths 1–18. Lengths 1–16 have no catalogue pairs; length 17 has 12 labelled parents and length 18 has 276. An independent adjacent-phase-signature audit verifies every count and membership hash. These survivors contain 7,188 complete numerical keys; census witnesses are not language-search results.
 [Research record](progressive-catalogue-batch.md)
 
+## Stage 69 and published search scopes
+
+A pinned-source audit of two public repositories distinguishes their large single-variable dictionary scans from independent keyword-alphabet pairs. Their retained compatible settings are not inconsistency proofs. Sixteen source-file hashes, the exact role restrictions and a re-encrypted scope witness support the comparison; no external search code was executed.
+[Research record](public-search-scope.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
