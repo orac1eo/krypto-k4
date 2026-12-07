@@ -485,6 +485,11 @@ The unchanged permutation-constraint solver rejects all 599,296 settings across 
 Every eight-column order is tested after the fixed PK9-style spiral. The period-nine primary arm and four two-sided extensions yield no joint fits across 1,612,800 settings. A conditional control uniquely recovers the actual PK9 column order and full 144-letter plaintext.
 [Research record](keyed-spiral-periodic.md)
 
+## Stage 48 and period sensitivity of the keyed spiral
+
+All periods 1–25 fail within the fixed spiral and unknown eight-column-order construction. Period 26 leaves 11,520 weak fits, each imposing one repeated-phase equality and admitting 17,576 completions. Every conditional key and plaintext mask is retained; no plaintext recovery is claimed.
+[Research record](keyed-spiral-periods.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
