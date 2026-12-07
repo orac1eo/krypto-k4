@@ -1,0 +1,772 @@
+{
+  "orders": 40320,
+  "summary": {
+    "linear": {
+      "training_fits": 7,
+      "joint_linear_fits": 0,
+      "invertible_fits": 0,
+      "settings": 161280
+    },
+    "affine": {
+      "training_fits": 2447,
+      "joint_linear_fits": 0,
+      "invertible_fits": 0,
+      "settings": 161280
+    }
+  },
+  "rejections": [
+    {
+      "affine": false,
+      "stage": "first",
+      "prime": 2,
+      "row": 0,
+      "settings": 129490
+    },
+    {
+      "affine": false,
+      "stage": "first",
+      "prime": 2,
+      "row": 1,
+      "settings": 12972
+    },
+    {
+      "affine": false,
+      "stage": "first",
+      "prime": 2,
+      "row": 2,
+      "settings": 11563
+    },
+    {
+      "affine": false,
+      "stage": "first",
+      "prime": 13,
+      "row": 0,
+      "settings": 7218
+    },
+    {
+      "affine": false,
+      "stage": "first",
+      "prime": 13,
+      "row": 1,
+      "settings": 30
+    },
+    {
+      "affine": false,
+      "stage": "joint",
+      "prime": 2,
+      "row": 0,
+      "settings": 6
+    },
+    {
+      "affine": false,
+      "stage": "joint",
+      "prime": 2,
+      "row": 1,
+      "settings": 1
+    },
+    {
+      "affine": true,
+      "stage": "first",
+      "prime": 2,
+      "row": 0,
+      "settings": 103310
+    },
+    {
+      "affine": true,
+      "stage": "first",
+      "prime": 2,
+      "row": 1,
+      "settings": 12616
+    },
+    {
+      "affine": true,
+      "stage": "first",
+      "prime": 2,
+      "row": 2,
+      "settings": 10939
+    },
+    {
+      "affine": true,
+      "stage": "first",
+      "prime": 13,
+      "row": 0,
+      "settings": 31784
+    },
+    {
+      "affine": true,
+      "stage": "first",
+      "prime": 13,
+      "row": 1,
+      "settings": 184
+    },
+    {
+      "affine": true,
+      "stage": "joint",
+      "prime": 2,
+      "row": 0,
+      "settings": 2267
+    },
+    {
+      "affine": true,
+      "stage": "joint",
+      "prime": 2,
+      "row": 1,
+      "settings": 173
+    },
+    {
+      "affine": true,
+      "stage": "joint",
+      "prime": 2,
+      "row": 2,
+      "settings": 5
+    },
+    {
+      "affine": true,
+      "stage": "joint",
+      "prime": 13,
+      "row": 0,
+      "settings": 2
+    }
+  ],
+  "outcome_sha256": "471581e203c1c9f0bebfdb6e52cd283e581b59fba73cc0d662cb3859d44961b2",
+  "survivors": [],
+  "certificate_examples": [
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "plain_alphabet": "A-Z",
+      "cipher_alphabet": "A-Z",
+      "affine": false,
+      "training_fits": false,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "first",
+        "prime": 2,
+        "row": 0,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "positions": [
+          22,
+          25,
+          28,
+          31,
+          34
+        ],
+        "residue": 1
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "plain_alphabet": "KRYPTOS",
+      "cipher_alphabet": "A-Z",
+      "affine": false,
+      "training_fits": false,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "first",
+        "prime": 13,
+        "row": 0,
+        "weights": [
+          11,
+          2,
+          6,
+          1,
+          0
+        ],
+        "positions": [
+          22,
+          25,
+          28,
+          31,
+          34
+        ],
+        "residue": 3
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "plain_alphabet": "A-Z",
+      "cipher_alphabet": "A-Z",
+      "affine": true,
+      "training_fits": false,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "first",
+        "prime": 13,
+        "row": 0,
+        "weights": [
+          3,
+          0,
+          12,
+          10,
+          1
+        ],
+        "positions": [
+          22,
+          25,
+          28,
+          31,
+          34
+        ],
+        "residue": 2
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "plain_alphabet": "A-Z",
+      "cipher_alphabet": "KRYPTOS",
+      "affine": true,
+      "training_fits": false,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "first",
+        "prime": 2,
+        "row": 0,
+        "weights": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "positions": [
+          22,
+          25,
+          28,
+          31,
+          34
+        ],
+        "residue": 1
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        5,
+        7
+      ],
+      "plain_alphabet": "A-Z",
+      "cipher_alphabet": "A-Z",
+      "affine": true,
+      "training_fits": false,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "first",
+        "prime": 2,
+        "row": 2,
+        "weights": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "positions": [
+          24,
+          27,
+          30,
+          33
+        ],
+        "residue": 1
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        5
+      ],
+      "plain_alphabet": "KRYPTOS",
+      "cipher_alphabet": "A-Z",
+      "affine": false,
+      "training_fits": false,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "first",
+        "prime": 2,
+        "row": 2,
+        "weights": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "positions": [
+          24,
+          27,
+          30,
+          33
+        ],
+        "residue": 1
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        6,
+        7,
+        5
+      ],
+      "plain_alphabet": "KRYPTOS",
+      "cipher_alphabet": "A-Z",
+      "affine": true,
+      "training_fits": true,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "joint",
+        "prime": 2,
+        "row": 0,
+        "weights": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "positions": [
+          22,
+          25,
+          28,
+          31,
+          34,
+          64,
+          67,
+          70,
+          73
+        ],
+        "residue": 1
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        7,
+        5,
+        6
+      ],
+      "plain_alphabet": "KRYPTOS",
+      "cipher_alphabet": "A-Z",
+      "affine": true,
+      "training_fits": false,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "first",
+        "prime": 2,
+        "row": 1,
+        "weights": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "positions": [
+          23,
+          26,
+          29,
+          32
+        ],
+        "residue": 1
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        6,
+        4,
+        5,
+        3,
+        7
+      ],
+      "plain_alphabet": "KRYPTOS",
+      "cipher_alphabet": "A-Z",
+      "affine": false,
+      "training_fits": false,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "first",
+        "prime": 2,
+        "row": 1,
+        "weights": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "positions": [
+          23,
+          26,
+          29,
+          32
+        ],
+        "residue": 1
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        2,
+        6,
+        5,
+        7,
+        3
+      ],
+      "plain_alphabet": "KRYPTOS",
+      "cipher_alphabet": "A-Z",
+      "affine": false,
+      "training_fits": false,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "first",
+        "prime": 13,
+        "row": 1,
+        "weights": [
+          7,
+          11,
+          11,
+          1
+        ],
+        "positions": [
+          23,
+          26,
+          29,
+          32
+        ],
+        "residue": 10
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        2,
+        7,
+        3,
+        6,
+        5
+      ],
+      "plain_alphabet": "A-Z",
+      "cipher_alphabet": "A-Z",
+      "affine": true,
+      "training_fits": true,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "joint",
+        "prime": 2,
+        "row": 1,
+        "weights": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "positions": [
+          23,
+          26,
+          29,
+          32,
+          65,
+          68,
+          71,
+          74
+        ],
+        "residue": 1
+      }
+    },
+    {
+      "order": [
+        0,
+        1,
+        5,
+        2,
+        7,
+        4,
+        6,
+        3
+      ],
+      "plain_alphabet": "KRYPTOS",
+      "cipher_alphabet": "A-Z",
+      "affine": true,
+      "training_fits": false,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "first",
+        "prime": 13,
+        "row": 1,
+        "weights": [
+          1,
+          2,
+          9,
+          1
+        ],
+        "positions": [
+          23,
+          26,
+          29,
+          32
+        ],
+        "residue": 10
+      }
+    },
+    {
+      "order": [
+        1,
+        7,
+        2,
+        0,
+        4,
+        3,
+        6,
+        5
+      ],
+      "plain_alphabet": "A-Z",
+      "cipher_alphabet": "A-Z",
+      "affine": false,
+      "training_fits": true,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "joint",
+        "prime": 2,
+        "row": 0,
+        "weights": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "positions": [
+          22,
+          25,
+          28,
+          31,
+          34,
+          64,
+          67,
+          70,
+          73
+        ],
+        "residue": 1
+      }
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        6,
+        7,
+        2,
+        5,
+        1
+      ],
+      "plain_alphabet": "A-Z",
+      "cipher_alphabet": "KRYPTOS",
+      "affine": true,
+      "training_fits": true,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "joint",
+        "prime": 13,
+        "row": 0,
+        "weights": [
+          11,
+          9,
+          6,
+          12,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "positions": [
+          22,
+          25,
+          28,
+          31,
+          34,
+          64,
+          67,
+          70,
+          73
+        ],
+        "residue": 2
+      }
+    },
+    {
+      "order": [
+        3,
+        4,
+        7,
+        2,
+        6,
+        0,
+        5,
+        1
+      ],
+      "plain_alphabet": "A-Z",
+      "cipher_alphabet": "KRYPTOS",
+      "affine": true,
+      "training_fits": true,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "joint",
+        "prime": 2,
+        "row": 2,
+        "weights": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "positions": [
+          24,
+          27,
+          30,
+          33,
+          66,
+          69,
+          72
+        ],
+        "residue": 1
+      }
+    },
+    {
+      "order": [
+        4,
+        7,
+        1,
+        5,
+        0,
+        3,
+        6,
+        2
+      ],
+      "plain_alphabet": "A-Z",
+      "cipher_alphabet": "KRYPTOS",
+      "affine": false,
+      "training_fits": true,
+      "joint_linear_fits": false,
+      "invertible_fits": false,
+      "rejection": {
+        "stage": "joint",
+        "prime": 2,
+        "row": 1,
+        "weights": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "positions": [
+          23,
+          26,
+          29,
+          32,
+          65,
+          68,
+          71,
+          74
+        ],
+        "residue": 1
+      }
+    }
+  ],
+  "seconds": 25.64366964999863
+}

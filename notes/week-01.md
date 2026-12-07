@@ -510,6 +510,11 @@ All three newly selected disjoint passages are recovered exactly with column ord
 Six fixed K2/K3 windows recover exactly with column order, key and convention withheld, while preserving source spellings. The frozen pipeline enumerates 1,151,579,520 completions. These published-text controls test language applicability within the supplied architecture, not historical cipher discovery.
 [Research record](kryptos-discovery-controls.md)
 
+## Stage 53 and hill blocks before unknown column order
+
+All 322,560 linear and affine Hill settings fail the joint clue equations before invertibility is considered. Exact row-space invertibility checks and independent literal controls validate the solver. The exclusion retains the specified 96-letter block alignment and rank-preserving singleton rule.
+[Research record](hill-keyed-spiral.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

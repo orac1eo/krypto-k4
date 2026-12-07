@@ -488,6 +488,11 @@ All three newly selected disjoint passages are recovered exactly with column ord
 Six fixed K2/K3 windows recover exactly with column order, key and convention withheld, while preserving source spellings. The frozen pipeline enumerates 1,151,579,520 completions. These published-text controls test language applicability within the supplied architecture, not historical cipher discovery.
 [Research record](notes/kryptos-discovery-controls.md)
 
+## Stage 53 — Hill blocks before unknown column order
+
+All 322,560 linear and affine Hill settings fail the joint clue equations before invertibility is considered. Exact row-space invertibility checks and independent literal controls validate the solver. The exclusion retains the specified 96-letter block alignment and rank-preserving singleton rule.
+[Research record](notes/hill-keyed-spiral.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -591,5 +596,6 @@ python3 experiments/keyed_spiral_completions.py
 python3 experiments/antipodes_collation.py
 python3 experiments/keyed_spiral_discovery.py
 python3 experiments/kryptos_discovery_controls.py
+python3 experiments/hill_keyed_spiral.py
 python3 -m unittest discover -s experiments
 ```
