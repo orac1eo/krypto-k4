@@ -570,6 +570,11 @@ Six new held-out passages are recovered in full with both alphabets and all key 
 A primer plus a fixed shift per cycle has 402 feasible and 274 certified impossible length/drift settings among 676 labels. Unit scaling reduces construction to 104 cases, with every expanded outcome checked directly. The minimum feasible primer has five entries; this is not a repeating period-five cipher. Arbitrary alphabet witnesses establish compatibility only, without a language search or claims about hidden K4 letters.
 [Research record](progressive-periodic-alphabets.md)
 
+## Stage 65 and a cheaper unary bound before shared-variable completion
+
+Three fixed unary relaxations provide another safe bound on all 1,072 Stage 58 sample parents. Paired complete-cascade benchmarks measure a 1.20-fold scan speedup under the original seed and 5.98-fold under a stronger verified seed, with separate process timings and scope limits. Literal positive and signed-weight controls pass. The ongoing production run is unchanged; any future handoff must preserve old prefixes and seed provenance.
+[Research record](period26-unary-bound.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

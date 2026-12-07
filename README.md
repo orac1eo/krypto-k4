@@ -548,6 +548,11 @@ Six new held-out passages are recovered in full with both alphabets and all key 
 A primer plus a fixed shift per cycle has 402 feasible and 274 certified impossible length/drift settings among 676 labels. Unit scaling reduces construction to 104 cases, with every expanded outcome checked directly. The minimum feasible primer has five entries; this is not a repeating period-five cipher. Arbitrary alphabet witnesses establish compatibility only, without a language search or claims about hidden K4 letters.
 [Research record](notes/progressive-periodic-alphabets.md)
 
+## Stage 65 — A cheaper unary bound before shared-variable completion
+
+Three fixed unary relaxations provide another safe bound on all 1,072 Stage 58 sample parents. Paired complete-cascade benchmarks measure a 1.20-fold scan speedup under the original seed and 5.98-fold under a stronger verified seed, with separate process timings and scope limits. Literal positive and signed-weight controls pass. The ongoing production run is unchanged; any future handoff must preserve old prefixes and seed provenance.
+[Research record](notes/period26-unary-bound.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -663,5 +668,6 @@ python3 experiments/period26_canonical.py prepare --directory /tmp/k4-stage61-pl
 python3 experiments/common_beaufort.py
 python3 experiments/keyword_alphabet_discovery.py
 python3 experiments/progressive_periodic_alphabets.py
+python3 experiments/period26_unary_bound.py
 python3 -m unittest discover -s experiments
 ```
