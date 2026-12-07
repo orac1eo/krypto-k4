@@ -505,6 +505,11 @@ Conservative photographic readings support 97 upper-copy and 43 lower-copy lette
 All three newly selected disjoint passages are recovered exactly with column order, numerical key and outer convention withheld. The search exhausts 696,009,600 completions under the frozen objective. Architecture and period remain supplied; the weekly checkpoint records this limitation and the unsolved K4 objective.
 [Research record](keyed-spiral-discovery.md)
 
+## Stage 52 and published kryptos language as recovery controls
+
+Six fixed K2/K3 windows recover exactly with column order, key and convention withheld, while preserving source spellings. The frozen pipeline enumerates 1,151,579,520 completions. These published-text controls test language applicability within the supplied architecture, not historical cipher discovery.
+[Research record](kryptos-discovery-controls.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
