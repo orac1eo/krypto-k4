@@ -337,6 +337,16 @@ Lexical scoring prefers truth, yet truth is absent from the candidate set contai
 per placement. Candidate retention limits what reranking can
 recover. [Budget and retention experiment](notes/native-placement-deeper.md)
 
+## Stage 26 — What happens across every feasible anchored schedule?
+
+All 226 unit representatives and 140,388 legal placements receive three
+native restarts of 3,000 proposals each. The 1,263,492,000 proposals produce
+140,370 distinct readings. The best fourgram score is −206.031 and the best
+lexical score is −278.323397. Both leading settings were outside the earlier
+ten, and both readings remain incoherent. Checkpoint replay independently
+reproduces the complete result digest and both top-twenty lists.
+[Scope, provenance and results](notes/native-k4-search.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -411,5 +421,6 @@ python3 experiments/placement_recovery.py
 python3 experiments/native_placement_recovery.py
 python3 experiments/lexical_model.py
 python3 experiments/native_placement_deeper.py
+python3 experiments/native_k4_search.py
 python3 -m unittest discover -s experiments
 ```

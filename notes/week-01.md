@@ -360,6 +360,15 @@ returned placement winners, although lexical scoring would prefer it.
 Neighbor expansion can test candidates discarded by the fourgram objective.
 [Full retained set](native-placement-deeper.md)
 
+## Stage 26 and all anchored wheel schedules
+
+The full anchored family now has a fixed-budget run across every feasible
+schedule and observed placement. Its highest-scoring readings remain
+incoherent. The single fourgram winner retained at each placement limits
+lexical reranking, and no finite search bound excludes the family. Exact
+result digests and a verified checkpoint replay make the run reproducible.
+[Full search](native-k4-search.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

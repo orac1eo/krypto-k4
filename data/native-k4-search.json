@@ -1,0 +1,2888 @@
+{
+  "source_hashes": {
+    "data/k4.json": "b97e7188936ee2b3725923dc59cf971b2976161b117a9c9f52709542e6ee8263",
+    "data/english-fourgrams.txt": "7f27b05252b50f8dc0a701ab887a462c8ab0e553916d4877cb3430d4900faf31",
+    "data/english-words.json": "01070124c94bd7d8c6c0a40ddd40cdc0ec8e0863435e0a4bb3aeb2b305357cba",
+    "experiments/native_k4_search.py": "9ec10dc28e6959052820ed67046d3e4a0b73622b55e4c46963fbc28d1808ecc7",
+    "experiments/native_wheel_search.py": "fe5979cdcecbbb722cafaf6d5b588bb0c7cd8dbbbc4672ef3e9d360af7fb44d6",
+    "experiments/wheel_anneal.cpp": "3f5fe76372a69bec3c4672ef7cf0ef66b72d50bc8bbde0d00693e545d08d7546",
+    "experiments/component_connectivity.py": "6cd245cdedeabe245fa8163e1266a117d8c6f76411a447a16516ac7d4f8e7460",
+    "experiments/two_carry_wheels.py": "d33e99190dc3ecbb519986dbb2edb37c7649714ab81c3d8876b34742267ee48d",
+    "experiments/two_carry_search.py": "92a8378861ada032f9658c0a7fab0a574f8f20cb46a1fd7240f0f9a9b08f24eb",
+    "experiments/independent_wheels.py": "0219ec045952ded4603ee91caea28e6c6cd9709c5e3bd842015141303812e0d2",
+    "experiments/fourgram_model.py": "6d738e2dc95c354724c04ca4d7dd7dd3e84d0198dc030d2bb8d0d2dc1106681b",
+    "experiments/lexical_model.py": "35283bf1b3aad3ff81bb79f922a628b3510a89ac442538cceb1e017e1fc218c8"
+  },
+  "seed_base": 25013000,
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "restarts": 3,
+  "proposals_per_restart": 3000,
+  "batch_size": 512,
+  "score_order": 4,
+  "settings": [
+    [
+      2,
+      9,
+      1,
+      8,
+      24
+    ],
+    [
+      2,
+      10,
+      1,
+      16,
+      12
+    ],
+    [
+      2,
+      10,
+      1,
+      16,
+      25
+    ],
+    [
+      2,
+      10,
+      2,
+      6,
+      11
+    ],
+    [
+      2,
+      10,
+      2,
+      6,
+      24
+    ],
+    [
+      2,
+      13,
+      1,
+      13,
+      9
+    ],
+    [
+      2,
+      13,
+      2,
+      13,
+      5
+    ],
+    [
+      2,
+      17,
+      1,
+      16,
+      24
+    ],
+    [
+      2,
+      23,
+      1,
+      16,
+      22
+    ],
+    [
+      2,
+      23,
+      2,
+      6,
+      18
+    ],
+    [
+      2,
+      25,
+      1,
+      19,
+      17
+    ],
+    [
+      2,
+      25,
+      2,
+      25,
+      21
+    ],
+    [
+      2,
+      26,
+      1,
+      19,
+      17
+    ],
+    [
+      2,
+      26,
+      2,
+      25,
+      21
+    ],
+    [
+      2,
+      27,
+      1,
+      19,
+      17
+    ],
+    [
+      2,
+      27,
+      2,
+      25,
+      21
+    ],
+    [
+      4,
+      25,
+      1,
+      12,
+      24
+    ],
+    [
+      4,
+      25,
+      2,
+      11,
+      22
+    ],
+    [
+      4,
+      26,
+      1,
+      12,
+      24
+    ],
+    [
+      4,
+      26,
+      2,
+      11,
+      22
+    ],
+    [
+      4,
+      27,
+      1,
+      12,
+      24
+    ],
+    [
+      4,
+      27,
+      2,
+      11,
+      22
+    ],
+    [
+      8,
+      25,
+      1,
+      11,
+      11
+    ],
+    [
+      8,
+      25,
+      1,
+      24,
+      24
+    ],
+    [
+      8,
+      25,
+      2,
+      9,
+      9
+    ],
+    [
+      8,
+      25,
+      2,
+      22,
+      22
+    ],
+    [
+      8,
+      26,
+      1,
+      11,
+      11
+    ],
+    [
+      8,
+      26,
+      2,
+      9,
+      9
+    ],
+    [
+      8,
+      27,
+      1,
+      11,
+      11
+    ],
+    [
+      8,
+      27,
+      1,
+      24,
+      24
+    ],
+    [
+      8,
+      27,
+      2,
+      9,
+      9
+    ],
+    [
+      8,
+      27,
+      2,
+      22,
+      22
+    ],
+    [
+      9,
+      11,
+      1,
+      4,
+      8
+    ],
+    [
+      10,
+      11,
+      1,
+      20,
+      4
+    ],
+    [
+      10,
+      33,
+      1,
+      9,
+      4
+    ],
+    [
+      11,
+      17,
+      1,
+      4,
+      1
+    ],
+    [
+      11,
+      17,
+      1,
+      4,
+      14
+    ],
+    [
+      11,
+      23,
+      1,
+      4,
+      2
+    ],
+    [
+      11,
+      25,
+      1,
+      11,
+      7
+    ],
+    [
+      11,
+      25,
+      2,
+      9,
+      1
+    ],
+    [
+      11,
+      26,
+      1,
+      11,
+      7
+    ],
+    [
+      11,
+      26,
+      1,
+      24,
+      20
+    ],
+    [
+      11,
+      26,
+      2,
+      9,
+      1
+    ],
+    [
+      11,
+      26,
+      2,
+      22,
+      14
+    ],
+    [
+      12,
+      13,
+      1,
+      2,
+      20
+    ],
+    [
+      12,
+      13,
+      1,
+      3,
+      19
+    ],
+    [
+      12,
+      13,
+      1,
+      4,
+      18
+    ],
+    [
+      12,
+      13,
+      1,
+      6,
+      16
+    ],
+    [
+      12,
+      13,
+      1,
+      7,
+      15
+    ],
+    [
+      12,
+      13,
+      1,
+      8,
+      14
+    ],
+    [
+      12,
+      13,
+      1,
+      9,
+      13
+    ],
+    [
+      12,
+      13,
+      1,
+      10,
+      12
+    ],
+    [
+      12,
+      13,
+      1,
+      11,
+      11
+    ],
+    [
+      12,
+      13,
+      1,
+      12,
+      10
+    ],
+    [
+      12,
+      13,
+      1,
+      13,
+      9
+    ],
+    [
+      12,
+      13,
+      1,
+      17,
+      5
+    ],
+    [
+      12,
+      13,
+      1,
+      18,
+      4
+    ],
+    [
+      12,
+      13,
+      1,
+      25,
+      23
+    ],
+    [
+      12,
+      13,
+      2,
+      1,
+      17
+    ],
+    [
+      12,
+      13,
+      2,
+      3,
+      15
+    ],
+    [
+      12,
+      13,
+      2,
+      5,
+      13
+    ],
+    [
+      12,
+      13,
+      2,
+      7,
+      11
+    ],
+    [
+      12,
+      13,
+      2,
+      8,
+      10
+    ],
+    [
+      12,
+      13,
+      2,
+      9,
+      9
+    ],
+    [
+      12,
+      13,
+      2,
+      11,
+      7
+    ],
+    [
+      12,
+      13,
+      2,
+      13,
+      5
+    ],
+    [
+      12,
+      13,
+      2,
+      17,
+      1
+    ],
+    [
+      12,
+      13,
+      2,
+      19,
+      25
+    ],
+    [
+      12,
+      13,
+      2,
+      21,
+      23
+    ],
+    [
+      12,
+      13,
+      2,
+      23,
+      21
+    ],
+    [
+      12,
+      13,
+      2,
+      24,
+      20
+    ],
+    [
+      12,
+      13,
+      2,
+      25,
+      19
+    ],
+    [
+      12,
+      17,
+      1,
+      22,
+      13
+    ],
+    [
+      12,
+      17,
+      2,
+      18,
+      13
+    ],
+    [
+      12,
+      25,
+      1,
+      9,
+      13
+    ],
+    [
+      12,
+      25,
+      2,
+      5,
+      13
+    ],
+    [
+      12,
+      26,
+      1,
+      9,
+      13
+    ],
+    [
+      12,
+      26,
+      2,
+      5,
+      13
+    ],
+    [
+      12,
+      27,
+      1,
+      9,
+      13
+    ],
+    [
+      12,
+      27,
+      2,
+      5,
+      13
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      1
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      2
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      3
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      4
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      6
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      7
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      8
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      9
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      10
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      11
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      12
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      13
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      15
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      16
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      17
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      24
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      25
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      1
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      3
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      4
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      5
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      6
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      7
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      8
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      9
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      11
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      13
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      15
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      17
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      19
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      21
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      22
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      23
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      24
+    ],
+    [
+      12,
+      67,
+      2,
+      18,
+      25
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      1
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      2
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      3
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      4
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      6
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      7
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      8
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      9
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      10
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      11
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      12
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      13
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      15
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      16
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      17
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      20
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      1
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      3
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      4
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      5
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      6
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      7
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      8
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      9
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      11
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      13
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      14
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      15
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      17
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      19
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      21
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      23
+    ],
+    [
+      12,
+      68,
+      2,
+      18,
+      25
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      1
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      2
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      3
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      4
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      6
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      7
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      8
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      9
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      10
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      11
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      12
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      13
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      15
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      16
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      17
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      21
+    ],
+    [
+      12,
+      69,
+      1,
+      22,
+      25
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      1
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      3
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      4
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      5
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      6
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      7
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      8
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      9
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      11
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      13
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      15
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      16
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      17
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      19
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      21
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      23
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      24
+    ],
+    [
+      12,
+      69,
+      2,
+      18,
+      25
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      2
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      3
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      4
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      6
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      7
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      8
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      9
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      10
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      11
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      12
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      13
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      15
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      16
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      17
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      21
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      25
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      1
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      3
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      4
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      5
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      6
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      7
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      8
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      9
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      11
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      13
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      15
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      16
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      17
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      19
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      21
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      23
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      24
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      25
+    ],
+    [
+      13,
+      24,
+      1,
+      9,
+      13
+    ],
+    [
+      13,
+      24,
+      2,
+      5,
+      13
+    ],
+    [
+      17,
+      24,
+      1,
+      9,
+      22
+    ],
+    [
+      17,
+      24,
+      2,
+      5,
+      18
+    ],
+    [
+      17,
+      33,
+      1,
+      5,
+      4
+    ],
+    [
+      23,
+      24,
+      1,
+      18,
+      22
+    ],
+    [
+      23,
+      33,
+      1,
+      10,
+      4
+    ],
+    [
+      24,
+      28,
+      1,
+      4,
+      18
+    ],
+    [
+      24,
+      28,
+      2,
+      8,
+      10
+    ]
+  ],
+  "fingerprint": "0c66cf9a64a2368b7d4c8250f127b917100692c8efacfb42a6f5529b8ebfaca7",
+  "labelled_schedules": 2712,
+  "unit_representatives": 226,
+  "placements": 140388,
+  "placement_counts": [
+    453,
+    432,
+    241,
+    333,
+    182,
+    640,
+    490,
+    305,
+    298,
+    871,
+    440,
+    603,
+    288,
+    364,
+    421,
+    537,
+    462,
+    585,
+    693,
+    749,
+    492,
+    706,
+    441,
+    1407,
+    322,
+    1313,
+    401,
+    368,
+    598,
+    1810,
+    491,
+    2236,
+    392,
+    657,
+    363,
+    400,
+    551,
+    405,
+    624,
+    668,
+    484,
+    2178,
+    626,
+    2158,
+    1033,
+    712,
+    355,
+    579,
+    450,
+    576,
+    544,
+    507,
+    381,
+    757,
+    513,
+    716,
+    1010,
+    1321,
+    583,
+    685,
+    576,
+    410,
+    936,
+    494,
+    512,
+    511,
+    622,
+    457,
+    388,
+    482,
+    2223,
+    447,
+    539,
+    408,
+    534,
+    279,
+    393,
+    383,
+    616,
+    348,
+    1235,
+    736,
+    686,
+    805,
+    601,
+    772,
+    326,
+    473,
+    438,
+    390,
+    627,
+    691,
+    569,
+    935,
+    762,
+    1040,
+    837,
+    457,
+    432,
+    1066,
+    456,
+    1118,
+    388,
+    1313,
+    385,
+    500,
+    557,
+    467,
+    454,
+    502,
+    536,
+    741,
+    622,
+    624,
+    491,
+    1313,
+    698,
+    881,
+    692,
+    519,
+    631,
+    340,
+    351,
+    407,
+    476,
+    614,
+    539,
+    478,
+    682,
+    890,
+    1358,
+    348,
+    385,
+    715,
+    347,
+    1235,
+    298,
+    1365,
+    388,
+    340,
+    408,
+    1222,
+    356,
+    318,
+    450,
+    421,
+    328,
+    334,
+    1186,
+    682,
+    479,
+    834,
+    520,
+    648,
+    264,
+    428,
+    466,
+    460,
+    545,
+    562,
+    525,
+    696,
+    904,
+    1471,
+    1050,
+    484,
+    493,
+    1066,
+    371,
+    585,
+    410,
+    1118,
+    432,
+    511,
+    376,
+    535,
+    1352,
+    439,
+    496,
+    422,
+    681,
+    624,
+    457,
+    669,
+    451,
+    755,
+    529,
+    439,
+    211,
+    295,
+    526,
+    467,
+    408,
+    530,
+    391,
+    451,
+    663,
+    1191,
+    824,
+    364,
+    489,
+    975,
+    323,
+    585,
+    468,
+    1170,
+    432,
+    364,
+    294,
+    493,
+    1014,
+    478,
+    447,
+    395,
+    647,
+    663,
+    361,
+    513,
+    511,
+    351,
+    347,
+    465,
+    606,
+    361,
+    307,
+    676
+  ],
+  "total_proposals": 1263492000,
+  "unique_readings": 140370,
+  "results_sha256": "d3bad34078d3bca441b9a488eac3a57cf792159b0e6b6cedd485aa328d74febe",
+  "native_seconds": 853.7812410720053,
+  "lexical_seconds": 32.999518144099056,
+  "elapsed_seconds": 897.083895496,
+  "top_fourgram": [
+    {
+      "score": -206031,
+      "setting": [
+        4,
+        25,
+        1,
+        12,
+        24
+      ],
+      "alphabets": [
+        "EZUGPFIQXDMYHABCWVONRJLKTS",
+        "WTIFRHZOGJQADPBXVLYNCSKUME"
+      ],
+      "reading": "QARZQWKBUTCXOTDOWWESTEASTNORTHEASTDUBBLIQQVWQGHYOUNEERSAWTHAVEMBERLINCLOCKEDEDOESIWQMCUUKBZHZKRMW",
+      "seed": 25020355,
+      "ordinal": 7355,
+      "schedule_index": 16,
+      "placement_index": 457,
+      "placement": [
+        25,
+        13,
+        20,
+        12
+      ],
+      "lexical_score": -310.26462747559225
+    },
+    {
+      "score": -206961,
+      "setting": [
+        8,
+        27,
+        1,
+        24,
+        24
+      ],
+      "alphabets": [
+        "EWPQJHXBLZTSCMKGARONIYVUDF",
+        "NEVURBZSLMPWQKJTOFYHADGXCI"
+      ],
+      "reading": "AJSWFSRZACYFYVJYMJRAYEASTNORTHEASTOASKTJCZQPYXDUQSHQWYRLMBUTTEMBERLINCLOCKSYNTPOSSIANGHISITOGETHA",
+      "seed": 25029671,
+      "ordinal": 16671,
+      "schedule_index": 29,
+      "placement_index": 1236,
+      "placement": [
+        11,
+        16,
+        17,
+        5
+      ],
+      "lexical_score": -300.07041076592117
+    },
+    {
+      "score": -207743,
+      "setting": [
+        12,
+        67,
+        1,
+        22,
+        16
+      ],
+      "alphabets": [
+        "ECONILQFJTSDHAGPBMVURZXKWY",
+        "DOXRHLENSAKCUPMTWFYZQJGIBV"
+      ],
+      "reading": "CKJEJXXRGZORBYMRDISTEEASTNORTHEASTCGVBRFUMINENDSSOFHEREATREQUOJBERLINCLOCKOFSUCTZEPNNCGPQATDIFFIC",
+      "seed": 25073172,
+      "ordinal": 60172,
+      "schedule_index": 93,
+      "placement_index": 65,
+      "placement": [
+        10,
+        13,
+        20,
+        12
+      ],
+      "lexical_score": -291.8941193595175
+    },
+    {
+      "score": -208882,
+      "setting": [
+        8,
+        25,
+        2,
+        22,
+        22
+      ],
+      "alphabets": [
+        "EBRJWGVMXLOPNTISYFCQDKZHUA",
+        "WRXJTZOSFLYIMNPAHBGKQUCVED"
+      ],
+      "reading": "VSSKTZYCVRGFHPXLTXSTDEASTNORTHEASTOVERYBAIAHNGSTOHIPATHATSUMMEMBERLINCLOCKEDAFBZEHISAWJJEJKAEQDPA",
+      "seed": 25026554,
+      "ordinal": 13554,
+      "schedule_index": 25,
+      "placement_index": 799,
+      "placement": [
+        15,
+        25,
+        2,
+        23
+      ],
+      "lexical_score": -296.9349173750584
+    },
+    {
+      "score": -209679,
+      "setting": [
+        8,
+        25,
+        2,
+        22,
+        22
+      ],
+      "alphabets": [
+        "EGRLZJVTXSOWNYIFPKCHDAUBMQ",
+        "WSEDTLOXFNYAMHPKJVGUQRICBZ"
+      ],
+      "reading": "VUWFWUACVQLYZJXJMXUDDEASTNORTHEASTOVERPANIHKPGSTOHIMASALMWMCLEIBERLINCLOCKEDLYAGEOFHOZQGBGKBZFATH",
+      "seed": 25026213,
+      "ordinal": 13213,
+      "schedule_index": 25,
+      "placement_index": 458,
+      "placement": [
+        9,
+        21,
+        2,
+        19
+      ],
+      "lexical_score": -303.0867548603037
+    },
+    {
+      "score": -209695,
+      "setting": [
+        12,
+        68,
+        1,
+        22,
+        4
+      ],
+      "alphabets": [
+        "EPBKUGMAQCVXFZONRYLDIJTSHW",
+        "CUWBKJQHIPMDVXETRFYNZSGAOL"
+      ],
+      "reading": "HBBZSDAYOHYOJFOOTUNOFEASTNORTHEASTHOURMIKKYRQSFXTRATIONHIQFYGBZBERLINCLOCKEDAWOMATREEZIRJOCFHZQUE",
+      "seed": 25091206,
+      "ordinal": 78206,
+      "schedule_index": 118,
+      "placement_index": 524,
+      "placement": [
+        23,
+        7,
+        16,
+        24
+      ],
+      "lexical_score": -307.5166989521276
+    },
+    {
+      "score": -209829,
+      "setting": [
+        8,
+        27,
+        1,
+        11,
+        11
+      ],
+      "alphabets": [
+        "EPJBMRZQDUATSCHFVYONIKLGXW",
+        "EXLOARIKBNMDJWCTVFYHZSGUPQ"
+      ],
+      "reading": "BQRJNXKLBWJZTGMJIMINGEASTNORTHEASTOBEPARALYVIESTODOHDJTXQMSMZCBBERLINCLOCKEDLYBUTLGNCJSPTHISHIEFM",
+      "seed": 25028167,
+      "ordinal": 15167,
+      "schedule_index": 28,
+      "placement_index": 330,
+      "placement": [
+        12,
+        10,
+        5,
+        14
+      ],
+      "lexical_score": -312.88673751698906
+    },
+    {
+      "score": -209966,
+      "setting": [
+        4,
+        25,
+        2,
+        11,
+        22
+      ],
+      "alphabets": [
+        "EYBKVDCJXLOGNTPSRMUFZQAWHI",
+        "WKPGAXOSUHYMRCETZLBFQDIVJN"
+      ],
+      "reading": "CRWCSGXJMQUITEWCHFRPLEASTNORTHEASTOMSBDRZPIWMBSTONICAOIOHVHUXEWBERLINCLOCKEDOPYPGUDGIVEDFRONDRESO",
+      "seed": 25020643,
+      "ordinal": 7643,
+      "schedule_index": 17,
+      "placement_index": 283,
+      "placement": [
+        15,
+        22,
+        16,
+        24
+      ],
+      "lexical_score": -303.1966111010677
+    },
+    {
+      "score": -210230,
+      "setting": [
+        8,
+        25,
+        2,
+        22,
+        22
+      ],
+      "alphabets": [
+        "ETRSJWVYZFOKNHIAPBCXDQGLMU",
+        "WEXNTAOHFKYVMUPRJCGZQSIDBL"
+      ],
+      "reading": "VGWFWGPCVXLYJUZUMZGDDEASTNORTHEASTOVERPANIHKAQSTOHIMASALMWMCLEIBERLINCLOCKEDLYAGEOFHOJXQBQKBSFATH",
+      "seed": 25025909,
+      "ordinal": 12909,
+      "schedule_index": 25,
+      "placement_index": 154,
+      "placement": [
+        3,
+        15,
+        2,
+        13
+      ],
+      "lexical_score": -302.9027564877777
+    },
+    {
+      "score": -210348,
+      "setting": [
+        12,
+        70,
+        2,
+        18,
+        24
+      ],
+      "alphabets": [
+        "EMYTASKPUCHWORNQIVBFZLDJGX",
+        "NSDMXHTBFVYIJOLZARGUWEQCKP"
+      ],
+      "reading": "RSZWWTBXYRXBVCFBRUSTNEASTNORTHEASTRAGUDXUIFVCHXJUYIZABLYCONTGAMBERLINCLOCKEDAGREEARISHNPVTGXXEJNL",
+      "seed": 25148330,
+      "ordinal": 135330,
+      "schedule_index": 215,
+      "placement_index": 103,
+      "placement": [
+        5,
+        4,
+        13,
+        10
+      ],
+      "lexical_score": -314.3543508328666
+    },
+    {
+      "score": -210679,
+      "setting": [
+        8,
+        27,
+        2,
+        22,
+        22
+      ],
+      "alphabets": [
+        "ELUVRTFSWXODNKIGQAYHCPZBMJ",
+        "XLJCTIOWFNYKEHMVPUGRDBAZQS"
+      ],
+      "reading": "FHSKXZIYFJLXLVWLSWHALEASTNORTHEASTOFSUCHMYAGEBSTAROFKLHCSZTLVEDBERLINCLOCKSQQTGQZZPOHRPJBJUPIDLYA",
+      "seed": 25031766,
+      "ordinal": 18766,
+      "schedule_index": 31,
+      "placement_index": 1030,
+      "placement": [
+        7,
+        17,
+        4,
+        19
+      ],
+      "lexical_score": -296.5956842308258
+    },
+    {
+      "score": -210757,
+      "setting": [
+        8,
+        25,
+        2,
+        22,
+        22
+      ],
+      "alphabets": [
+        "EMRLZPVTXSOQNFIKYHCADBWJUG",
+        "WSALTIONFDYBMKPCXVGHQREJUZ"
+      ],
+      "reading": "VSSKYWZCVPXQHPXLTXSTDEASTNORTHEASTOVERYBAIAHOGSTOOIPATESTRUMMEMBERLINCLOCKEDSQBOEHTGAZJVLVXRUFFUA",
+      "seed": 25026200,
+      "ordinal": 13200,
+      "schedule_index": 25,
+      "placement_index": 445,
+      "placement": [
+        9,
+        19,
+        2,
+        17
+      ],
+      "lexical_score": -304.81105652770714
+    },
+    {
+      "score": -210757,
+      "setting": [
+        12,
+        69,
+        1,
+        22,
+        1
+      ],
+      "alphabets": [
+        "EPHMCLBWRTSXKAFYVONIQUZDJG",
+        "OPMRZLIUSQKHCDTXBFYJEWGNAV"
+      ],
+      "reading": "EYREMUTIFHDQRGVQQCHPLEASTNORTHEASTEADYTWOBCMFMZUYOBSEQUENTLYTHEBERLINCLOCKZZKRPXTALLPVMGHDAUWZDRV",
+      "seed": 25108527,
+      "ordinal": 95527,
+      "schedule_index": 148,
+      "placement_index": 610,
+      "placement": [
+        10,
+        13,
+        8,
+        2
+      ],
+      "lexical_score": -294.5845040584976
+    },
+    {
+      "score": -211018,
+      "setting": [
+        4,
+        27,
+        2,
+        11,
+        22
+      ],
+      "alphabets": [
+        "EWXVAHRZUBOKNMLFDPTGSYCJQI",
+        "XMVGAJNCBKYDSEITHRPFWZOUQL"
+      ],
+      "reading": "CRHKAWVJPXZZVHMLDGRAVEASTNORTHEASTEPBXBYWTAXDOSTANYBELLEDATOFEMBERLINCLOCKSWCTXHZIIWPAUSEHOWAQSFF",
+      "seed": 25023392,
+      "ordinal": 10392,
+      "schedule_index": 21,
+      "placement_index": 513,
+      "placement": [
+        20,
+        4,
+        6,
+        5
+      ],
+      "lexical_score": -290.8077195609802
+    },
+    {
+      "score": -211192,
+      "setting": [
+        4,
+        25,
+        1,
+        12,
+        24
+      ],
+      "alphabets": [
+        "EQUMGJIFHDBCYAPVRZONXWLKTS",
+        "WTIFRCZEGPQAUJBNVLYXMSKOHD"
+      ],
+      "reading": "KAXQLIQGUZGHOTSORRESTEASTNORTHEASTSUPPLICFZRVMYCOUNGEXPERTYAAEBBERLINCLOCKEDADOGSBQXBVUZRMQQDKJBR",
+      "seed": 25020349,
+      "ordinal": 7349,
+      "schedule_index": 16,
+      "placement_index": 451,
+      "placement": [
+        25,
+        13,
+        16,
+        8
+      ],
+      "lexical_score": -308.2974476324621
+    },
+    {
+      "score": -211238,
+      "setting": [
+        12,
+        69,
+        1,
+        22,
+        4
+      ],
+      "alphabets": [
+        "EUQHXLGBWTSZCPONIMKRYDAJFV",
+        "UEWRBJQZSIOTPMLAXFYKCDGHNV"
+      ],
+      "reading": "SHMEALSHOOIHAVEHJXINCEASTNORTHEASTSSXCGBHHXHDCVFAWHATHOWDECKSQOBERLINCLOCKERMOUTHASSUPTNZPUZZQQAP",
+      "seed": 25110530,
+      "ordinal": 97530,
+      "schedule_index": 151,
+      "placement_index": 266,
+      "placement": [
+        10,
+        22,
+        19,
+        3
+      ],
+      "lexical_score": -286.2245206893936
+    },
+    {
+      "score": -211364,
+      "setting": [
+        4,
+        25,
+        1,
+        12,
+        24
+      ],
+      "alphabets": [
+        "EYUZGJIFQXACDVPHRBONKWLMTS",
+        "WTDFRUZBGPQAIJLHVXYKMSNOEC"
+      ],
+      "reading": "MIBYHISGUQMJCTSHERNOTEASTNORTHEASTSUPPLICFBRIEDCOUNGMBFZETDMKEZBERLINCLOCKEXRIOUSAWMKHSAFLYKEKSAR",
+      "seed": 25020328,
+      "ordinal": 7328,
+      "schedule_index": 16,
+      "placement_index": 430,
+      "placement": [
+        25,
+        10,
+        16,
+        15
+      ],
+      "lexical_score": -304.9456232699739
+    },
+    {
+      "score": -211376,
+      "setting": [
+        4,
+        25,
+        2,
+        11,
+        22
+      ],
+      "alphabets": [
+        "EMACFYJXDKOGNRLUWHTVSBQPZI",
+        "AXVGJWOKMEYUSHITDRNFQZBLCP"
+      ],
+      "reading": "JSCGTGFXHIBYHYPNWVSTLEASTNORTHEASTOHSAYBELFANDSTUDINAWAYWECOMEMBERLINCLOCKYYYSJOGZWJHFJDPVJUEQGGU",
+      "seed": 25020747,
+      "ordinal": 7747,
+      "schedule_index": 17,
+      "placement_index": 387,
+      "placement": [
+        20,
+        2,
+        13,
+        17
+      ],
+      "lexical_score": -296.6482271630013
+    },
+    {
+      "score": -211519,
+      "setting": [
+        8,
+        25,
+        2,
+        22,
+        22
+      ],
+      "alphabets": [
+        "ESBCZPGKVFOANRIQUWYMDLJXHT",
+        "WDCBTKXOFVYJERNIAZGSQLHMUP"
+      ],
+      "reading": "KSSKUXDMGVVCFXFLWVSTDEASTNORTHEASTAGEBURKIAFEWSTOHIMATESWUHAVEMBERLINCLOCKEDSCREEPDWCZQGGGJBIPENA",
+      "seed": 25025801,
+      "ordinal": 12801,
+      "schedule_index": 25,
+      "placement_index": 46,
+      "placement": [
+        1,
+        11,
+        13,
+        24
+      ],
+      "lexical_score": -302.2800636988376
+    },
+    {
+      "score": -212023,
+      "setting": [
+        12,
+        27,
+        2,
+        5,
+        13
+      ],
+      "alphabets": [
+        "EHPQAXDWRBOUNGICYKTJSZMLFV",
+        "HLJSNGZPEXCKUOABWTDRQFMYVI"
+      ],
+      "reading": "GGWGAQLVCRTXNFDTIREFLEASTNORTHEASTEPSJSHFIZJMLYIKGILATITLOOKCAMBERLINCLOCKSWTBPQBXUKKZVFOSSYOUROR",
+      "seed": 25064629,
+      "ordinal": 51629,
+      "schedule_index": 79,
+      "placement_index": 219,
+      "placement": [
+        20,
+        4,
+        8,
+        1
+      ],
+      "lexical_score": -297.278786732466
+    }
+  ],
+  "top_lexical": [
+    {
+      "score": -223049,
+      "setting": [
+        4,
+        25,
+        2,
+        11,
+        22
+      ],
+      "alphabets": [
+        "EFTVSXDQCPOMNGWHAZRBJYUKLI",
+        "IRUGPZJDXWYLVMOTNEAFQKSBHC"
+      ],
+      "reading": "WYZYPBMHZONBRHXETBYBREASTNORTHEASTRZLTXXTWWNJUSTBEIWASBUTRQUIETBERLINCLOCKPXUCAZMEZKVSJICOLDCONVI",
+      "seed": 25020496,
+      "ordinal": 7496,
+      "schedule_index": 17,
+      "placement_index": 136,
+      "placement": [
+        4,
+        16,
+        18,
+        15
+      ],
+      "lexical_score": -278.323397251839
+    },
+    {
+      "score": -223121,
+      "setting": [
+        11,
+        26,
+        1,
+        11,
+        7
+      ],
+      "alphabets": [
+        "ELHCPABZYSMOXVGUKFQNIRJTWD",
+        "CXRYWDFGNHATIKQUOVSEJZMLBP"
+      ],
+      "reading": "KTODOORSDEALLIFTOPRIDEASTNORTHEASTIGBXGFQOGVHRHLSGGJZKZOFGZGSBTBERLINCLOCKBYALLBUTHBXBOXIDNTENAGA",
+      "seed": 25037239,
+      "ordinal": 24239,
+      "schedule_index": 40,
+      "placement_index": 207,
+      "placement": [
+        9,
+        5,
+        21,
+        2
+      ],
+      "lexical_score": -279.12891955172466
+    },
+    {
+      "score": -220367,
+      "setting": [
+        12,
+        13,
+        1,
+        13,
+        9
+      ],
+      "alphabets": [
+        "EYNIUMLKHRGVDZQCFXOTSBPWAJ",
+        "VUPNZECBHYQWMRJDLFSAOKGXTI"
+      ],
+      "reading": "SLTGWCXZQJXMHRGMZUTOBEASTNORTHEASTSWPHTXDKQZJQPBQBJQVMCNVUBHAVEBERLINCLOCKPLAINSSREHUEAIRYOFTHOUG",
+      "seed": 25048713,
+      "ordinal": 35713,
+      "schedule_index": 54,
+      "placement_index": 341,
+      "placement": [
+        20,
+        24,
+        9,
+        8
+      ],
+      "lexical_score": -279.5567940218994
+    },
+    {
+      "score": -224487,
+      "setting": [
+        12,
+        13,
+        2,
+        19,
+        25
+      ],
+      "alphabets": [
+        "EKAVBUZJCLONWIGRTMSQYPXHFD",
+        "DPMTRZABFXOYLNSWJIGHQUKVEC"
+      ],
+      "reading": "OUSFIEHXAKKTTXTTQCUVLEASTNORTHEASTOKSBQWWGZBWCRIAMWHATHERALLOVEBERLINCLOCKSQDQKVPZIWCJLZAANDEXHAU",
+      "seed": 25057528,
+      "ordinal": 44528,
+      "schedule_index": 67,
+      "placement_index": 267,
+      "placement": [
+        18,
+        2,
+        15,
+        23
+      ],
+      "lexical_score": -281.0429014869425
+    },
+    {
+      "score": -220624,
+      "setting": [
+        12,
+        70,
+        2,
+        18,
+        13
+      ],
+      "alphabets": [
+        "EIMFWJKYXHLQUGRPVBTASCDOZN",
+        "PUWLIBRQFXYCJKAMSTGZEDHOVN"
+      ],
+      "reading": "OFHEAGOHMWYYPZFYKXFIDEASTNORTHEASTOPKAYRXIXKXNFIVEISAYFCMLDDOWNBERLINCLOCKAYXZMVDPUSHCREADYTHEDOC",
+      "seed": 25144744,
+      "ordinal": 131744,
+      "schedule_index": 208,
+      "placement_index": 285,
+      "placement": [
+        20,
+        19,
+        14,
+        9
+      ],
+      "lexical_score": -282.1173621673241
+    },
+    {
+      "score": -225605,
+      "setting": [
+        12,
+        69,
+        1,
+        22,
+        2
+      ],
+      "alphabets": [
+        "EKGARPDVJLFWMTSXONIZHUYQBC",
+        "KCBVIJXRQZAESTWNOFYDULGPMH"
+      ],
+      "reading": "OKBROWELSOFFHADFIRSTBEASTNORTHEASTOMOSJWAPJVPZKEJAPYOFJDOUBTKGMBERLINCLOCKSUNQPKVBZFBXIWXLBVQWWZZ",
+      "seed": 25109614,
+      "ordinal": 96614,
+      "schedule_index": 149,
+      "placement_index": 511,
+      "placement": [
+        14,
+        3,
+        4,
+        20
+      ],
+      "lexical_score": -282.7463810320851
+    },
+    {
+      "score": -219816,
+      "setting": [
+        12,
+        13,
+        1,
+        18,
+        4
+      ],
+      "alphabets": [
+        "ERCFGALQZKVUHDTSMYOPBXWNIJ",
+        "VUKBZACNRIQDJSYEWFOTPHGLXM"
+      ],
+      "reading": "OCEANDOUTHYHJGZHNGSTEEASTNORTHEASTOOWITHVQKZKXWXTCSQOHSIXMEONLYBERLINCLOCKWRSACXSQEGKXEIYWJMFSOME",
+      "seed": 25050231,
+      "ordinal": 37231,
+      "schedule_index": 56,
+      "placement_index": 630,
+      "placement": [
+        15,
+        5,
+        1,
+        12
+      ],
+      "lexical_score": -282.843484738677
+    },
+    {
+      "score": -224337,
+      "setting": [
+        12,
+        13,
+        2,
+        13,
+        5
+      ],
+      "alphabets": [
+        "EQTHSZJAUXOFKPMLBNGICRVDYW",
+        "SKDVCYBPFTHZIJMURLGNQWXEAO"
+      ],
+      "reading": "WSDOALOFTGRRRUZRMUSTLEASTNORTHEASTWASBWYXMGBFPRIMLYEARNTOCLSVXZBERLINCLOCKSWASABQHGMXPCJWTXIWQTCD",
+      "seed": 25056191,
+      "ordinal": 43191,
+      "schedule_index": 65,
+      "placement_index": 63,
+      "placement": [
+        4,
+        7,
+        21,
+        3
+      ],
+      "lexical_score": -283.21489553824523
+    },
+    {
+      "score": -224601,
+      "setting": [
+        12,
+        13,
+        1,
+        13,
+        9
+      ],
+      "alphabets": [
+        "EYNIUVXHAJRPTSQDCKOGBZFMWL",
+        "LBNPEKRJUYQSXMAWCFOVDIGZTH"
+      ],
+      "reading": "OEIIUSXPQCWDNNADJUSTLEASTNORTHEASTOMEAGRVHHXWWDQOCLHZDFHHLLUMPBBERLINCLOCKEXISZJBNRSEEAREASMOONLI",
+      "seed": 25048512,
+      "ordinal": 35512,
+      "schedule_index": 54,
+      "placement_index": 140,
+      "placement": [
+        13,
+        8,
+        10,
+        7
+      ],
+      "lexical_score": -283.3986536536218
+    },
+    {
+      "score": -226829,
+      "setting": [
+        12,
+        70,
+        1,
+        22,
+        15
+      ],
+      "alphabets": [
+        "ECVONIMLXFATSJDQHUGRBKZYWP",
+        "TVLOURHKWASNPECDIFYBZQGJMX"
+      ],
+      "reading": "OGIVEWRZDYBUTCRUNNINGEASTNORTHEASTOPACKFKGMILESTVVGDYUGVVBGPYVOBERLINCLOCKKXEUOLLORRYVSXFMANSITIN",
+      "seed": 25135788,
+      "ordinal": 122788,
+      "schedule_index": 194,
+      "placement_index": 19,
+      "placement": [
+        12,
+        10,
+        19,
+        16
+      ],
+      "lexical_score": -283.4211194708962
+    },
+    {
+      "score": -222366,
+      "setting": [
+        4,
+        25,
+        1,
+        12,
+        24
+      ],
+      "alphabets": [
+        "ERPWJLITSHABDQYUXFONKGCZVM",
+        "OTXFSMBWGJQADRLZNHYKPEIUCV"
+      ],
+      "reading": "ELFATHATPAULATPUAXOFLEASTNORTHEASTPPGYCUTTEMWEGKMPNEZFMQAVNTYEPBERLINCLOCKTHEIRQMIKTJUMPHYRDZKVAM",
+      "seed": 25020055,
+      "ordinal": 7055,
+      "schedule_index": 16,
+      "placement_index": 157,
+      "placement": [
+        8,
+        10,
+        1,
+        9
+      ],
+      "lexical_score": -283.42794546507815
+    },
+    {
+      "score": -229786,
+      "setting": [
+        12,
+        13,
+        2,
+        7,
+        11
+      ],
+      "alphabets": [
+        "EDTXSFVAULOJRPGBYCKZWQHNMI",
+        "SKHDOZBAFIUMNECTRLGXQWJVPY"
+      ],
+      "reading": "SSNOTWAYTOYQDUOQJUSTBEASTNORTHEASTSPOTFMKGKYDPBPWSOBAQRXAXBDQBJBERLINCLOCKOFGODPARTBRZEANXMGBDRXX",
+      "seed": 25053783,
+      "ordinal": 40783,
+      "schedule_index": 61,
+      "placement_index": 7,
+      "placement": [
+        4,
+        7,
+        12,
+        22
+      ],
+      "lexical_score": -283.44611161022607
+    },
+    {
+      "score": -224039,
+      "setting": [
+        12,
+        68,
+        1,
+        22,
+        16
+      ],
+      "alphabets": [
+        "EXONQWVLUFMTSZARDJGHIYCBKP",
+        "XVOADRLCPMSKJWNTEFYUQZGHIB"
+      ],
+      "reading": "OKFORBIYAAFYJXGYSQTMBEASTNORTHEASTOARDIFMJVWMQZSLCLNXYLJMABLEOFBERLINCLOCKPLAINLYJTLQXRCPINGAUNKN",
+      "seed": 25095920,
+      "ordinal": 82920,
+      "schedule_index": 128,
+      "placement_index": 191,
+      "placement": [
+        12,
+        14,
+        15,
+        19
+      ],
+      "lexical_score": -283.4687955147898
+    },
+    {
+      "score": -214657,
+      "setting": [
+        12,
+        17,
+        1,
+        22,
+        13
+      ],
+      "alphabets": [
+        "ERVUKONYLQHCTSBJXAWZIFPDMG",
+        "OKTBFYZPMGQWHCIVEJNRUXLASD"
+      ],
+      "reading": "EVGXXFJZRUHCFJXCVKVRLEASTNORTHEASTERSUHDJYIZHIMDOXIFKMFGSFLHAVEBERLINCLOCKSHGEKWMTYWHALEAMEPARTFI",
+      "seed": 25061330,
+      "ordinal": 48330,
+      "schedule_index": 72,
+      "placement_index": 72,
+      "placement": [
+        13,
+        17,
+        1,
+        10
+      ],
+      "lexical_score": -283.47705977489386
+    },
+    {
+      "score": -223818,
+      "setting": [
+        12,
+        68,
+        1,
+        22,
+        20
+      ],
+      "alphabets": [
+        "EDQAUXZJPKGLFHMTSBWRIYCVON",
+        "KWDZBVJCNREXPMSTQFYIULGHOA"
+      ],
+      "reading": "OAOZSRXBMMGGCXMGJUSTLEASTNORTHEASTOMASSHUHGKURYIYWJVSGPTXGLQIQMBERLINCLOCKKAPXJMBJJDYVERYBYTURNSA",
+      "seed": 25098643,
+      "ordinal": 85643,
+      "schedule_index": 130,
+      "placement_index": 1342,
+      "placement": [
+        16,
+        3,
+        19,
+        13
+      ],
+      "lexical_score": -283.50444499352915
+    },
+    {
+      "score": -217161,
+      "setting": [
+        8,
+        27,
+        1,
+        11,
+        11
+      ],
+      "alphabets": [
+        "EFKPZGJURMBXQVTSCAONIHWDYL",
+        "DPCOAWHBRLUXEMKTNFYVJIGZSQ"
+      ],
+      "reading": "PJQGJYGWPQSVBEZMMZNOSEASTNORTHEASTOPOFBROWINJUSTBROWSMYVWZZNVVKBERLINCLOCKORXYJNXZXRKKNTYFILEFTSU",
+      "seed": 25028307,
+      "ordinal": 15307,
+      "schedule_index": 28,
+      "placement_index": 470,
+      "placement": [
+        15,
+        17,
+        8,
+        21
+      ],
+      "lexical_score": -283.62448828653714
+    },
+    {
+      "score": -225351,
+      "setting": [
+        12,
+        13,
+        2,
+        7,
+        11
+      ],
+      "alphabets": [
+        "EWXCMJQZBAOUDGTHSPFYKLVNRI",
+        "DWRKANXHFVPJSCETOZGLQBUMIY"
+      ],
+      "reading": "SYIVTQKXXHXNSKVNEBYPLEASTNORTHEASTSGSXJOZTMXXHWIEWOMANREVELSTHEBERLINCLOCKSJUDGEZWWDWYXYXHLESCUEH",
+      "seed": 25054073,
+      "ordinal": 41073,
+      "schedule_index": 61,
+      "placement_index": 297,
+      "placement": [
+        16,
+        9,
+        24,
+        15
+      ],
+      "lexical_score": -283.67168560300297
+    },
+    {
+      "score": -219837,
+      "setting": [
+        12,
+        25,
+        2,
+        5,
+        13
+      ],
+      "alphabets": [
+        "EFPZJYKWXUODNTISRHLAVGMCQB",
+        "KZDBMGCQAJUWEORPLTHVNFXYSI"
+      ],
+      "reading": "TFMXPZOBSERVEAKWIXINLEASTNORTHEASTEPSAWMYFRIENDUNWFHKVNPCJYHYJOBERLINCLOCKSVSDOZMNWFHGIMPLIIIEJJZ",
+      "seed": 25062865,
+      "ordinal": 49865,
+      "schedule_index": 75,
+      "placement_index": 126,
+      "placement": [
+        15,
+        19,
+        16,
+        17
+      ],
+      "lexical_score": -283.8559186477374
+    },
+    {
+      "score": -228483,
+      "setting": [
+        12,
+        69,
+        1,
+        22,
+        17
+      ],
+      "alphabets": [
+        "EONIVHYKLBFZTSRJXDPQCMWUAG",
+        "NDVUJCRPMOWSIEABLFYQXKGZTH"
+      ],
+      "reading": "BRQIGVRNRXQHKNGHEVOECEASTNORTHEASTBUTGQFNXKYKRJRVKXMZHDRAGCMTNGBERLINCLOCKMYFIVEILLIDEAHEISOFDELI",
+      "seed": 25116573,
+      "ordinal": 103573,
+      "schedule_index": 162,
+      "placement_index": 361,
+      "placement": [
+        13,
+        24,
+        14,
+        5
+      ],
+      "lexical_score": -283.9358350666519
+    },
+    {
+      "score": -222865,
+      "setting": [
+        12,
+        68,
+        1,
+        22,
+        8
+      ],
+      "alphabets": [
+        "ECHGUZBPVKONRQFJXALDIMTSYW",
+        "HXQUEPMIWLOBVDKTRFYCASGNZJ"
+      ],
+      "reading": "OORQWZMGFADYGREYMUSTLEASTNORTHEASTOFOXHISWAXYPXJHQPXUYAEDZLXKHMBERLINCLOCKHJZZFXGRZYMKEFORHOODSST",
+      "seed": 25092850,
+      "ordinal": 79850,
+      "schedule_index": 121,
+      "placement_index": 326,
+      "placement": [
+        23,
+        17,
+        12,
+        2
+      ],
+      "lexical_score": -284.08492220236883
+    }
+  ]
+}
