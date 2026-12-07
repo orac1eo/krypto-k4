@@ -1,0 +1,1480 @@
+{
+  "windows_source": "data/english-validation-windows.json",
+  "model_sha256": {
+    "english-fourgrams.txt": "7f27b05252b50f8dc0a701ab887a462c8ab0e553916d4877cb3430d4900faf31",
+    "english-words.json": "01070124c94bd7d8c6c0a40ddd40cdc0ec8e0863435e0a4bb3aeb2b305357cba"
+  },
+  "native_restarts": 3,
+  "native_proposals": 30000,
+  "lexical_max_steps": 20,
+  "disclosed": "correct schedule and observed-letter ranks",
+  "trials": [
+    {
+      "trial": 0,
+      "sample": "carroll-alice@26886",
+      "truth": "RWHATCANHAVEHAPPENEDTOMEWHENIUSEDTOREADFAIRYTALESIFANCIEDTHATKINDOFTHINGNEVERHAPPENEDANDNOWHEREIA",
+      "ciphertext": "EWTJFAHVAISDJRNHCKHBDDEUNMMZJMZPFZMSBFMNRSUZESLFTBJBFTVSNIXNZUZPRTNPNNDMJIJAXGBSPYRPHCVAPVPDDFJSY",
+      "cribs": [
+        [
+          22,
+          "O"
+        ],
+        [
+          23,
+          "M"
+        ],
+        [
+          24,
+          "E"
+        ],
+        [
+          25,
+          "W"
+        ],
+        [
+          26,
+          "H"
+        ],
+        [
+          27,
+          "E"
+        ],
+        [
+          28,
+          "N"
+        ],
+        [
+          29,
+          "I"
+        ],
+        [
+          30,
+          "U"
+        ],
+        [
+          31,
+          "S"
+        ],
+        [
+          32,
+          "E"
+        ],
+        [
+          33,
+          "D"
+        ],
+        [
+          34,
+          "T"
+        ],
+        [
+          64,
+          "N"
+        ],
+        [
+          65,
+          "D"
+        ],
+        [
+          66,
+          "O"
+        ],
+        [
+          67,
+          "F"
+        ],
+        [
+          68,
+          "T"
+        ],
+        [
+          69,
+          "H"
+        ],
+        [
+          70,
+          "I"
+        ],
+        [
+          71,
+          "N"
+        ],
+        [
+          72,
+          "G"
+        ],
+        [
+          73,
+          "N"
+        ],
+        [
+          74,
+          "E"
+        ]
+      ],
+      "setting": [
+        3,
+        7,
+        5,
+        7,
+        9
+      ],
+      "true_alphabets": [
+        "BYIVUPGDSEQATNHZMOJCRKWLFX",
+        "YWOHZSBJIRPQCFMXDNUVEKLGTA"
+      ],
+      "seed": 29013,
+      "native": {
+        "score": -140784,
+        "setting": [
+          3,
+          7,
+          5,
+          7,
+          9
+        ],
+        "alphabets": [
+          "XYIVUPGDSEBATNHJMOQCRLWKFZ",
+          "YWOHZSBJIRPQCFMXDNUVEKLGTA"
+        ],
+        "reading": "RWHATCANHAVEHAPPENEDTOMEWHENIUSEDTOREADFAIRYTAKESIFANCIEDTHATLINDOFTHINGNEVERHAPPENEDANDNOWHEREIA",
+        "seed": 29013
+      },
+      "refined": {
+        "reading": "RWHATCANHAVEHAPPENEDTOMEWHENIUSEDTOREADFAIRYTALESIFANCIEDTHATKINDOFTHINGNEVERHAPPENEDANDNOWHEREIA",
+        "alphabets": [
+          "XYIVUPGDSEBATNHJMOQCRKWLFZ",
+          "YWOHZSBJIRPQCFMXDNUVEKLGTA"
+        ],
+        "lexical_score": -164.41577612250998,
+        "accepted_steps": 1,
+        "stop": "local optimum",
+        "labelled_evaluations": 340,
+        "distinct_readings_scored": 316,
+        "trajectory": [
+          {
+            "score": -174.985149430659,
+            "reading": "RWHATCANHAVEHAPPENEDTOMEWHENIUSEDTOREADFAIRYTAKESIFANCIEDTHATLINDOFTHINGNEVERHAPPENEDANDNOWHEREIA",
+            "move": null
+          },
+          {
+            "score": -164.41577612250998,
+            "reading": "RWHATCANHAVEHAPPENEDTOMEWHENIUSEDTOREADFAIRYTALESIFANCIEDTHATKINDOFTHINGNEVERHAPPENEDANDNOWHEREIA",
+            "move": [
+              0,
+              21,
+              23
+            ]
+          }
+        ]
+      },
+      "truth_fourgram_score": -142598,
+      "truth_lexical_score": -164.41577612250998,
+      "native_exact": false,
+      "refined_exact": true,
+      "native_hidden_correct": 71,
+      "refined_hidden_correct": 73
+    },
+    {
+      "trial": 1,
+      "sample": "carroll-alice@53773",
+      "truth": "BLEWASALARGEONEBUTTHETHREEWEREALLCROWDEDTOGETHERATONECORNEROFITNOROOMNOROOMTHEYCRIEDOUTWHENTHEYSA",
+      "ciphertext": "XQEDMCDLDGKTHPGELTUMJYOQBDZGZWAEUXCEKCLQMPCQLTZNHQYJHFMEASHIQRXXWVJMSEOFOLOXWYZJDTKUEAKACGVUXJEXL",
+      "cribs": [
+        [
+          22,
+          "T"
+        ],
+        [
+          23,
+          "H"
+        ],
+        [
+          24,
+          "R"
+        ],
+        [
+          25,
+          "E"
+        ],
+        [
+          26,
+          "E"
+        ],
+        [
+          27,
+          "W"
+        ],
+        [
+          28,
+          "E"
+        ],
+        [
+          29,
+          "R"
+        ],
+        [
+          30,
+          "E"
+        ],
+        [
+          31,
+          "A"
+        ],
+        [
+          32,
+          "L"
+        ],
+        [
+          33,
+          "L"
+        ],
+        [
+          34,
+          "C"
+        ],
+        [
+          64,
+          "N"
+        ],
+        [
+          65,
+          "O"
+        ],
+        [
+          66,
+          "R"
+        ],
+        [
+          67,
+          "O"
+        ],
+        [
+          68,
+          "O"
+        ],
+        [
+          69,
+          "M"
+        ],
+        [
+          70,
+          "N"
+        ],
+        [
+          71,
+          "O"
+        ],
+        [
+          72,
+          "R"
+        ],
+        [
+          73,
+          "O"
+        ],
+        [
+          74,
+          "O"
+        ]
+      ],
+      "setting": [
+        4,
+        8,
+        5,
+        7,
+        9
+      ],
+      "true_alphabets": [
+        "KVRUYBDJCLZIQHFMNGPWXTEASO",
+        "SUFBCXEPDWZHKIQARVGJONTYML"
+      ],
+      "seed": 29014,
+      "native": {
+        "score": -137656,
+        "setting": [
+          4,
+          8,
+          5,
+          7,
+          9
+        ],
+        "alphabets": [
+          "QZRUYBDXCLVIPHFMNGJWKTEASO",
+          "SUFBCXEPDWZHKIQARVGJONTYML"
+        ],
+        "reading": "BLEWASALARGEONEBUTTHETHREEWEREALLCROWDEDTOGETHERATONECORNEROFITNOROOMNOROOMTHEYCRIEDOUTWHENTHEYSA",
+        "seed": 29014
+      },
+      "refined": {
+        "reading": "BLEWASALARGEONEBUTTHETHREEWEREALLCROWDEDTOGETHERATONECORNEROFITNOROOMNOROOMTHEYCRIEDOUTWHENTHEYSA",
+        "alphabets": [
+          "QZRUYBDXCLVIPHFMNGJWKTEASO",
+          "SUFBCXEPDWZHKIQARVGJONTYML"
+        ],
+        "lexical_score": -163.3775175726583,
+        "accepted_steps": 0,
+        "stop": "local optimum",
+        "labelled_evaluations": 134,
+        "distinct_readings_scored": 113,
+        "trajectory": [
+          {
+            "score": -163.3775175726583,
+            "reading": "BLEWASALARGEONEBUTTHETHREEWEREALLCROWDEDTOGETHERATONECORNEROFITNOROOMNOROOMTHEYCRIEDOUTWHENTHEYSA",
+            "move": null
+          }
+        ]
+      },
+      "truth_fourgram_score": -137656,
+      "truth_lexical_score": -163.3775175726583,
+      "native_exact": true,
+      "refined_exact": true,
+      "native_hidden_correct": 73,
+      "refined_hidden_correct": 73
+    },
+    {
+      "trial": 2,
+      "sample": "carroll-alice@80659",
+      "truth": "RTLEALITTLEANXIOUSLYYESSAIDALICEWELEARNEDFRENCHANDMUSICANDWASHINGSAIDTHEMOCKTURTLECERTAINLYNOTSAI",
+      "ciphertext": "HMVPLFCURUHJNAMGRMYHIHDJKPJACBLFVWPAIGDVIATHMEGIBFARMYPBOQCKUEXJNMBSQMLLWUGBSMFOLWFZZCMCRGIOCMIRV",
+      "cribs": [
+        [
+          22,
+          "E"
+        ],
+        [
+          23,
+          "S"
+        ],
+        [
+          24,
+          "S"
+        ],
+        [
+          25,
+          "A"
+        ],
+        [
+          26,
+          "I"
+        ],
+        [
+          27,
+          "D"
+        ],
+        [
+          28,
+          "A"
+        ],
+        [
+          29,
+          "L"
+        ],
+        [
+          30,
+          "I"
+        ],
+        [
+          31,
+          "C"
+        ],
+        [
+          32,
+          "E"
+        ],
+        [
+          33,
+          "W"
+        ],
+        [
+          34,
+          "E"
+        ],
+        [
+          64,
+          "N"
+        ],
+        [
+          65,
+          "G"
+        ],
+        [
+          66,
+          "S"
+        ],
+        [
+          67,
+          "A"
+        ],
+        [
+          68,
+          "I"
+        ],
+        [
+          69,
+          "D"
+        ],
+        [
+          70,
+          "T"
+        ],
+        [
+          71,
+          "H"
+        ],
+        [
+          72,
+          "E"
+        ],
+        [
+          73,
+          "M"
+        ],
+        [
+          74,
+          "O"
+        ]
+      ],
+      "setting": [
+        5,
+        9,
+        5,
+        7,
+        9
+      ],
+      "true_alphabets": [
+        "MYUIJRPSBWEDATOHFXNVLCKQGZ",
+        "FABUVHLDRXWQJOCGEIMYZTKNSP"
+      ],
+      "seed": 29015,
+      "native": {
+        "score": -156832,
+        "setting": [
+          5,
+          9,
+          5,
+          7,
+          9
+        ],
+        "alphabets": [
+          "MYUIZRJSPWEDATOHFXNBLCKQGV",
+          "FABUVHLDRXWQJOCGEIMYZTKNSP"
+        ],
+        "reading": "RTLEALITTLEANXIOUSLYYESSAIDALICEWELEARNEDFRENCHANDMUSICANDWASHINGSAIDTHEMOCKTURTLECERTAINLYNOTSAI",
+        "seed": 29015
+      },
+      "refined": {
+        "reading": "RTLEALITTLEANXIOUSLYYESSAIDALICEWELEARNEDFRENCHANDMUSICANDWASHINGSAIDTHEMOCKTURTLECERTAINLYNOTSAI",
+        "alphabets": [
+          "MYUIZRJSPWEDATOHFXNBLCKQGV",
+          "FABUVHLDRXWQJOCGEIMYZTKNSP"
+        ],
+        "lexical_score": -176.0292286256374,
+        "accepted_steps": 0,
+        "stop": "local optimum",
+        "labelled_evaluations": 103,
+        "distinct_readings_scored": 88,
+        "trajectory": [
+          {
+            "score": -176.0292286256374,
+            "reading": "RTLEALITTLEANXIOUSLYYESSAIDALICEWELEARNEDFRENCHANDMUSICANDWASHINGSAIDTHEMOCKTURTLECERTAINLYNOTSAI",
+            "move": null
+          }
+        ]
+      },
+      "truth_fourgram_score": -156832,
+      "truth_lexical_score": -176.0292286256374,
+      "native_exact": true,
+      "refined_exact": true,
+      "native_hidden_correct": 73,
+      "refined_hidden_correct": 73
+    },
+    {
+      "trial": 3,
+      "sample": "edgeworth-parents@173350",
+      "truth": "EDTOSAYIWOULDTELLYOUANDWELCOMEWHATIWANTTODOWITHTHEGUINEABUTIAMNOTUSEDTOSPEAKBEFORESOMANYPEOPLEWHE",
+      "ciphertext": "TPMKIRMAMGKPPMHVOHNDDOKVWCLMBRQHPQHOVWBIHIUHWWRCTVQIJSJYDFCOSCZCJQHPMCDGXSAILKATIMGYVASSIXREFFAXG",
+      "cribs": [
+        [
+          22,
+          "N"
+        ],
+        [
+          23,
+          "D"
+        ],
+        [
+          24,
+          "W"
+        ],
+        [
+          25,
+          "E"
+        ],
+        [
+          26,
+          "L"
+        ],
+        [
+          27,
+          "C"
+        ],
+        [
+          28,
+          "O"
+        ],
+        [
+          29,
+          "M"
+        ],
+        [
+          30,
+          "E"
+        ],
+        [
+          31,
+          "W"
+        ],
+        [
+          32,
+          "H"
+        ],
+        [
+          33,
+          "A"
+        ],
+        [
+          34,
+          "T"
+        ],
+        [
+          64,
+          "O"
+        ],
+        [
+          65,
+          "T"
+        ],
+        [
+          66,
+          "U"
+        ],
+        [
+          67,
+          "S"
+        ],
+        [
+          68,
+          "E"
+        ],
+        [
+          69,
+          "D"
+        ],
+        [
+          70,
+          "T"
+        ],
+        [
+          71,
+          "O"
+        ],
+        [
+          72,
+          "S"
+        ],
+        [
+          73,
+          "P"
+        ],
+        [
+          74,
+          "E"
+        ]
+      ],
+      "setting": [
+        6,
+        10,
+        5,
+        7,
+        9
+      ],
+      "true_alphabets": [
+        "DJBSOUREWQZPLHMCFAYTXKVNIG",
+        "DCEMGPVTFLYOQUAZRWBKNJHIXS"
+      ],
+      "seed": 29016,
+      "native": {
+        "score": -140931,
+        "setting": [
+          6,
+          10,
+          5,
+          7,
+          9
+        ],
+        "alphabets": [
+          "DXBSOUREWZQPLHMCFAYTJKVNIG",
+          "DCEMGPVTFLYOQUAZRWBKNJHIXS"
+        ],
+        "reading": "EDTOSAYIWOULDTELLYOUANDWELCOMEWHATIWANTTODOWITHTHEGUINEABUTIAMNOTUSEDTOSPEAKBEFORESOMANYPEOPLEWHE",
+        "seed": 29016
+      },
+      "refined": {
+        "reading": "EDTOSAYIWOULDTELLYOUANDWELCOMEWHATIWANTTODOWITHTHEGUINEABUTIAMNOTUSEDTOSPEAKBEFORESOMANYPEOPLEWHE",
+        "alphabets": [
+          "DXBSOUREWZQPLHMCFAYTJKVNIG",
+          "DCEMGPVTFLYOQUAZRWBKNJHIXS"
+        ],
+        "lexical_score": -170.3008986606167,
+        "accepted_steps": 0,
+        "stop": "local optimum",
+        "labelled_evaluations": 103,
+        "distinct_readings_scored": 93,
+        "trajectory": [
+          {
+            "score": -170.3008986606167,
+            "reading": "EDTOSAYIWOULDTELLYOUANDWELCOMEWHATIWANTTODOWITHTHEGUINEABUTIAMNOTUSEDTOSPEAKBEFORESOMANYPEOPLEWHE",
+            "move": null
+          }
+        ]
+      },
+      "truth_fourgram_score": -140931,
+      "truth_lexical_score": -170.3008986606167,
+      "native_exact": true,
+      "refined_exact": true,
+      "native_hidden_correct": 73,
+      "refined_hidden_correct": 73
+    },
+    {
+      "trial": 4,
+      "sample": "edgeworth-parents@346700",
+      "truth": "ENTPAINTEDINHISCOUNTENANCEWELLTHATSTHELASTTHINGINTHEWORLDISHOULDHAVEEXPECTEDYOUARENOTATALLTHESORT",
+      "ciphertext": "AONBUXKUPZHXYJYPMMQFNOZRYCWOWMFUBPXHGTBLKVLYNYVCNDBLEIDVWBVHXXXSOQEJWHMRKYABEAAMYUKYYSGWEGKAUNYZL",
+      "cribs": [
+        [
+          22,
+          "N"
+        ],
+        [
+          23,
+          "A"
+        ],
+        [
+          24,
+          "N"
+        ],
+        [
+          25,
+          "C"
+        ],
+        [
+          26,
+          "E"
+        ],
+        [
+          27,
+          "W"
+        ],
+        [
+          28,
+          "E"
+        ],
+        [
+          29,
+          "L"
+        ],
+        [
+          30,
+          "L"
+        ],
+        [
+          31,
+          "T"
+        ],
+        [
+          32,
+          "H"
+        ],
+        [
+          33,
+          "A"
+        ],
+        [
+          34,
+          "T"
+        ],
+        [
+          64,
+          "D"
+        ],
+        [
+          65,
+          "H"
+        ],
+        [
+          66,
+          "A"
+        ],
+        [
+          67,
+          "V"
+        ],
+        [
+          68,
+          "E"
+        ],
+        [
+          69,
+          "E"
+        ],
+        [
+          70,
+          "X"
+        ],
+        [
+          71,
+          "P"
+        ],
+        [
+          72,
+          "E"
+        ],
+        [
+          73,
+          "C"
+        ],
+        [
+          74,
+          "T"
+        ]
+      ],
+      "setting": [
+        7,
+        11,
+        5,
+        7,
+        9
+      ],
+      "true_alphabets": [
+        "PSUJXFGOQMDYECWZVAHIBTRLKN",
+        "GWVKONMPQFZUADLBYSXICEJRHT"
+      ],
+      "seed": 29017,
+      "native": {
+        "score": -122636,
+        "setting": [
+          7,
+          11,
+          5,
+          7,
+          9
+        ],
+        "alphabets": [
+          "PSUMXJGOZKDYECWQVAHIFTRLBN",
+          "GWVKONMPQFZUADLBYSXICEJRHT"
+        ],
+        "reading": "ENTPAINTEDINHISCOUNTENANCEWELLTHATSTHELASTTHINGINTHEWORLDISHOULDHAVEEXPECTEDYOUARENOTATALLTHESORT",
+        "seed": 29017
+      },
+      "refined": {
+        "reading": "ENTPAINTEDINHISCOUNTENANCEWELLTHATSTHELASTTHINGINTHEWORLDISHOULDHAVEEXPECTEDYOUARENOTATALLTHESORT",
+        "alphabets": [
+          "PSUMXJGOZKDYECWQVAHIFTRLBN",
+          "GWVKONMPQFZUADLBYSXICEJRHT"
+        ],
+        "lexical_score": -142.8021283151149,
+        "accepted_steps": 0,
+        "stop": "local optimum",
+        "labelled_evaluations": 128,
+        "distinct_readings_scored": 107,
+        "trajectory": [
+          {
+            "score": -142.8021283151149,
+            "reading": "ENTPAINTEDINHISCOUNTENANCEWELLTHATSTHELASTTHINGINTHEWORLDISHOULDHAVEEXPECTEDYOUARENOTATALLTHESORT",
+            "move": null
+          }
+        ]
+      },
+      "truth_fourgram_score": -122636,
+      "truth_lexical_score": -142.8021283151149,
+      "native_exact": true,
+      "refined_exact": true,
+      "native_hidden_correct": 73,
+      "refined_hidden_correct": 73
+    },
+    {
+      "trial": 5,
+      "sample": "edgeworth-parents@520050",
+      "truth": "ENYOURBADHABITSANDSTRENGTHENYOURGOODONESBUTYOUMUSTNOTEXPECTTOSUCCEEDALLATONCEIREPEATITTOYOUFORHAB",
+      "ciphertext": "JYNAQYBLSYTMKYXBOAILOUDKYHEWPKUWNTRGIUQRWUPJYMAIGHLFCHJDXWHWHIHYRWVPUJHEKVQIKEQMWREEBPQYOZRLKHRAC",
+      "cribs": [
+        [
+          22,
+          "E"
+        ],
+        [
+          23,
+          "N"
+        ],
+        [
+          24,
+          "G"
+        ],
+        [
+          25,
+          "T"
+        ],
+        [
+          26,
+          "H"
+        ],
+        [
+          27,
+          "E"
+        ],
+        [
+          28,
+          "N"
+        ],
+        [
+          29,
+          "Y"
+        ],
+        [
+          30,
+          "O"
+        ],
+        [
+          31,
+          "U"
+        ],
+        [
+          32,
+          "R"
+        ],
+        [
+          33,
+          "G"
+        ],
+        [
+          34,
+          "O"
+        ],
+        [
+          64,
+          "C"
+        ],
+        [
+          65,
+          "C"
+        ],
+        [
+          66,
+          "E"
+        ],
+        [
+          67,
+          "E"
+        ],
+        [
+          68,
+          "D"
+        ],
+        [
+          69,
+          "A"
+        ],
+        [
+          70,
+          "L"
+        ],
+        [
+          71,
+          "L"
+        ],
+        [
+          72,
+          "A"
+        ],
+        [
+          73,
+          "T"
+        ],
+        [
+          74,
+          "O"
+        ]
+      ],
+      "setting": [
+        8,
+        12,
+        5,
+        7,
+        9
+      ],
+      "true_alphabets": [
+        "TGLHRAEOZJCIPWBYMFDKQVXUNS",
+        "CDFYUGJXIKTHPSLRWQBEZVAOMN"
+      ],
+      "seed": 29018,
+      "native": {
+        "score": -151591,
+        "setting": [
+          8,
+          12,
+          5,
+          7,
+          9
+        ],
+        "alphabets": [
+          "TGLHRAEOKZCIPQBYMFDWVJXUNS",
+          "CDFYUGJXIKTHPSLRWQBEZVAOMN"
+        ],
+        "reading": "ENYOURBADHABITSANDSTRENGTHENYOURGOODONESBUTYOUMUSTNOTEXPECTTOSUCCEEDALLATONCEIREPEATITTOYOUFORHAB",
+        "seed": 29018
+      },
+      "refined": {
+        "reading": "ENYOURBADHABITSANDSTRENGTHENYOURGOODONESBUTYOUMUSTNOTEXPECTTOSUCCEEDALLATONCEIREPEATITTOYOUFORHAB",
+        "alphabets": [
+          "TGLHRAEOKZCIPQBYMFDWVJXUNS",
+          "CDFYUGJXIKTHPSLRWQBEZVAOMN"
+        ],
+        "lexical_score": -183.13716465755675,
+        "accepted_steps": 0,
+        "stop": "local optimum",
+        "labelled_evaluations": 157,
+        "distinct_readings_scored": 142,
+        "trajectory": [
+          {
+            "score": -183.13716465755675,
+            "reading": "ENYOURBADHABITSANDSTRENGTHENYOURGOODONESBUTYOUMUSTNOTEXPECTTOSUCCEEDALLATONCEIREPEATITTOYOUFORHAB",
+            "move": null
+          }
+        ]
+      },
+      "truth_fourgram_score": -151591,
+      "truth_lexical_score": -183.13716465755675,
+      "native_exact": true,
+      "refined_exact": true,
+      "native_hidden_correct": 73,
+      "refined_hidden_correct": 73
+    },
+    {
+      "trial": 6,
+      "sample": "whitman-leaves@135542",
+      "truth": "OOKSANDWORDSWHATTHINKYOUITAKEMYPENINHANDWHATTHINKYOUITAKEMYPENINHANDTORECORDTHEBATTLESHIPPERFECTM",
+      "ciphertext": "LZQAPRITIUGXBDRHYIMBVINBZYYBZARJSDXQPBLLWJDVWWAPFULPUMSPOYDICJHETWTRYRVGIAIWHPIBZZFSSZWAHYFMOELVU",
+      "cribs": [
+        [
+          22,
+          "Y"
+        ],
+        [
+          23,
+          "O"
+        ],
+        [
+          24,
+          "U"
+        ],
+        [
+          25,
+          "I"
+        ],
+        [
+          26,
+          "T"
+        ],
+        [
+          27,
+          "A"
+        ],
+        [
+          28,
+          "K"
+        ],
+        [
+          29,
+          "E"
+        ],
+        [
+          30,
+          "M"
+        ],
+        [
+          31,
+          "Y"
+        ],
+        [
+          32,
+          "P"
+        ],
+        [
+          33,
+          "E"
+        ],
+        [
+          34,
+          "N"
+        ],
+        [
+          64,
+          "N"
+        ],
+        [
+          65,
+          "H"
+        ],
+        [
+          66,
+          "A"
+        ],
+        [
+          67,
+          "N"
+        ],
+        [
+          68,
+          "D"
+        ],
+        [
+          69,
+          "T"
+        ],
+        [
+          70,
+          "O"
+        ],
+        [
+          71,
+          "R"
+        ],
+        [
+          72,
+          "E"
+        ],
+        [
+          73,
+          "C"
+        ],
+        [
+          74,
+          "O"
+        ]
+      ],
+      "setting": [
+        9,
+        13,
+        5,
+        7,
+        9
+      ],
+      "true_alphabets": [
+        "YHIQKCMWNZOBXTUPJFESDRGLVA",
+        "HJWXDYCRASLMONQZTKEPFUBVIG"
+      ],
+      "seed": 29019,
+      "native": {
+        "score": -140259,
+        "setting": [
+          9,
+          13,
+          5,
+          7,
+          9
+        ],
+        "alphabets": [
+          "YHIZKCMWNQOBGTUPXFESDRVLJA",
+          "HJWXDYCRASLMONQZTKEPFUBVIG"
+        ],
+        "reading": "OOKSANDWORDSWHATTHINKYOUITAKEMYPENINHANDWHATTHINKYOUITAKEMYPENINHANDTORECORDTHEBATTLESHIPPERFECTM",
+        "seed": 29019
+      },
+      "refined": {
+        "reading": "OOKSANDWORDSWHATTHINKYOUITAKEMYPENINHANDWHATTHINKYOUITAKEMYPENINHANDTORECORDTHEBATTLESHIPPERFECTM",
+        "alphabets": [
+          "YHIZKCMWNQOBGTUPXFESDRVLJA",
+          "HJWXDYCRASLMONQZTKEPFUBVIG"
+        ],
+        "lexical_score": -177.84532661417995,
+        "accepted_steps": 0,
+        "stop": "local optimum",
+        "labelled_evaluations": 111,
+        "distinct_readings_scored": 96,
+        "trajectory": [
+          {
+            "score": -177.84532661417995,
+            "reading": "OOKSANDWORDSWHATTHINKYOUITAKEMYPENINHANDWHATTHINKYOUITAKEMYPENINHANDTORECORDTHEBATTLESHIPPERFECTM",
+            "move": null
+          }
+        ]
+      },
+      "truth_fourgram_score": -140259,
+      "truth_lexical_score": -177.84532661417995,
+      "native_exact": true,
+      "refined_exact": true,
+      "native_hidden_correct": 73,
+      "refined_hidden_correct": 73
+    },
+    {
+      "trial": 7,
+      "sample": "whitman-leaves@271084",
+      "truth": "UGHFORSEEDPRESERVDFLAUNTOUTOSEAYOURSEPARATEFLAGSOFNATIONSFLAUNTOUTVISIBLEASEVERTHEVARIOUSSHIPSIGN",
+      "ciphertext": "MJAEYBRLXYTVTXYYJEMXNIENODMZNJRDVJWGFGEJHUVKWFTRIFLWEYYYKTQUSAGDKTJZWGYXEYZOLFFIMEBSVYYRRHSUTQYNY",
+      "cribs": [
+        [
+          22,
+          "U"
+        ],
+        [
+          23,
+          "N"
+        ],
+        [
+          24,
+          "T"
+        ],
+        [
+          25,
+          "O"
+        ],
+        [
+          26,
+          "U"
+        ],
+        [
+          27,
+          "T"
+        ],
+        [
+          28,
+          "O"
+        ],
+        [
+          29,
+          "S"
+        ],
+        [
+          30,
+          "E"
+        ],
+        [
+          31,
+          "A"
+        ],
+        [
+          32,
+          "Y"
+        ],
+        [
+          33,
+          "O"
+        ],
+        [
+          34,
+          "U"
+        ],
+        [
+          64,
+          "O"
+        ],
+        [
+          65,
+          "U"
+        ],
+        [
+          66,
+          "T"
+        ],
+        [
+          67,
+          "V"
+        ],
+        [
+          68,
+          "I"
+        ],
+        [
+          69,
+          "S"
+        ],
+        [
+          70,
+          "I"
+        ],
+        [
+          71,
+          "B"
+        ],
+        [
+          72,
+          "L"
+        ],
+        [
+          73,
+          "E"
+        ],
+        [
+          74,
+          "A"
+        ]
+      ],
+      "setting": [
+        10,
+        14,
+        5,
+        7,
+        9
+      ],
+      "true_alphabets": [
+        "DGAHISRXFJUEQTVWYBLZNPMCKO",
+        "TZDCUBJWIRMGOAHQVPKYLNFESX"
+      ],
+      "seed": 29020,
+      "native": {
+        "score": -157217,
+        "setting": [
+          10,
+          14,
+          5,
+          7,
+          9
+        ],
+        "alphabets": [
+          "MGAHISRZFWUEQTVCYBLDNPJKXO",
+          "TZDQUBJWIRMGOAHPVCKYLNFESX"
+        ],
+        "reading": "UGHFORSEEMPRESERVMFLAUNTOUTOSEAYOURSEPARATEFLAGSOFNATIONSFRAUNTOUTVISIBLEASEVERTHEVARIOUSSHIPDIGN",
+        "seed": 29020
+      },
+      "refined": {
+        "reading": "UGHFORSEEMPRESERVMFLAUNTOUTOSEAYOURSEPARATEFLAGSOFNATIONSFLAUNTOUTVISIBLEASEVERTHEVARIOUSSHIPSIGN",
+        "alphabets": [
+          "MGAHISRZFWUEQTVCYBLDNPJKXO",
+          "TZDPUBJWIRMGOAHQVCKYLNFESX"
+        ],
+        "lexical_score": -209.6570297813127,
+        "accepted_steps": 1,
+        "stop": "local optimum",
+        "labelled_evaluations": 274,
+        "distinct_readings_scored": 220,
+        "trajectory": [
+          {
+            "score": -210.98863831295796,
+            "reading": "UGHFORSEEMPRESERVMFLAUNTOUTOSEAYOURSEPARATEFLAGSOFNATIONSFRAUNTOUTVISIBLEASEVERTHEVARIOUSSHIPDIGN",
+            "move": null
+          },
+          {
+            "score": -209.6570297813127,
+            "reading": "UGHFORSEEMPRESERVMFLAUNTOUTOSEAYOURSEPARATEFLAGSOFNATIONSFLAUNTOUTVISIBLEASEVERTHEVARIOUSSHIPSIGN",
+            "move": [
+              1,
+              3,
+              15
+            ]
+          }
+        ]
+      },
+      "truth_fourgram_score": -162132,
+      "truth_lexical_score": -212.06347547037717,
+      "native_exact": false,
+      "refined_exact": false,
+      "native_hidden_correct": 69,
+      "refined_hidden_correct": 71
+    },
+    {
+      "trial": 8,
+      "sample": "whitman-leaves@406626",
+      "truth": "ROACHINGDRUMSVICTORIASEESTTHOUINPOWDERSMOKETHEBANNERSTORNBUTFLYINGTHEROUTOFTHEBAFFLEDHEARESTTHOSE",
+      "ciphertext": "WFUBEPPWPOMYFYPAEQTDNAXAMEUQAHZZINPSSGWNFXJHGZKJQXPBZFTSPPZCEEQEEKEPGPLNZGJHUSIFKTTJRUMZYIOCVRKMH",
+      "cribs": [
+        [
+          22,
+          "S"
+        ],
+        [
+          23,
+          "E"
+        ],
+        [
+          24,
+          "E"
+        ],
+        [
+          25,
+          "S"
+        ],
+        [
+          26,
+          "T"
+        ],
+        [
+          27,
+          "T"
+        ],
+        [
+          28,
+          "H"
+        ],
+        [
+          29,
+          "O"
+        ],
+        [
+          30,
+          "U"
+        ],
+        [
+          31,
+          "I"
+        ],
+        [
+          32,
+          "N"
+        ],
+        [
+          33,
+          "P"
+        ],
+        [
+          34,
+          "O"
+        ],
+        [
+          64,
+          "I"
+        ],
+        [
+          65,
+          "N"
+        ],
+        [
+          66,
+          "G"
+        ],
+        [
+          67,
+          "T"
+        ],
+        [
+          68,
+          "H"
+        ],
+        [
+          69,
+          "E"
+        ],
+        [
+          70,
+          "R"
+        ],
+        [
+          71,
+          "O"
+        ],
+        [
+          72,
+          "U"
+        ],
+        [
+          73,
+          "T"
+        ],
+        [
+          74,
+          "O"
+        ]
+      ],
+      "setting": [
+        11,
+        15,
+        5,
+        7,
+        9
+      ],
+      "true_alphabets": [
+        "LDUYZFBARVJNPSWKICHMTXEOQG",
+        "MOFYAKBSWLTJECHPZUVNQRIDGX"
+      ],
+      "seed": 29021,
+      "native": {
+        "score": -178200,
+        "setting": [
+          11,
+          15,
+          5,
+          7,
+          9
+        ],
+        "alphabets": [
+          "YDUKQLBARVZNPSWMICHJTFEOXG",
+          "MJFYAKBSWLTVECHPZUDNQOIRGX"
+        ],
+        "reading": "ROACHINGDUUJSVICTORNASEESTTHOUINPOWDERSJOMPTHEBONNERSTORNBUTLYKINGTHEROUTOFTHEBALLYPKHEAREATSTOSE",
+        "seed": 29021
+      },
+      "refined": {
+        "reading": "ROACHINGDUUFSVICTORIASEESTTHOUINPOWDERSFOMETHEBANNERSTORNBURLYKINGTHEROUTOLTHEBALLYEXHEAREARMMOSE",
+        "alphabets": [
+          "YDUKQLBARVZNPSWMICHFTJEOXG",
+          "MCFYAKBSWLTJEVHPZURNQOIDGX"
+        ],
+        "lexical_score": -243.21635833623577,
+        "accepted_steps": 4,
+        "stop": "local optimum",
+        "labelled_evaluations": 860,
+        "distinct_readings_scored": 825,
+        "trajectory": [
+          {
+            "score": -260.45203330157443,
+            "reading": "ROACHINGDUUJSVICTORNASEESTTHOUINPOWDERSJOMPTHEBONNERSTORNBUTLYKINGTHEROUTOFTHEBALLYPKHEAREATSTOSE",
+            "move": null
+          },
+          {
+            "score": -255.14010053350233,
+            "reading": "ROACHINGDUUJSVICTORNASEESTTHOUINPOWDERSJOMETHEBANNERSTORNBUTLYKINGTHEROUTOLTHEBALLYEKHEAREATKTOSE",
+            "move": [
+              1,
+              1,
+              11
+            ]
+          },
+          {
+            "score": -243.89506516984574,
+            "reading": "ROACHINGDUUJSVICTORNASEESTTHOUINPOWDERSJOMETHEBANNERSTORNBURLYKINGTHEROUTOLTHEBALLYEKHEAREARMTOSE",
+            "move": [
+              1,
+              1,
+              13
+            ]
+          },
+          {
+            "score": -243.2166148029796,
+            "reading": "ROACHINGDUUJSVICTORIASEESTTHOUINPOWDERSJOMETHEBANNERSTORNBURLYKINGTHEROUTOLTHEBALLYEXHEAREARMMOSE",
+            "move": [
+              1,
+              18,
+              23
+            ]
+          },
+          {
+            "score": -243.21635833623577,
+            "reading": "ROACHINGDUUFSVICTORIASEESTTHOUINPOWDERSFOMETHEBANNERSTORNBURLYKINGTHEROUTOLTHEBALLYEXHEAREARMMOSE",
+            "move": [
+              0,
+              19,
+              21
+            ]
+          }
+        ]
+      },
+      "truth_fourgram_score": -158490,
+      "truth_lexical_score": -186.9393230473877,
+      "native_exact": false,
+      "refined_exact": false,
+      "native_hidden_correct": 55,
+      "refined_hidden_correct": 56
+    }
+  ]
+}

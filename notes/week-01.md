@@ -385,6 +385,14 @@ A one-letter error remains marginally above truth under the fixed lexical
 model, confirmed independently with high-precision arithmetic.
 [Refinement](lexical-refinement.md)
 
+## Stage 29 and disjoint validation passages
+
+The fixed procedure recovers seven of nine new passages, compared with six
+before lexical refinement. One incorrect reading beats truth under the
+objective; another remains below truth at a local optimum. The supplied
+schedule and observed ranks limit these results to conditional recovery.
+[Validation](lexical-validation.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

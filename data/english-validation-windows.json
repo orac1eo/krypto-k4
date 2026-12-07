@@ -1,0 +1,71 @@
+{
+  "archive_sha256": "2d3c3ab548c653944310f37f536443ec85d0a0ad855fcae217a0c9efdce2d611",
+  "selection": "floor((letters-97)*j/8), j=2,4,6",
+  "normalization": "omit first line and retain uppercase ASCII letters",
+  "prior_windows_sha256": "1bb0fc064d481d855f78899db7ecc3deb3c6255e1dc8272280d1fe2c4c1c7fe5",
+  "samples": [
+    {
+      "sample": "carroll-alice@26886",
+      "work": "carroll-alice",
+      "start": 26886,
+      "fraction_numerator": 2,
+      "text": "RWHATCANHAVEHAPPENEDTOMEWHENIUSEDTOREADFAIRYTALESIFANCIEDTHATKINDOFTHINGNEVERHAPPENEDANDNOWHEREIA"
+    },
+    {
+      "sample": "carroll-alice@53773",
+      "work": "carroll-alice",
+      "start": 53773,
+      "fraction_numerator": 4,
+      "text": "BLEWASALARGEONEBUTTHETHREEWEREALLCROWDEDTOGETHERATONECORNEROFITNOROOMNOROOMTHEYCRIEDOUTWHENTHEYSA"
+    },
+    {
+      "sample": "carroll-alice@80659",
+      "work": "carroll-alice",
+      "start": 80659,
+      "fraction_numerator": 6,
+      "text": "RTLEALITTLEANXIOUSLYYESSAIDALICEWELEARNEDFRENCHANDMUSICANDWASHINGSAIDTHEMOCKTURTLECERTAINLYNOTSAI"
+    },
+    {
+      "sample": "edgeworth-parents@173350",
+      "work": "edgeworth-parents",
+      "start": 173350,
+      "fraction_numerator": 2,
+      "text": "EDTOSAYIWOULDTELLYOUANDWELCOMEWHATIWANTTODOWITHTHEGUINEABUTIAMNOTUSEDTOSPEAKBEFORESOMANYPEOPLEWHE"
+    },
+    {
+      "sample": "edgeworth-parents@346700",
+      "work": "edgeworth-parents",
+      "start": 346700,
+      "fraction_numerator": 4,
+      "text": "ENTPAINTEDINHISCOUNTENANCEWELLTHATSTHELASTTHINGINTHEWORLDISHOULDHAVEEXPECTEDYOUARENOTATALLTHESORT"
+    },
+    {
+      "sample": "edgeworth-parents@520050",
+      "work": "edgeworth-parents",
+      "start": 520050,
+      "fraction_numerator": 6,
+      "text": "ENYOURBADHABITSANDSTRENGTHENYOURGOODONESBUTYOUMUSTNOTEXPECTTOSUCCEEDALLATONCEIREPEATITTOYOUFORHAB"
+    },
+    {
+      "sample": "whitman-leaves@135542",
+      "work": "whitman-leaves",
+      "start": 135542,
+      "fraction_numerator": 2,
+      "text": "OOKSANDWORDSWHATTHINKYOUITAKEMYPENINHANDWHATTHINKYOUITAKEMYPENINHANDTORECORDTHEBATTLESHIPPERFECTM"
+    },
+    {
+      "sample": "whitman-leaves@271084",
+      "work": "whitman-leaves",
+      "start": 271084,
+      "fraction_numerator": 4,
+      "text": "UGHFORSEEDPRESERVDFLAUNTOUTOSEAYOURSEPARATEFLAGSOFNATIONSFLAUNTOUTVISIBLEASEVERTHEVARIOUSSHIPSIGN"
+    },
+    {
+      "sample": "whitman-leaves@406626",
+      "work": "whitman-leaves",
+      "start": 406626,
+      "fraction_numerator": 6,
+      "text": "ROACHINGDRUMSVICTORIASEESTTHOUINPOWDERSMOKETHEBANNERSTORNBUTFLYINGTHEROUTOFTHEBAFFLEDHEARESTTHOSE"
+    }
+  ]
+}
