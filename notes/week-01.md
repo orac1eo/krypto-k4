@@ -455,6 +455,11 @@ All 2,341 declared ragged spiral routes reject the four PK8 periods on either si
 All 1,216 fitting pair and triple conventions fail the frozen rotated-word key rule. Exact projections reject most cases; nine remaining triples require 5,250 indexed queries and yield no witnesses. Empty vocabulary lengths are distinguished from numerical contradictions.
 [Research record](all-periodic-word-keys.md)
 
+## Stage 42 and periodic keys on both sides of a route
+
+Two independently keyed substitutions separated by three specified routes fail in all 384 bounded settings. EASTNORTHEAST alone supplies every contradiction. Literal composition controls and independently reconstructed certificates verify the two coordinate systems.
+[Research record](interleaved-periodic-keys.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
