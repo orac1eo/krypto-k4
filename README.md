@@ -513,6 +513,11 @@ Positions 28 and 66 both map R to P, forcing equal shifts in distinct period-26 
 A frozen 100,000-pair prefix pilot prunes only 256 parents with independent-window bounds. The remaining parents are completed exactly, but the full period-26 family is not searched. Measured cost motivates stronger bounds and broader fixed sampling before expansion.
 [Research record](notes/period26-bound-pilot.md)
 
+## Stage 58 — A shared-variable bound for period-26 completion
+
+A fixed sample of 1,072 alphabet pairs tests a bound that preserves shared key variables. Against the same verified incumbent, it prunes 1,045 pairs versus two for independent windows. Every sampled optimum is checked by the separate exact engine. The sample produces no better reading; full-census coverage and parallel throughput remain unmeasured.
+[Research record](notes/period26-shared-bound.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -621,5 +626,6 @@ python3 experiments/periodic_keyword_alphabets.py
 python3 experiments/period24_keyword_completion.py
 python3 experiments/permutation_periodic_key.py
 python3 experiments/period26_bound.py
+python3 experiments/period26_shared_bound.py
 python3 -m unittest discover -s experiments
 ```
