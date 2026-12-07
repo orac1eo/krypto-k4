@@ -594,6 +594,11 @@ The complete period-26 search covers 132,665,209 reversal representatives and al
 The complete 208-row census covers primer lengths 19–26 and every drift. Lengths 19–22 have no catalogue pairs; lengths 23–26 retain explicit counts and membership hashes. Independent verification reproduces every row and the drift-zero census. Drifts separated by 13 share clue-compatible memberships in this layout, but are not treated as equivalent full readings.
 [Research record](notes/progressive-long-catalogue.md)
 
+## Stage 73 — Exact completion of length-23 progressive primers
+
+All 80 length-23 catalogue parents are optimized exactly over six free primer values, covering 24,713,262,080 implicit keys. Every result is checked under the original progressive equation; independent optimization and two separate Python factor-DP checks agree. The highest score is −235934 and its reading is incoherent. Conditional recovery controls pass, without claiming blind alphabet discovery.
+[Research record](notes/progressive23-completion.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -716,5 +721,6 @@ python3 experiments/progressive_catalogue_batch.py
 python3 experiments/progressive_completions.py
 python3 experiments/period26_closure.py verify --directory data/period26-closure
 python3 experiments/progressive_long_catalogue.py
+python3 experiments/progressive23_completion.py
 python3 -m unittest discover -s experiments
 ```
