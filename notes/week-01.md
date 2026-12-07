@@ -545,6 +545,11 @@ A fixed sample of 1,072 alphabet pairs tests a bound that preserves shared key v
 A six-worker pilot covers six disjoint ranges totaling 6,144 labels. Serial and parallel decisions agree: 6,005 labels are pruned and 139 completed exactly. Atomic checkpoints, verified resume, range coverage and global tie handling pass independent checks. Measured speedup is 3.34 times; no full-family scan was launched.
 [Research record](period26-range-pilot.md)
 
+## Stage 60 and an exact periodic-key boundary for arbitrary alphabets
+
+For two arbitrary fixed rank alphabets, exactly eight key lengths at most 26 fit the public observations: 8, 13, 16, 19, 20, 23, 24 and 26. Eighteen exclusions have directly checkable rank-collision certificates; the remaining lengths have complete constructive witnesses. Four new exclusions use only four observations each. A distinct-entry period-19 witness separates architectural feasibility from keyword-catalogue restrictions.
+[Research record](arbitrary-periodic-alphabets.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
