@@ -580,6 +580,11 @@ Three fixed unary relaxations provide another safe bound on all 1,072 Stage 58 s
 A separate controller preserves byte-identical Stage 61 prefixes and assigns only their remaining tails to the audited unary-bound engine. The bounded pilot covers 192 old labels plus 576 new labels, with independent engine agreement. Snapshot locks, immutable provenance, global seed verification and exact union checks are validated. No production interruption or full-coverage claim is part of the pilot artifact.
 [Research record](period26-tail-handoff.md)
 
+## Stage 67 and a complete length-five progressive catalogue census
+
+All 26 drifts at primer length five have zero matching independent alphabet pairs in the frozen 77,744-alphabet catalogue. The timing gate stopped the proposed lengths 1–18 expansion; the artifact explicitly retains this partial scope. Full-catalogue planted controls and an independent adjacent-phase-signature audit verify the length-five result.
+[Research record](progressive-catalogue.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

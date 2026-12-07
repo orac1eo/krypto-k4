@@ -1,0 +1,177 @@
+{
+  "scope": "periods1..18, all26 drift labels; no quotient and no language completion",
+  "complete": false,
+  "catalogue_size": 77744,
+  "catalogue_sha256": "6f00feb6bd5908273bb4aec382f23dc783527bb21c622eb5100da6fe783199ca",
+  "reference_sha256": "b97e7188936ee2b3725923dc59cf971b2976161b117a9c9f52709542e6ee8263",
+  "vocabulary_sha256": "01070124c94bd7d8c6c0a40ddd40cdc0ec8e0863435e0a4bb3aeb2b305357cba",
+  "native_source_sha256": "03150fb9650d7941c38b1cde4b93cdab42d91ccebf7f801a561edbf15d153ba1",
+  "pilot_seconds": 10.00064154699794,
+  "forecast_seconds": 180.01154784596292,
+  "periods": [
+    {
+      "period": 5,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 3.15095
+    }
+  ],
+  "seconds": 26.358286446997226
+}

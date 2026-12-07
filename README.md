@@ -558,6 +558,11 @@ Three fixed unary relaxations provide another safe bound on all 1,072 Stage 58 s
 A separate controller preserves byte-identical Stage 61 prefixes and assigns only their remaining tails to the audited unary-bound engine. The bounded pilot covers 192 old labels plus 576 new labels, with independent engine agreement. Snapshot locks, immutable provenance, global seed verification and exact union checks are validated. No production interruption or full-coverage claim is part of the pilot artifact.
 [Research record](notes/period26-tail-handoff.md)
 
+## Stage 67 — A complete length-five progressive catalogue census
+
+All 26 drifts at primer length five have zero matching independent alphabet pairs in the frozen 77,744-alphabet catalogue. The timing gate stopped the proposed lengths 1–18 expansion; the artifact explicitly retains this partial scope. Full-catalogue planted controls and an independent adjacent-phase-signature audit verify the length-five result.
+[Research record](notes/progressive-catalogue.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -675,5 +680,6 @@ python3 experiments/keyword_alphabet_discovery.py
 python3 experiments/progressive_periodic_alphabets.py
 python3 experiments/period26_unary_bound.py
 python3 experiments/period26_tail.py pilot --directory /tmp/k4-stage66-new-pilot
+python3 experiments/progressive_catalogue.py
 python3 -m unittest discover -s experiments
 ```
