@@ -1,0 +1,158 @@
+{
+  "checked_date": "2026-12-07",
+  "reference_commit": "496976ebe008f9a5eaef8c52bb8ad06c3a4917f5",
+  "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+  "records": [
+    {
+      "puzzle": "PK8",
+      "official_source": "https://www.paradigm.xyz/kryptos-ctf/pk8",
+      "official_html_sha256": "5d5f4081e9d17be97757524ab2df60d50b007789e34ea0d5e8eb68a229066e19",
+      "construction_source": "https://github.com/TTFH/KRYPTOS/blob/496976ebe008f9a5eaef8c52bb8ad06c3a4917f5/src/ctf/PK8.h",
+      "construction_sha256": "126b0c6eae7656913472466e98b86ab635fcb23e6de2389be1fdb29b5b63af98",
+      "ciphertext": "COPVEJJVSVURTVIPYOTPLHGBTMAUCCPESIWIGZBWSJPKTRPUEKQFIFCLHMXTHIMHWOYIGURBOMPARCVXVKBDDVBVHDRHGCVNWWVLBMYWMWHICFIXZWBVZYCQGNOGJGUMLNPUTHQCXNWPQZOIRJZGSWVPY",
+      "plaintext": "ILEAVEATMIDNIGHTBEFOREGOINGIPICKUPONENEEDLEFROMTHEGUTTERIAMGRATEFULTOMYTEACHERBUTTHEARCHIVEISMYTRUECALLINGANDTHEKNOTAWAITSILEAVETHEWHITESMITHASHORTLETTER",
+      "plaintext_sha256": "4c144cd2bd54b4cfac0c493d21a3a52d635844017070e19662b5f9ab9c447e7c",
+      "ciphertext_sha256": "2f1beecf4f84ba9d4cf20afd7c9887825d49b0eab6887c6d81a1960e602ba676",
+      "layers": [
+        [
+          "Q",
+          "METE"
+        ],
+        [
+          "Q",
+          "METER"
+        ],
+        [
+          "Q",
+          "METIER"
+        ],
+        [
+          "Q",
+          "MASTERY"
+        ]
+      ]
+    },
+    {
+      "puzzle": "PK9",
+      "official_source": "https://www.paradigm.xyz/kryptos-ctf/pk9",
+      "official_html_sha256": "92797085cf0943536244efcfed2bc25b06b9c0b37b3e408b1872ae93ae5e9f77",
+      "construction_source": "https://github.com/TTFH/KRYPTOS/blob/496976ebe008f9a5eaef8c52bb8ad06c3a4917f5/src/ctf/PK9.h",
+      "construction_sha256": "56ed62981100653c2cf44fc1128d79381fdbfc3a5bcae147b66563bea871fdf5",
+      "ciphertext": "KSYAWFEYYOISZGEUFBLYATAIBYFAQBQYYVDWJKLJXMYIEPIFVHPQNHZGSUHUUDXLEHRHUMALHEGLHXSJMUXGNUIVBXGUJHZRZGUSVHMLSCTSUQXHSUMQQIFUQGKHJGUQGLHDKEWSKAMHIJXD",
+      "plaintext": "ISPENTTHEPASTMONTHWITHTHENEEDLEANDKNOTANDATLASTPELLEGRINSFINALMESSAGEHASBEENREVEALEDTOMEIWILLNOWSEALITFORYOUUNDEREVERYCIPHERIUSEDINTHISTESTAMENT",
+      "plaintext_sha256": "c8e1b8907795acf780cbab42ec23191051dfb2fdccbfb1adbe875fe8dc03f1d8",
+      "ciphertext_sha256": "4871cfc214984051f09982d000af4fec8a6deea66458776e3a6af0bfd0abaa1e",
+      "layers": [
+        [
+          "Q",
+          "CLEPSYDRA"
+        ],
+        [
+          "S",
+          12
+        ],
+        [
+          "T",
+          "BEAMWORK"
+        ]
+      ]
+    },
+    {
+      "puzzle": "PK10",
+      "official_source": "https://www.paradigm.xyz/kryptos-ctf/pk10",
+      "official_html_sha256": "870c2ca220caf275d34678a138d680cca0d08c8e0bfa4a13eeba53c96a87fd7c",
+      "construction_source": "https://github.com/TTFH/KRYPTOS/blob/496976ebe008f9a5eaef8c52bb8ad06c3a4917f5/src/ctf/PK10.h",
+      "construction_sha256": "1a5ebfcad1dece7ad56b3e3957d194cb03cc68ab38bb780fbf9bdb4eae889df3",
+      "ciphertext": "UBINFYJSFQXQVRLJJAJDGBXIWKDMAREZTGSHQWRXCHEPCLYSDNGYRRBTCVOZJYVLYWREJTCDOYVEYCJJVZKRMKTRPGVHRWMJSRCSHXZMJEVQKJYJJAYZKDFQBGRSWXATJMEXKFXAXKSIZXOERFESNVCGCNRHEOBCNCBUPXTJJRCIMDMRUVZWRDRRFXAPGPIGSPLILFIZSTDZYOVQGGDFUFZPUOJPJVWREUVRQIYPCEHGYUZUKWTFXELUNOKBANZFTFRMXZSXXQSBGPCWGXPFSCANSVUYLMTZIRCCCJJPBQAEPWVCDIMLOPOXQEGJKVQIVHEFAPQMVCYSQAFKCTYTPAOOJZCWIPGDPAFTINBFFHVXYEQXCEIDJJOUABBAHSWKHGMLJBXDSQEFBBDLTLJPLZPIPPTRGDRZIZPUPYJODOCSOYCZZWTKYWMBQTFMFEQZWVPQYLJTMEYKYBNOPEPUMHCFJSLFWOISWLKFFABTYFQDTEQBDELIEOZQ",
+      "plaintext": "IHAVENOTREADTHESTRANDTHENEEDLEWASASFINEASPROMISEDBUTMYHANDWASNOTFITTOWIELDITANDTHEKNOTREFUSEDTOYIELDPELLEGRINANDTHEWHITESMITHTRIEDTOTEACHMEBUTWHENTHETESTCAMEIFAILEDTHEMBOTHHADISTAYEDWITHTHEWHITESMITHANDLEARNEDTHEDISCIPLINEHETAUGHTTHOSEYEARSWOULDHAVESHAPEDMYHANDSINTOINSTRUMENTSWORTHYOFTHENEEDLEANDTHEKNOTANDATLASTGIVENMETHELOCATIONOFTHEARCHIVEPELLEGRINHIDITFORONLYSUCHASUCCESSORTHROUGHPATIENCEDISCIPLINEANDTRUECRAFTTOYOUWHOHAVEUNRAVELEDMYMESSAGESYOURHANDISTHENEEDLEIHAVEFINALLYFORGEDANDILEAVETHEKNOTTOYOU",
+      "plaintext_sha256": "a2db145f258ec21fbeab7afb4031e624d3184b93a3eb834d54026ba9b792e1d9",
+      "ciphertext_sha256": "4589907a83641e8ff5390ef3672f6ad7892b3e293797e25ff8bc0be470fb06e9",
+      "layers": [
+        [
+          "Q",
+          "PROVENANCE"
+        ],
+        [
+          "T",
+          "MARGINS"
+        ],
+        [
+          "Q",
+          "ORDINATE"
+        ],
+        [
+          "Q",
+          "PENTIMENTO"
+        ],
+        [
+          "T",
+          "UNDERLAY"
+        ],
+        [
+          "Q",
+          "OCHRE"
+        ],
+        [
+          "Q",
+          "VERDIGRIS"
+        ],
+        [
+          "T",
+          "TWOYEARS"
+        ],
+        [
+          "Q",
+          "TWOYEARSINTHENEEDLESTRAILLEDMETOACRAFTSMANNAMEDTHEWHITESMITHONTHEROADTOHISALPINEWORKSHOPIREREADHISPERFUNCTORYLETTERSHEMETMEATTHEGATESANDLEDMETOASTONEBARNSTACKEDWITHWINTERFODDERONEOFHISNEEDLESISHIDDENINTHEBARNIHAVEBEGUNTOWORK"
+        ],
+        [
+          "T",
+          "HANDIWORK"
+        ],
+        [
+          "T",
+          "SMITHWORK"
+        ],
+        [
+          "Q",
+          "PORTAL"
+        ],
+        [
+          "Q",
+          "ANNEAL"
+        ],
+        [
+          "H",
+          "ALCHEMIST"
+        ],
+        [
+          "Q",
+          "METE"
+        ],
+        [
+          "Q",
+          "METER"
+        ],
+        [
+          "Q",
+          "METIER"
+        ],
+        [
+          "Q",
+          "MASTERY"
+        ],
+        [
+          "Q",
+          "CLEPSYDRA"
+        ],
+        [
+          "S",
+          12
+        ],
+        [
+          "T",
+          "BEAMWORK"
+        ]
+      ]
+    }
+  ]
+}

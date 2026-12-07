@@ -430,6 +430,11 @@ Both orders of the 42- and 14-column worksheet turns, before or after substituti
 An arbitrary rotor permutation is constrained by partial-bijection consistency. All 6,492,304 tested linear-plus-carry schedules conflict with the public letters, covering every positive carry period and phase within this single-rotor model.
 [Research record](rotor-conjugation.md)
 
+## Stage 37 and verified late ctf constructions
+
+Published PK8, PK9 and PK10 constructions reproduce both directions exactly against the official ciphertexts. Pinned fixtures establish periodic-key addition, spiral transposition and a 21-layer composition as concrete experimental mechanisms, without asserting a connection to the K4 algorithm.
+[Research record](ctf-late-solutions.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
