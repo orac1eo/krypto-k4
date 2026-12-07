@@ -490,6 +490,11 @@ Every eight-column order is tested after the fixed PK9-style spiral. The period-
 All periods 1–25 fail within the fixed spiral and unknown eight-column-order construction. Period 26 leaves 11,520 weak fits, each imposing one repeated-phase equality and admitting 17,576 completions. Every conditional key and plaintext mask is retained; no plaintext recovery is claimed.
 [Research record](keyed-spiral-periods.md)
 
+## Stage 49 and exact completion of the remaining keys
+
+All 202,475,520 completions of the period-26 survivors are scored under the frozen fourgram objective. Every retained winner is independently rescored and re-encrypted. The best K4 reading remains incoherent; conditional controls recover 12 of 12 supplied-route texts.
+[Research record](keyed-spiral-completions.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
