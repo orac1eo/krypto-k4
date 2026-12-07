@@ -378,6 +378,11 @@ words. Independent enumeration checks its probabilities. Retrospective
 comparisons reduce two wrong-text margins without reversing them.
 [Model and diagnostics](notes/bigram-lexical-model.md)
 
+## Stage 31 — Keyword wheel constraints
+
+An exact join excludes all 77,744 catalogue plaintext alphabets for the anchored two-carry schedules, even with an arbitrary ciphertext alphabet. Independent planted and exhaustive small cases validate the joins.
+[Research record](notes/keyword-wheels.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -458,5 +463,6 @@ python3 experiments/lexical_refinement.py
 python3 experiments/lexical_precision.py
 python3 experiments/lexical_validation.py
 python3 experiments/bigram_lexical_model.py
+python3 experiments/keyword_wheels.py
 python3 -m unittest discover -s experiments
 ```

@@ -400,6 +400,11 @@ normalization checks. Among 43 saved comparisons, two incorrect texts still
 score above truth. Search recovery under this new objective remains untested.
 [Model](bigram-lexical-model.md)
 
+## Stage 31 and keyword wheel constraints
+
+An exact join excludes all 77,744 catalogue plaintext alphabets for the anchored two-carry schedules, even with an arbitrary ciphertext alphabet. Independent planted and exhaustive small cases validate the joins.
+[Research record](keyword-wheels.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
