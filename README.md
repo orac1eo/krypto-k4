@@ -393,6 +393,11 @@ All forty saved K4 finalists reach single-swap local optima under the fixed word
 Origins 0, 336 and 771 cover the K4 start, preceding K3 letters and preceding panel cells. Every positive carry period is represented finitely; all three origins reject the keyword plaintext catalogue.
 [Research record](notes/origin-wheels.md)
 
+## Stage 34 — All independent carry phases
+
+All positive periods and independent phases reduce to 2,401 full carry vectors. The exact join rejects the fixed keyword catalogue across 541,416,850 cycle-consistent labels. Independent field elimination confirms the ordinary and KRYPTOS alphabet exclusions.
+[Research record](notes/phased-keyword-wheels.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -476,5 +481,7 @@ python3 experiments/bigram_lexical_model.py
 python3 experiments/keyword_wheels.py
 python3 experiments/k4_lexical_refinement.py
 python3 experiments/origin_wheels.py
+python3 experiments/phased_keyword_wheels.py
+python3 experiments/phased_alphabet_audit.py
 python3 -m unittest discover -s experiments
 ```
