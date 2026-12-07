@@ -475,6 +475,11 @@ Exact graph constraints reject all 299,648 short-period two-sided settings acros
 An explicit A-Z/KRYPTOS conversion between keyed layers creates permutation constraints on key slots. Exhausting all 26 roots per connected component rejects every one of 768 declared settings, with no additive gauge assumption. Opposite-variable elimination independently reproduces the counts.
 [Research record](mixed-alphabet-layers.md)
 
+## Stage 46 and mixed alphabet layers across all spirals
+
+The unchanged permutation-constraint solver rejects all 599,296 settings across the full spiral catalogue. Disconnected components are counted exactly. An independent opposite-elimination audit agrees on 8,192 fixed sample settings; the complete outcome stream has a reproducible digest.
+[Research record](mixed-spiral-layers.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
