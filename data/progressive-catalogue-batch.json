@@ -1,0 +1,3911 @@
+{
+  "scope": "periods1..18 and all26 drift labels; shared rank input; no quotient",
+  "complete": true,
+  "stop_reason": null,
+  "budget_seconds": 120,
+  "setup_seconds": 8.865585784002178,
+  "pilot_seconds": 11.715708488998644,
+  "forecast_seconds": 34.24322848899864,
+  "seconds": 29.974212555000122,
+  "periods": [
+    {
+      "period": 1,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 1.32084
+    },
+    {
+      "period": 2,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 1.37099
+    },
+    {
+      "period": 3,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 1.29587
+    },
+    {
+      "period": 4,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 1.2807
+    },
+    {
+      "period": 5,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 1.50633
+    },
+    {
+      "period": 6,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 1.30961
+    },
+    {
+      "period": 7,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 1.36478
+    },
+    {
+      "period": 8,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 1.28202
+    },
+    {
+      "period": 9,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 1.01183
+    },
+    {
+      "period": 10,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 1.02362
+    },
+    {
+      "period": 11,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 1.07138
+    },
+    {
+      "period": 12,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 1.01061
+    },
+    {
+      "period": 13,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 1.01984
+    },
+    {
+      "period": 14,
+      "free_slots": [
+        6
+      ],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 0.917417
+    },
+    {
+      "period": 15,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 0.965575
+    },
+    {
+      "period": 16,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 0.87927
+    },
+    {
+      "period": 17,
+      "free_slots": [],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 5,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 9,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 10,
+          "groups": [
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 2,
+              "alphabet_pairs": 2,
+              "first_plaintext_id": 54201,
+              "first_ciphertext_id": 39331,
+              "membership_sha256": "55ea18fec7f709040450f49753adcc6d44f84afcfa14e1ef7197c5fc15b6a11c"
+            },
+            {
+              "plaintext_alphabets": 2,
+              "ciphertext_alphabets": 1,
+              "alphabet_pairs": 2,
+              "first_plaintext_id": 47633,
+              "first_ciphertext_id": 1875,
+              "membership_sha256": "6c08f6fbf1406851278c1852bcdf9ed62d136f1771d27edb3d1172aa39e6b82c"
+            },
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 1,
+              "alphabet_pairs": 1,
+              "first_plaintext_id": 66353,
+              "first_ciphertext_id": 1911,
+              "membership_sha256": "508ae8fe381f0b67115269e999094a1baee64425b1ba66e5d5cc716ce3a4bc35"
+            }
+          ],
+          "alphabet_pairs": 5,
+          "labelled_completions": 5,
+          "witness": {
+            "plaintext_id": 54201,
+            "ciphertext_id": 39331,
+            "plain_alphabet": "ZYXWVQOMLKJHGFEDCBSNATIRUP",
+            "cipher_alphabet": "ZXWVQMJIHFDCBOTPYRKSEUGNAL",
+            "key_mask": [
+              7,
+              1,
+              4,
+              15,
+              11,
+              21,
+              15,
+              24,
+              1,
+              14,
+              8,
+              12,
+              2,
+              24,
+              14,
+              17,
+              14
+            ],
+            "complete_key": [
+              7,
+              1,
+              4,
+              15,
+              11,
+              21,
+              15,
+              24,
+              1,
+              14,
+              8,
+              12,
+              2,
+              24,
+              14,
+              17,
+              14
+            ],
+            "reading": "OHEXJSGDTAFFJTPLNSYUWEASTNORTHEASTGNVQPVRGUHSGVLAFOTFBXTLQZXQRIBERLINCLOCKPJTCVYUAKQQBNNTGQLUNPSM"
+          }
+        },
+        {
+          "drift": 11,
+          "groups": [
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 1,
+              "alphabet_pairs": 1,
+              "first_plaintext_id": 38931,
+              "first_ciphertext_id": 28833,
+              "membership_sha256": "303e5f8bfa4c4790f566fdc09aa33a27e264fa77b357a4d0388b3c93aaa80ad6"
+            }
+          ],
+          "alphabet_pairs": 1,
+          "labelled_completions": 1,
+          "witness": {
+            "plaintext_id": 38931,
+            "ciphertext_id": 28833,
+            "plain_alphabet": "ZYXWVUTQPMLJIHGFDBASRECONK",
+            "cipher_alphabet": "ZXVUQMLJIHFEDCBSOTPRKYWNAG",
+            "key_mask": [
+              1,
+              17,
+              24,
+              21,
+              4,
+              3,
+              15,
+              11,
+              21,
+              22,
+              13,
+              2,
+              25,
+              19,
+              17,
+              11,
+              24
+            ],
+            "complete_key": [
+              1,
+              17,
+              24,
+              21,
+              4,
+              3,
+              15,
+              11,
+              21,
+              22,
+              13,
+              2,
+              25,
+              19,
+              17,
+              11,
+              24
+            ],
+            "reading": "FOCNKHIUVHDVFCKELNIUDEASTNORTHEASTSVXZVDCONOXCUJMBOKCYYYNXVTRDUBERLINCLOCKFCKTEQZCVMAEZXJCAJOCGPG"
+          }
+        },
+        {
+          "drift": 12,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 15,
+          "groups": [
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 1,
+              "alphabet_pairs": 1,
+              "first_plaintext_id": 38930,
+              "first_ciphertext_id": 28832,
+              "membership_sha256": "5be3ae653177d7c8f48c62b67742d2adc9b05df8887f74b28d909911afb4e493"
+            }
+          ],
+          "alphabet_pairs": 1,
+          "labelled_completions": 1,
+          "witness": {
+            "plaintext_id": 38930,
+            "ciphertext_id": 28832,
+            "plain_alphabet": "KNOCERSABDFGHIJLMPQTUVWXYZ",
+            "cipher_alphabet": "GANWYKRPTOSBCDEFHIJLMQUVXZ",
+            "key_mask": [
+              25,
+              9,
+              2,
+              5,
+              22,
+              23,
+              11,
+              15,
+              5,
+              4,
+              13,
+              24,
+              1,
+              7,
+              9,
+              15,
+              2
+            ],
+            "complete_key": [
+              25,
+              9,
+              2,
+              5,
+              22,
+              23,
+              11,
+              15,
+              5,
+              4,
+              13,
+              24,
+              1,
+              7,
+              9,
+              15,
+              2
+            ],
+            "reading": "FOCNKHIUVHDVFCKELNIUDEASTNORTHEASTSVXZVDCONOXCUJMBOKCYYYNXVTRDUBERLINCLOCKFCKTEQZCVMAEZXJCAJOCGPG"
+          }
+        },
+        {
+          "drift": 16,
+          "groups": [
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 1,
+              "alphabet_pairs": 1,
+              "first_plaintext_id": 66352,
+              "first_ciphertext_id": 1910,
+              "membership_sha256": "95e6d57df49266db28f09a6babde7e04371593419b17085731242fc1f61e1053"
+            },
+            {
+              "plaintext_alphabets": 2,
+              "ciphertext_alphabets": 1,
+              "alphabet_pairs": 2,
+              "first_plaintext_id": 47632,
+              "first_ciphertext_id": 1874,
+              "membership_sha256": "64b6b04c4467780c00e956934efaef5d5e30160ff7939e99fa22593261ff8781"
+            },
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 2,
+              "alphabet_pairs": 2,
+              "first_plaintext_id": 54200,
+              "first_ciphertext_id": 39330,
+              "membership_sha256": "3cabd9f1dc2402da80fdea81273b9413af1dc879b1da3b71ad271d6eee9bcf8b"
+            }
+          ],
+          "alphabet_pairs": 5,
+          "labelled_completions": 5,
+          "witness": {
+            "plaintext_id": 66352,
+            "ciphertext_id": 1910,
+            "plain_alphabet": "SURLYABCDEFGHIJKMNOPQTVWXZ",
+            "cipher_alphabet": "ALEGINCKRYPTOSBDFHJMQUVWXZ",
+            "key_mask": [
+              8,
+              0,
+              10,
+              12,
+              17,
+              6,
+              18,
+              11,
+              13,
+              12,
+              18,
+              23,
+              3,
+              4,
+              12,
+              23,
+              2
+            ],
+            "complete_key": [
+              8,
+              0,
+              10,
+              12,
+              17,
+              6,
+              18,
+              11,
+              13,
+              12,
+              18,
+              23,
+              3,
+              4,
+              12,
+              23,
+              2
+            ],
+            "reading": "YJWVYBBUMALYGESYROXJTEASTNORTHEASTXACPWUQLQTYYMKAWLJGTIRRHMTWRTBERLINCLOCKPBMETKVRDBMPAELROUKOOBE"
+          }
+        },
+        {
+          "drift": 17,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 18,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 22,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        }
+      ],
+      "native_seconds": 0.793793
+    },
+    {
+      "period": 18,
+      "free_slots": [
+        2
+      ],
+      "drifts": [
+        {
+          "drift": 0,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 1,
+          "groups": [
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 2,
+              "alphabet_pairs": 2,
+              "first_plaintext_id": 14574,
+              "first_ciphertext_id": 6413,
+              "membership_sha256": "7609c0506e6d9c297a5e69e2a64fd9ab9019f224a95f5a40dee27414285ca6f6"
+            },
+            {
+              "plaintext_alphabets": 2,
+              "ciphertext_alphabets": 29,
+              "alphabet_pairs": 58,
+              "first_plaintext_id": 52844,
+              "first_ciphertext_id": 1671,
+              "membership_sha256": "41c0d868a8b5896ba4df381998b499694a41e2fbe0610c032c2439b1dbf4d38e"
+            }
+          ],
+          "alphabet_pairs": 60,
+          "labelled_completions": 1560,
+          "witness": {
+            "plaintext_id": 14574,
+            "ciphertext_id": 6413,
+            "plain_alphabet": "CONSPIREKYTABDFGHJLMQUVWXZ",
+            "cipher_alphabet": "ZXWUQMJIHGFDASTPYRKCLOVNEB",
+            "key_mask": [
+              11,
+              6,
+              null,
+              2,
+              8,
+              13,
+              11,
+              1,
+              2,
+              8,
+              6,
+              6,
+              1,
+              6,
+              9,
+              2,
+              5,
+              6
+            ],
+            "complete_key": [
+              11,
+              6,
+              0,
+              2,
+              8,
+              13,
+              11,
+              1,
+              2,
+              8,
+              6,
+              6,
+              1,
+              6,
+              9,
+              2,
+              5,
+              6
+            ],
+            "reading": "TMLGUKHQECWFXEBLNPDLOEASTNORTHEASTGEGRNYVGCTQKLLZPSNABGNPEJJYRQBERLINCLOCKXSZOAVKQYONZIWZMVLMARQO"
+          }
+        },
+        {
+          "drift": 2,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 3,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 4,
+          "groups": [
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 8,
+              "alphabet_pairs": 8,
+              "first_plaintext_id": 40412,
+              "first_ciphertext_id": 20717,
+              "membership_sha256": "df14415728da3ad6c8d00079987bd5d60666ed8a88288ead756b6eebbd83d996"
+            }
+          ],
+          "alphabet_pairs": 8,
+          "labelled_completions": 208,
+          "witness": {
+            "plaintext_id": 40412,
+            "ciphertext_id": 20717,
+            "plain_alphabet": "LIGHTNKRYPOSABCDEFJMQUVWXZ",
+            "cipher_alphabet": "ZXVUQNMJIHGFCBSOTPYKELWARD",
+            "key_mask": [
+              13,
+              23,
+              null,
+              17,
+              5,
+              9,
+              20,
+              21,
+              16,
+              6,
+              16,
+              24,
+              16,
+              3,
+              25,
+              6,
+              14,
+              15
+            ],
+            "complete_key": [
+              13,
+              23,
+              0,
+              17,
+              5,
+              9,
+              20,
+              21,
+              16,
+              6,
+              16,
+              24,
+              16,
+              3,
+              25,
+              6,
+              14,
+              15
+            ],
+            "reading": "GEMRXKRQQHBWWSEDQVVAJEASTNORTHEASTWWISVDQBASVNGQXAPMWXTEVQNBZTSBERLINCLOCKKHTQEEOSKSGFTRNXEALYBQO"
+          }
+        },
+        {
+          "drift": 5,
+          "groups": [
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 1,
+              "alphabet_pairs": 1,
+              "first_plaintext_id": 51101,
+              "first_ciphertext_id": 4968,
+              "membership_sha256": "7b6c5584203d878a2af07cae043d1c05ef156254dde8d339d868ad7aac081094"
+            }
+          ],
+          "alphabet_pairs": 1,
+          "labelled_completions": 26,
+          "witness": {
+            "plaintext_id": 51101,
+            "ciphertext_id": 4968,
+            "plain_alphabet": "ZYXWVURQONMKJHGFEDCBSTIALP",
+            "cipher_alphabet": "BACKGROUNDYPTSEFHIJLMQVWXZ",
+            "key_mask": [
+              25,
+              24,
+              null,
+              20,
+              17,
+              6,
+              22,
+              7,
+              8,
+              0,
+              5,
+              16,
+              9,
+              1,
+              14,
+              13,
+              12,
+              18
+            ],
+            "complete_key": [
+              25,
+              24,
+              0,
+              20,
+              17,
+              6,
+              22,
+              7,
+              8,
+              0,
+              5,
+              16,
+              9,
+              1,
+              14,
+              13,
+              12,
+              18
+            ],
+            "reading": "QXWKEZXPIEXWDJCRUAIACEASTNORTHEASTFFGVKNDUQIIBMPVEGTQDBIXCDIABWBERLINCLOCKWELWNAMLWPGNTZMTWMFMJIM"
+          }
+        },
+        {
+          "drift": 6,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 7,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 8,
+          "groups": [
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 1,
+              "alphabet_pairs": 1,
+              "first_plaintext_id": 51100,
+              "first_ciphertext_id": 4969,
+              "membership_sha256": "faab19830ee89beef7469f2c814b78a242985db7e52e818aecbae066a7dfe1c9"
+            }
+          ],
+          "alphabet_pairs": 1,
+          "labelled_completions": 26,
+          "witness": {
+            "plaintext_id": 51100,
+            "ciphertext_id": 4969,
+            "plain_alphabet": "PLAITSBCDEFGHJKMNOQRUVWXYZ",
+            "cipher_alphabet": "ZXWVQMLJIHFESTPYDNUORGKCAB",
+            "key_mask": [
+              1,
+              2,
+              null,
+              19,
+              22,
+              7,
+              17,
+              6,
+              5,
+              13,
+              8,
+              23,
+              4,
+              12,
+              25,
+              0,
+              1,
+              21
+            ],
+            "complete_key": [
+              1,
+              2,
+              0,
+              19,
+              22,
+              7,
+              17,
+              6,
+              5,
+              13,
+              8,
+              23,
+              4,
+              12,
+              25,
+              0,
+              1,
+              21
+            ],
+            "reading": "QXWLWHFJNWFEVPUBCMNMUEASTNORTHEASTFFGVKIVCSNNRAJDWYOSVRNFCDIABWBERLINCLOCKWWKEIMAKEJYIOHAOEAXMJIM"
+          }
+        },
+        {
+          "drift": 9,
+          "groups": [
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 8,
+              "alphabet_pairs": 8,
+              "first_plaintext_id": 40413,
+              "first_ciphertext_id": 20716,
+              "membership_sha256": "66ea2528f459f4ac1d6cc9dc182bd0579a9e88b7a2fd766b00c0c43ec41ef0af"
+            }
+          ],
+          "alphabet_pairs": 8,
+          "labelled_completions": 208,
+          "witness": {
+            "plaintext_id": 40413,
+            "ciphertext_id": 20716,
+            "plain_alphabet": "ZXWVUQMJFEDCBASOPYRKNTHGIL",
+            "cipher_alphabet": "DRAWLEKYPTOSBCFGHIJMNQUVXZ",
+            "key_mask": [
+              13,
+              3,
+              null,
+              22,
+              8,
+              4,
+              19,
+              18,
+              23,
+              7,
+              23,
+              15,
+              23,
+              10,
+              14,
+              7,
+              25,
+              24
+            ],
+            "complete_key": [
+              13,
+              3,
+              0,
+              22,
+              8,
+              4,
+              19,
+              18,
+              23,
+              7,
+              23,
+              15,
+              23,
+              10,
+              14,
+              7,
+              25,
+              24
+            ],
+            "reading": "GEMQSMQRRELOOXHGRPPZNEASTNORTHEASTWWISVGRLZXPJDRSZVKOSFHPQNBZTSBERLINCLOCKKEFRHHWXMXDTFQJSHZBYBQO"
+          }
+        },
+        {
+          "drift": 10,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 11,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 12,
+          "groups": [
+            {
+              "plaintext_alphabets": 2,
+              "ciphertext_alphabets": 29,
+              "alphabet_pairs": 58,
+              "first_plaintext_id": 52845,
+              "first_ciphertext_id": 1670,
+              "membership_sha256": "305574a2353331a4199121ce47baf6d39f11f7ca69b107b573500a536902d29d"
+            },
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 2,
+              "alphabet_pairs": 2,
+              "first_plaintext_id": 14575,
+              "first_ciphertext_id": 6412,
+              "membership_sha256": "4aac8a00c552330c344a42a8dfef648c24e65ef2a7a4596080a8c6d04014888a"
+            }
+          ],
+          "alphabet_pairs": 60,
+          "labelled_completions": 1560,
+          "witness": {
+            "plaintext_id": 52845,
+            "ciphertext_id": 1670,
+            "plain_alphabet": "ZXWUQMLJHFDCBASOYKGITNVERP",
+            "cipher_alphabet": "AILSKRYPTOBCDEFGHJMNQUVWXZ",
+            "key_mask": [
+              0,
+              17,
+              null,
+              5,
+              3,
+              5,
+              16,
+              13,
+              19,
+              23,
+              25,
+              25,
+              6,
+              5,
+              3,
+              23,
+              9,
+              15
+            ],
+            "complete_key": [
+              0,
+              17,
+              0,
+              5,
+              3,
+              5,
+              16,
+              13,
+              19,
+              23,
+              25,
+              25,
+              6,
+              5,
+              3,
+              23,
+              9,
+              15
+            ],
+            "reading": "FIQZGQHVVIVUQRLMGPRJCEASTNORTHEASTSJPIVZYKOGVFWWIEJVEOCCKCDBIKJBERLINCLOCKXSAUAOIRYKPSMWCDGVMKZAJ"
+          }
+        },
+        {
+          "drift": 13,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 14,
+          "groups": [
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 2,
+              "alphabet_pairs": 2,
+              "first_plaintext_id": 14574,
+              "first_ciphertext_id": 6413,
+              "membership_sha256": "7609c0506e6d9c297a5e69e2a64fd9ab9019f224a95f5a40dee27414285ca6f6"
+            },
+            {
+              "plaintext_alphabets": 2,
+              "ciphertext_alphabets": 29,
+              "alphabet_pairs": 58,
+              "first_plaintext_id": 52844,
+              "first_ciphertext_id": 1671,
+              "membership_sha256": "41c0d868a8b5896ba4df381998b499694a41e2fbe0610c032c2439b1dbf4d38e"
+            }
+          ],
+          "alphabet_pairs": 60,
+          "labelled_completions": 1560,
+          "witness": {
+            "plaintext_id": 14574,
+            "ciphertext_id": 6413,
+            "plain_alphabet": "CONSPIREKYTABDFGHJLMQUVWXZ",
+            "cipher_alphabet": "ZXWUQMJIHGFDASTPYRKCLOVNEB",
+            "key_mask": [
+              11,
+              6,
+              null,
+              15,
+              21,
+              0,
+              24,
+              14,
+              15,
+              21,
+              19,
+              19,
+              14,
+              19,
+              22,
+              15,
+              18,
+              19
+            ],
+            "complete_key": [
+              11,
+              6,
+              0,
+              15,
+              21,
+              0,
+              24,
+              14,
+              15,
+              21,
+              19,
+              19,
+              14,
+              19,
+              22,
+              15,
+              18,
+              19
+            ],
+            "reading": "TMLNKUSEQDTOAQZIGJCIFEASTNORTHEASTGEGRNVYNDWEUIIBJHGXZNGJEJJYRQBERLINCLOCKXHBFXYUEVFGBLTBRYIRARQO"
+          }
+        },
+        {
+          "drift": 15,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 16,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 17,
+          "groups": [
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 8,
+              "alphabet_pairs": 8,
+              "first_plaintext_id": 40412,
+              "first_ciphertext_id": 20717,
+              "membership_sha256": "df14415728da3ad6c8d00079987bd5d60666ed8a88288ead756b6eebbd83d996"
+            }
+          ],
+          "alphabet_pairs": 8,
+          "labelled_completions": 208,
+          "witness": {
+            "plaintext_id": 40412,
+            "ciphertext_id": 20717,
+            "plain_alphabet": "LIGHTNKRYPOSABCDEFJMQUVWXZ",
+            "cipher_alphabet": "ZXVUQNMJIHGFCBSOTPYKELWARD",
+            "key_mask": [
+              13,
+              23,
+              null,
+              4,
+              18,
+              22,
+              7,
+              8,
+              3,
+              19,
+              3,
+              11,
+              3,
+              16,
+              12,
+              19,
+              1,
+              2
+            ],
+            "complete_key": [
+              13,
+              23,
+              0,
+              4,
+              18,
+              22,
+              7,
+              8,
+              3,
+              19,
+              3,
+              11,
+              3,
+              16,
+              12,
+              19,
+              1,
+              2
+            ],
+            "reading": "GEMQSMQRRELOOXHGRPPZNEASTNORTHEASTWWISVGRLZXPJDRSZVKOSFHPQNBZTSBERLINCLOCKKEFRHHWXMXDTFQJSHZBYBQO"
+          }
+        },
+        {
+          "drift": 18,
+          "groups": [
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 1,
+              "alphabet_pairs": 1,
+              "first_plaintext_id": 51101,
+              "first_ciphertext_id": 4968,
+              "membership_sha256": "7b6c5584203d878a2af07cae043d1c05ef156254dde8d339d868ad7aac081094"
+            }
+          ],
+          "alphabet_pairs": 1,
+          "labelled_completions": 26,
+          "witness": {
+            "plaintext_id": 51101,
+            "ciphertext_id": 4968,
+            "plain_alphabet": "ZYXWVURQONMKJHGFEDCBSTIALP",
+            "cipher_alphabet": "BACKGROUNDYPTSEFHIJLMQVWXZ",
+            "key_mask": [
+              25,
+              24,
+              null,
+              7,
+              4,
+              19,
+              9,
+              20,
+              21,
+              13,
+              18,
+              3,
+              22,
+              14,
+              1,
+              0,
+              25,
+              5
+            ],
+            "complete_key": [
+              25,
+              24,
+              0,
+              7,
+              4,
+              19,
+              9,
+              20,
+              21,
+              13,
+              18,
+              3,
+              22,
+              14,
+              1,
+              0,
+              25,
+              5
+            ],
+            "reading": "QXWLWHFJNWFEVPUBCMNMUEASTNORTHEASTFFGVKIVCSNNRAJDWYOSVRNFCDIABWBERLINCLOCKWWKEIMAKEJYIOHAOEAXMJIM"
+          }
+        },
+        {
+          "drift": 19,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 20,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 21,
+          "groups": [
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 1,
+              "alphabet_pairs": 1,
+              "first_plaintext_id": 51100,
+              "first_ciphertext_id": 4969,
+              "membership_sha256": "faab19830ee89beef7469f2c814b78a242985db7e52e818aecbae066a7dfe1c9"
+            }
+          ],
+          "alphabet_pairs": 1,
+          "labelled_completions": 26,
+          "witness": {
+            "plaintext_id": 51100,
+            "ciphertext_id": 4969,
+            "plain_alphabet": "PLAITSBCDEFGHJKMNOQRUVWXYZ",
+            "cipher_alphabet": "ZXWVQMLJIHFESTPYDNUORGKCAB",
+            "key_mask": [
+              1,
+              2,
+              null,
+              6,
+              9,
+              20,
+              4,
+              19,
+              18,
+              0,
+              21,
+              10,
+              17,
+              25,
+              12,
+              13,
+              14,
+              8
+            ],
+            "complete_key": [
+              1,
+              2,
+              0,
+              6,
+              9,
+              20,
+              4,
+              19,
+              18,
+              0,
+              21,
+              10,
+              17,
+              25,
+              12,
+              13,
+              14,
+              8
+            ],
+            "reading": "QXWKEZXPIEXWDJCRUAIACEASTNORTHEASTFFGVKNDUQIIBMPVEGTQDBIXCDIABWBERLINCLOCKWELWNAMLWPGNTZMTWMFMJIM"
+          }
+        },
+        {
+          "drift": 22,
+          "groups": [
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 8,
+              "alphabet_pairs": 8,
+              "first_plaintext_id": 40413,
+              "first_ciphertext_id": 20716,
+              "membership_sha256": "66ea2528f459f4ac1d6cc9dc182bd0579a9e88b7a2fd766b00c0c43ec41ef0af"
+            }
+          ],
+          "alphabet_pairs": 8,
+          "labelled_completions": 208,
+          "witness": {
+            "plaintext_id": 40413,
+            "ciphertext_id": 20716,
+            "plain_alphabet": "ZXWVUQMJFEDCBASOPYRKNTHGIL",
+            "cipher_alphabet": "DRAWLEKYPTOSBCFGHIJMNQUVXZ",
+            "key_mask": [
+              13,
+              3,
+              null,
+              9,
+              21,
+              17,
+              6,
+              5,
+              10,
+              20,
+              10,
+              2,
+              10,
+              23,
+              1,
+              20,
+              12,
+              11
+            ],
+            "complete_key": [
+              13,
+              3,
+              0,
+              9,
+              21,
+              17,
+              6,
+              5,
+              10,
+              20,
+              10,
+              2,
+              10,
+              23,
+              1,
+              20,
+              12,
+              11
+            ],
+            "reading": "GEMRXKRQQHBWWSEDQVVAJEASTNORTHEASTWWISVDQBASVNGQXAPMWXTEVQNBZTSBERLINCLOCKKHTQEEOSKSGFTRNXEALYBQO"
+          }
+        },
+        {
+          "drift": 23,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 24,
+          "groups": [],
+          "alphabet_pairs": 0,
+          "labelled_completions": 0
+        },
+        {
+          "drift": 25,
+          "groups": [
+            {
+              "plaintext_alphabets": 2,
+              "ciphertext_alphabets": 29,
+              "alphabet_pairs": 58,
+              "first_plaintext_id": 52845,
+              "first_ciphertext_id": 1670,
+              "membership_sha256": "305574a2353331a4199121ce47baf6d39f11f7ca69b107b573500a536902d29d"
+            },
+            {
+              "plaintext_alphabets": 1,
+              "ciphertext_alphabets": 2,
+              "alphabet_pairs": 2,
+              "first_plaintext_id": 14575,
+              "first_ciphertext_id": 6412,
+              "membership_sha256": "4aac8a00c552330c344a42a8dfef648c24e65ef2a7a4596080a8c6d04014888a"
+            }
+          ],
+          "alphabet_pairs": 60,
+          "labelled_completions": 1560,
+          "witness": {
+            "plaintext_id": 52845,
+            "ciphertext_id": 1670,
+            "plain_alphabet": "ZXWUQMLJHFDCBASOYKGITNVERP",
+            "cipher_alphabet": "AILSKRYPTOBCDEFGHJMNQUVWXZ",
+            "key_mask": [
+              0,
+              17,
+              null,
+              18,
+              16,
+              18,
+              3,
+              0,
+              6,
+              10,
+              12,
+              12,
+              19,
+              18,
+              16,
+              10,
+              22,
+              2
+            ],
+            "complete_key": [
+              0,
+              17,
+              0,
+              18,
+              16,
+              18,
+              3,
+              0,
+              6,
+              10,
+              12,
+              12,
+              19,
+              18,
+              16,
+              10,
+              22,
+              2
+            ],
+            "reading": "FIQAMKNFFLFYKCIGMBCTREASTNORTHEASTSJPIVAUQWMFVOOLDTFDWRRQCDBIKJBERLINCLOCKXXZYZWLCUQBXGOREMFGKZAJ"
+          }
+        }
+      ],
+      "native_seconds": 0.872154
+    }
+  ],
+  "catalogue_size": 77744,
+  "catalogue_sha256": "6f00feb6bd5908273bb4aec382f23dc783527bb21c622eb5100da6fe783199ca",
+  "reference_sha256": "b97e7188936ee2b3725923dc59cf971b2976161b117a9c9f52709542e6ee8263",
+  "vocabulary_sha256": "01070124c94bd7d8c6c0a40ddd40cdc0ec8e0863435e0a4bb3aeb2b305357cba",
+  "input_sha256": "76c96863f84602231f900255ff50a31776b2e26e7963fb31dd980efb71f8b7b7",
+  "input_bytes": 9728666,
+  "native_source_sha256": "c0e70ad77ab7f3eb4e80018782b62024603d8044762997d3366e0576b190995f",
+  "controller_source_sha256": "97b67f3545869fe18bfd3a456a099a801847baa22f484daecf146be809b52364",
+  "previous_census_sha256": "38dd3cc3c1c3af9f033185cb148c8fe04fc179904c613ccdf41d79d72c1806e2"
+}

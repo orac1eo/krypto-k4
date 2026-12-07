@@ -585,6 +585,11 @@ A separate controller preserves byte-identical Stage 61 prefixes and assigns onl
 All 26 drifts at primer length five have zero matching independent alphabet pairs in the frozen 77,744-alphabet catalogue. The timing gate stopped the proposed lengths 1–18 expansion; the artifact explicitly retains this partial scope. Full-catalogue planted controls and an independent adjacent-phase-signature audit verify the length-five result.
 [Research record](progressive-catalogue.md)
 
+## Stage 68 and a complete short progressive-primer catalogue census
+
+One shared-input native process completes all 468 length/drift settings for primer lengths 1–18. Lengths 1–16 have no catalogue pairs; length 17 has 12 labelled parents and length 18 has 276. An independent adjacent-phase-signature audit verifies every count and membership hash. These survivors contain 7,188 complete numerical keys; census witnesses are not language-search results.
+[Research record](progressive-catalogue-batch.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

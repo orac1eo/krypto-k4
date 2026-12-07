@@ -563,6 +563,11 @@ A separate controller preserves byte-identical Stage 61 prefixes and assigns onl
 All 26 drifts at primer length five have zero matching independent alphabet pairs in the frozen 77,744-alphabet catalogue. The timing gate stopped the proposed lengths 1–18 expansion; the artifact explicitly retains this partial scope. Full-catalogue planted controls and an independent adjacent-phase-signature audit verify the length-five result.
 [Research record](notes/progressive-catalogue.md)
 
+## Stage 68 — A complete short progressive-primer catalogue census
+
+One shared-input native process completes all 468 length/drift settings for primer lengths 1–18. Lengths 1–16 have no catalogue pairs; length 17 has 12 labelled parents and length 18 has 276. An independent adjacent-phase-signature audit verifies every count and membership hash. These survivors contain 7,188 complete numerical keys; census witnesses are not language-search results.
+[Research record](notes/progressive-catalogue-batch.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -681,5 +686,6 @@ python3 experiments/progressive_periodic_alphabets.py
 python3 experiments/period26_unary_bound.py
 python3 experiments/period26_tail.py pilot --directory /tmp/k4-stage66-new-pilot
 python3 experiments/progressive_catalogue.py
+python3 experiments/progressive_catalogue_batch.py
 python3 -m unittest discover -s experiments
 ```
