@@ -445,6 +445,11 @@ The PK8 periods 4, 5, 6 and 7 imply an integer identity predicting position 69 f
 All 162 remaining keystreams in the eight minimum-dimensional period sets are enumerated exactly. Every component fails the frozen rotated-word catalogue even with unrestricted companion keys. Kernel projection preserves all equivalent decompositions.
 [Research record](periodic-word-keys.md)
 
+## Stage 40 and spirals and periodic substitutions
+
+All 2,341 declared ragged spiral routes reject the four PK8 periods on either side of the route. Single periods through 21 also fail; longer-period fits have weak predictions and include saturated models. A research assessment separates these exclusions from unsuccessful heuristic searches.
+[Research record](spiral-periodic-keys.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
