@@ -609,6 +609,11 @@ A fixed 192-parent sample gives identical exact optima, keys, ties and work coun
 A bounded interruption/resume pilot validates immutable result chunks, verified orphan adoption, exact coverage and independent rescoring. The audited plan assigns all 15,224 parents to six workers in 32-parent chunks, with a fifteen-minute execution budget. Full production is a separate prepared invocation, and every parent optimum is retained.
 [Research record](notes/progressive24-run.md)
 
+## Stage 76 — Separately routed alphabet coordinates
+
+Five capacity certificates exclude the fixed column routes for arbitrary input and output rectangles and every row permutation. This covers a 2-by-13 coordinate split without enumerating alphabets; it does not exclude arbitrary column routes.
+[Research record](notes/coordinate-split.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -734,5 +739,6 @@ python3 experiments/progressive_long_catalogue.py
 python3 experiments/progressive23_completion.py
 python3 experiments/progressive24_pilot.py
 python3 experiments/progressive24_run.py prepare --directory /tmp/k4-stage75-plan
+python3 experiments/coordinate_split.py
 python3 -m unittest discover -s experiments
 ```

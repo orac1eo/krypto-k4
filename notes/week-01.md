@@ -625,6 +625,11 @@ A fixed 192-parent sample gives identical exact optima, keys, ties and work coun
 A bounded interruption/resume pilot validates immutable result chunks, verified orphan adoption, exact coverage and independent rescoring. The audited plan assigns all 15,224 parents to six workers in 32-parent chunks, with a fifteen-minute execution budget. Full production is a separate prepared invocation, and every parent optimum is retained.
 [Research record](progressive24-run.md)
 
+## Stage 76 and separately routed alphabet coordinates
+
+Five capacity certificates exclude the fixed column routes for arbitrary input and output rectangles and every row permutation. This covers a 2-by-13 coordinate split without enumerating alphabets; it does not exclude arbitrary column routes.
+[Research record](coordinate-split.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
