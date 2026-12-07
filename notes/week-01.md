@@ -450,6 +450,11 @@ All 162 remaining keystreams in the eight minimum-dimensional period sets are en
 All 2,341 declared ragged spiral routes reject the four PK8 periods on either side of the route. Single periods through 21 also fail; longer-period fits have weak predictions and include saturated models. A research assessment separates these exclusions from unsuccessful heuristic searches.
 [Research record](spiral-periodic-keys.md)
 
+## Stage 41 and word keys across all declared period sets
+
+All 1,216 fitting pair and triple conventions fail the frozen rotated-word key rule. Exact projections reject most cases; nine remaining triples require 5,250 indexed queries and yield no witnesses. Empty vocabulary lengths are distinguished from numerical contradictions.
+[Research record](all-periodic-word-keys.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
