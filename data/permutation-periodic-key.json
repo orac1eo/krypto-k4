@@ -1,0 +1,82 @@
+{
+  "reference_sha256": "b97e7188936ee2b3725923dc59cf971b2976161b117a9c9f52709542e6ee8263",
+  "period": 26,
+  "restriction": "all 26 numerical key entries are distinct",
+  "alphabet_scope": "any two fixed rank permutations",
+  "excluded": true,
+  "certificate": {
+    "positions": [
+      28,
+      66
+    ],
+    "plaintext_letter": "R",
+    "ciphertext_letter": "P",
+    "zero_based_phases": [
+      1,
+      13
+    ],
+    "separation": 38
+  },
+  "necessary_period_conditions": {
+    "repeated_pair_constraints": [
+      {
+        "positions": [
+          28,
+          66
+        ],
+        "plaintext_letter": "R",
+        "ciphertext_letter": "P",
+        "distance": 38
+      }
+    ],
+    "distance_gcd": 38,
+    "positive_divisors": [
+      1,
+      2,
+      19,
+      38
+    ],
+    "alphabet_size": 26,
+    "phase_bijection_checks": [
+      {
+        "period": 1,
+        "phase_bijection_conflict": [
+          [
+            22,
+            "E",
+            "F"
+          ],
+          [
+            31,
+            "E",
+            "G"
+          ]
+        ]
+      },
+      {
+        "period": 2,
+        "phase_bijection_conflict": [
+          [
+            22,
+            "E",
+            "F"
+          ],
+          [
+            72,
+            "O",
+            "F"
+          ]
+        ]
+      },
+      {
+        "period": 19,
+        "phase_bijection_conflict": null
+      }
+    ],
+    "remaining_necessary_periods": [
+      19
+    ]
+  },
+  "native_pairs_enumerated": 0,
+  "method": "identical observed letter pairs require equal shifts at distinct phases"
+}

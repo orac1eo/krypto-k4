@@ -503,6 +503,11 @@ An exact signature join covers both 77,744-alphabet catalogues without expanding
 All 576 period-24 alphabet pairs receive exact optima under the frozen fourgram objective. The dynamic program represents 6,843,672,576 completions and retains deterministic ties. All outputs and reversal symmetries pass independent checks; the best reading remains incoherent.
 [Research record](notes/period24-keyword-completion.md)
 
+## Stage 56 — A short obstruction to permutation keys
+
+Positions 28 and 66 both map R to P, forcing equal shifts in distinct period-26 slots. This excludes every full permutation key under any two fixed alphabets without enumerating catalogue pairs. General periodic keys remain unaffected.
+[Research record](notes/permutation-periodic-key.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -609,5 +614,6 @@ python3 experiments/kryptos_discovery_controls.py
 python3 experiments/hill_keyed_spiral.py
 python3 experiments/periodic_keyword_alphabets.py
 python3 experiments/period24_keyword_completion.py
+python3 experiments/permutation_periodic_key.py
 python3 -m unittest discover -s experiments
 ```
