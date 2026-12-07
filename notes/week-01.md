@@ -369,6 +369,14 @@ lexical reranking, and no finite search bound excludes the family. Exact
 result digests and a verified checkpoint replay make the run reproducible.
 [Full search](native-k4-search.md)
 
+## Stage 27 and complete swap neighborhoods
+
+Expanding each retained placement winner by every single unobserved-letter
+swap restores the second development truth and ranks both truths first.
+This establishes recovery for the selected neighborhoods and motivates
+new-sample evaluation of the unchanged lexical procedure.
+[Neighborhood experiment](lexical-neighbors.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

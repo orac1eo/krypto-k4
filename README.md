@@ -347,6 +347,14 @@ ten, and both readings remain incoherent. Checkpoint replay independently
 reproduces the complete result digest and both top-twenty lists.
 [Scope, provenance and results](notes/native-k4-search.md)
 
+## Stage 27 — Can a complete swap neighborhood restore discarded truth?
+
+Expanding every retained development reading by all legal single swaps
+produces 25,153 and 65,207 distinct candidates. Lexical ranking recovers
+both full texts, including the truth absent from the earlier retained set.
+The experiment is motivated by a known development error and exhausts
+the same generic move set for every parent. [Neighborhood recovery](notes/lexical-neighbors.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -422,5 +430,6 @@ python3 experiments/native_placement_recovery.py
 python3 experiments/lexical_model.py
 python3 experiments/native_placement_deeper.py
 python3 experiments/native_k4_search.py
+python3 experiments/lexical_neighbors.py
 python3 -m unittest discover -s experiments
 ```
