@@ -1,0 +1,193 @@
+{
+  "work": {
+    "title": "Antipodes",
+    "date": 1997,
+    "museum_accession": "98.22",
+    "museum_catalogue": "https://hirshhorn.si.edu/collection/artwork/?edanUrl=edanmdm%3Ahmsg_98.22"
+  },
+  "access_date": "2026-12-07",
+  "gallery": "https://www.elonka.com/kryptos/sanborn/antipodes/images1.html",
+  "published_comparison": "https://www.elonka.com/kryptos/sanborn/old/antipodes.html",
+  "assets": [
+    {
+      "id": "museum",
+      "url": "https://ids.si.edu/ids/deliveryService?id=HMSG-98.22-000001&max_w=6000",
+      "sha256": "f9b1daf74dc2228cc1f94d06c463f24600508388f26b615abba7f831cd96c98e",
+      "bytes": 1122990,
+      "capture_date": null,
+      "attribution": "Hirshhorn Museum and Sculpture Garden, Smithsonian Institution"
+    },
+    {
+      "id": "Antipodes6",
+      "url": "https://www.elonka.com/kryptos/sanborn/antipodes/images/Antipodes6.jpg",
+      "sha256": "1906c539772f36998d980aa284164b14fe918fb1b621e4fc6244a14d4e15339d",
+      "bytes": 53023,
+      "capture_date": null,
+      "attribution": "Photographer not individually identified on the gallery page"
+    },
+    {
+      "id": "Antipodes7",
+      "url": "https://www.elonka.com/kryptos/sanborn/antipodes/images/Antipodes7.jpg",
+      "sha256": "298c7ab6fcfa1e24a1e2c10ac2f642f10e38029a44fc3d8d56cd2d70f65c6062",
+      "bytes": 60275,
+      "capture_date": null,
+      "attribution": "Photographer not individually identified on the gallery page"
+    },
+    {
+      "id": "Antipodes8",
+      "url": "https://www.elonka.com/kryptos/sanborn/antipodes/images/Antipodes8.jpg",
+      "sha256": "961128c5f657adf6d61f9e191795d93b2fcd2fe17b2ca5515fcfa28ca9444be5",
+      "bytes": 60826,
+      "capture_date": null,
+      "attribution": "Photographer not individually identified on the gallery page"
+    },
+    {
+      "id": "Antipodes9",
+      "url": "https://www.elonka.com/kryptos/sanborn/antipodes/images/Antipodes9.jpg",
+      "sha256": "6bbe8a9156267fe3983d5e8ab4f61d57c2d7eb153240ff910c46760cc969fe0d",
+      "bytes": 64641,
+      "capture_date": null,
+      "attribution": "Photographer not individually identified on the gallery page"
+    },
+    {
+      "id": "Antipodes11",
+      "url": "https://www.elonka.com/kryptos/sanborn/antipodes/images/Antipodes11.jpg",
+      "sha256": "bebeaaa7e35904ed3e7dc28dced2218916f7e55cfdf2e823519db1256b70258f",
+      "bytes": 63862,
+      "capture_date": null,
+      "attribution": "Photographer not individually identified on the gallery page"
+    },
+    {
+      "id": "Antipodes12",
+      "url": "https://www.elonka.com/kryptos/sanborn/antipodes/images/Antipodes12.jpg",
+      "sha256": "8a99f4205cc2780675a22e706f06bd71e1988a4148182eb90acb539891bb4486",
+      "bytes": 68706,
+      "capture_date": null,
+      "attribution": "Photographer not individually identified on the gallery page"
+    }
+  ],
+  "observations": [
+    {
+      "id": "u01",
+      "copy": "upper",
+      "asset": "Antipodes11",
+      "transcribed_letters": "OBK",
+      "locator": "Right end of the row ending VDOHW, immediately above the FLRVQQPRNGKSSOTW row.",
+      "method": "direct visual reading, not blinded to the reference ciphertext"
+    },
+    {
+      "id": "u02",
+      "copy": "upper",
+      "asset": "Antipodes9",
+      "transcribed_letters": "RUOXOGHULBSOLIFBBWFLRV",
+      "locator": "Fourth visible text row from the top, left and central face.",
+      "method": "direct visual reading, not blinded to the reference ciphertext"
+    },
+    {
+      "id": "u03",
+      "copy": "upper",
+      "asset": "Antipodes11",
+      "transcribed_letters": "FLRVQQPRNGKSSOTW",
+      "locator": "Second complete row from the bottom, above the ATJKLUDIAWIN row.",
+      "method": "direct visual reading, not blinded to the reference ciphertext"
+    },
+    {
+      "id": "u04",
+      "copy": "upper",
+      "asset": "Antipodes9",
+      "transcribed_letters": "TQSJQSSEKZZWATJKLUDIA",
+      "locator": "Row immediately below RUOXOGHULBSOLIFBBWFLRV, left and central face.",
+      "method": "direct visual reading, not blinded to the reference ciphertext"
+    },
+    {
+      "id": "u05",
+      "copy": "upper",
+      "asset": "Antipodes11",
+      "transcribed_letters": "ATJKLUDIAWINFBNYPVTTMZF",
+      "locator": "Lowest complete row above the partly cropped CAR EMU boundary row.",
+      "method": "direct visual reading, not blinded to the reference ciphertext"
+    },
+    {
+      "id": "u06",
+      "copy": "upper",
+      "asset": "Antipodes9",
+      "transcribed_letters": "PKWGDKZXTJCDIGKUHUAU",
+      "locator": "Row immediately below the TQSJQSSEKZZWATJKLUDIA row, left and central face.",
+      "method": "direct visual reading, not blinded to the reference ciphertext"
+    },
+    {
+      "id": "u07",
+      "copy": "upper",
+      "asset": "Antipodes7",
+      "transcribed_letters": "KUHUAUEKCAR",
+      "locator": "Row containing CAR followed by a broad gap and EMUF, near the image midpoint.",
+      "method": "direct visual reading, not blinded to the reference ciphertext"
+    },
+    {
+      "id": "l01",
+      "copy": "lower",
+      "asset": "museum",
+      "transcribed_letters": "OBKRUOX",
+      "locator": "Lower K3/K4 transition, right part of the row containing VDOHW.",
+      "method": "direct visual reading, not blinded to the reference ciphertext"
+    },
+    {
+      "id": "l02",
+      "copy": "lower",
+      "asset": "Antipodes6",
+      "transcribed_letters": "VQQPRNGKSS",
+      "locator": "K4 row below VDOHW, middle of the panel. Both ends are left untranscribed.",
+      "method": "direct visual reading, not blinded to the reference ciphertext"
+    },
+    {
+      "id": "l03",
+      "copy": "lower",
+      "asset": "Antipodes6",
+      "transcribed_letters": "WINFBNYPVTT",
+      "locator": "Following K4 row, middle of the panel. Both ends are left untranscribed.",
+      "method": "direct visual reading, not blinded to the reference ciphertext"
+    },
+    {
+      "id": "l04",
+      "copy": "lower",
+      "asset": "Antipodes8",
+      "transcribed_letters": "CDIGKUHUAUEKCAR",
+      "locator": "K4/K1 boundary row above the line containing JKZLDKRNSHG, ending immediately before EMU.",
+      "method": "direct visual reading, not blinded to the reference ciphertext"
+    }
+  ],
+  "boundaries": [
+    {
+      "copy": "upper",
+      "asset": "Antipodes7",
+      "observation": "A visibly wider blank interval separates CAR from EMU in the same row.",
+      "locator": "Near image midpoint."
+    },
+    {
+      "copy": "lower",
+      "asset": "Antipodes8",
+      "observation": "CAR is followed by EMU at approximately normal letter spacing.",
+      "locator": "K4/K1 boundary above the line containing JKZLDKRNSHG."
+    }
+  ],
+  "limitations": [
+    "Individual image capture dates are not supplied.",
+    "The collector gallery warns that some images may depict another version; identification here uses matching rows and the museum overview, not independent provenance for every photograph.",
+    "No unreadable letters are supplied from the reference.",
+    "The initial visual reading was unblinded. A second reader reviewed the retained spans and corrected three lower-copy boundaries; this is not a complete 194-cell collation.",
+    "Photographic visibility cannot establish an encryption rule or distinguish a copied original mistake."
+  ],
+  "access_observations": [
+    "The generic gallery image Antipodes.jpg timed out; numbered images 1 through 17 and the museum image were retrieved.",
+    "Images remain temporary local inspection files and are not included in the repository.",
+    "Six additional gallery views from pages 2 and 3 were inspected; none added lower-copy letters to the retained record."
+  ],
+  "independent_review": {
+    "method": "Second reader inspected original photographs without using the reference ciphertext for transcription.",
+    "changes": [
+      "Shortened l02 and l03 to exclude prefixes outside the photograph crop.",
+      "Shortened l04 to omit an uncertain initial glyph."
+    ],
+    "status": "All eleven retained spans and upper/lower copy assignments reviewed; conservative lower strings applied."
+  }
+}

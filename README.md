@@ -473,6 +473,11 @@ All periods 1–25 fail within the fixed spiral and unknown eight-column-order c
 All 202,475,520 completions of the period-26 survivors are scored under the frozen fourgram objective. Every retained winner is independently rescored and re-encrypted. The best K4 reading remains incoherent; conditional controls recover 12 of 12 supplied-route texts.
 [Research record](notes/keyed-spiral-completions.md)
 
+## Stage 50 — Photographic checks of Antipodes
+
+Conservative photographic readings support 97 upper-copy and 43 lower-copy letters; 54 lower positions remain unknown. Independent visual review corrected unsupported crop prefixes. No observed letter differs from the reference, and boundary spacing does not justify changing the ciphertext.
+[Research record](notes/antipodes-collation.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -573,5 +578,6 @@ python3 experiments/mixed_spiral_layers.py
 python3 experiments/keyed_spiral_periodic.py
 python3 experiments/keyed_spiral_periods.py
 python3 experiments/keyed_spiral_completions.py
+python3 experiments/antipodes_collation.py
 python3 -m unittest discover -s experiments
 ```
