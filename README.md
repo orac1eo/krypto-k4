@@ -388,6 +388,11 @@ An exact join excludes all 77,744 catalogue plaintext alphabets for the anchored
 All forty saved K4 finalists reach single-swap local optima under the fixed word model. Scores improve, but every endpoint remains incoherent. Full keys, trajectories and re-encryption checks are retained.
 [Research record](notes/k4-lexical-refinement.md)
 
+## Stage 33 — Earlier clock origins
+
+Origins 0, 336 and 771 cover the K4 start, preceding K3 letters and preceding panel cells. Every positive carry period is represented finitely; all three origins reject the keyword plaintext catalogue.
+[Research record](notes/origin-wheels.md)
+
 ## Reproduce
 
 From the repository root, use Python 3.8 or later. Native experiments also
@@ -470,5 +475,6 @@ python3 experiments/lexical_validation.py
 python3 experiments/bigram_lexical_model.py
 python3 experiments/keyword_wheels.py
 python3 experiments/k4_lexical_refinement.py
+python3 experiments/origin_wheels.py
 python3 -m unittest discover -s experiments
 ```

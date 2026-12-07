@@ -410,6 +410,11 @@ An exact join excludes all 77,744 catalogue plaintext alphabets for the anchored
 All forty saved K4 finalists reach single-swap local optima under the fixed word model. Scores improve, but every endpoint remains incoherent. Full keys, trajectories and re-encryption checks are retained.
 [Research record](k4-lexical-refinement.md)
 
+## Stage 33 and earlier clock origins
+
+Origins 0, 336 and 771 cover the K4 start, preceding K3 letters and preceding panel cells. Every positive carry period is represented finitely; all three origins reject the keyword plaintext catalogue.
+[Research record](origin-wheels.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full
