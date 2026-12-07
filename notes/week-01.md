@@ -324,6 +324,16 @@ moves of the initial layout. Direct enumeration can test the influence
 of initial placement for this selected set.
 [Exact K4 graphs](k4-component-connectivity.md)
 
+## Stage 22 and placement screening
+
+The selected K4 schedules were searched across all 6,291 legal observed
+placements, with a short free-letter search at each. The best reading
+remains incoherent. Three known-schedule controls separately demonstrate
+full recovery, premature elimination of the true placement, and a wrong
+reading scoring above truth. Screening sensitivity and objective validity
+remain separate research problems.
+[Search](placement-search.md) · [Controls](placement-recovery.md)
+
 ## Decision points
 
 - **2–4 December.** Test the surviving coordinate models against the full

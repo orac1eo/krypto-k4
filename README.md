@@ -297,6 +297,16 @@ layouts equal their first placement, four are one move away and one is
 two moves away. These exact sets make independent placement enumeration
 practical for the selected schedules. [K4 layout graphs](notes/k4-component-connectivity.md)
 
+## Stage 22 — Does screening every placement retain the answer?
+
+All 6,291 placements of the selected ten K4 schedules receive a short
+fourgram search, and sixteen finalists receive refinement. The best score
+is −216.132, with an incoherent reading. Matching planted trials expose
+three outcomes. One recovers completely. One loses its true placement at
+screen rank 235. The first other-author trial retains its true placement
+at rank one among 24,531, yet returns a five-letter error preferred by the
+score. [K4 search](notes/placement-search.md) · [Recovery and failure cases](notes/placement-recovery.md)
+
 ## Reproduce
 
 From the repository root, with Python 3.8 or later and its standard library:
@@ -365,5 +375,7 @@ python3 experiments/component_connectivity.py
 python3 experiments/fourgram_model.py
 python3 experiments/fourgram_recovery.py
 python3 experiments/k4_component_connectivity.py
+python3 experiments/placement_search.py
+python3 experiments/placement_recovery.py
 python3 -m unittest discover -s experiments
 ```

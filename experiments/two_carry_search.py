@@ -20,7 +20,7 @@ def representative(setting):
     return min((q, r, *(x * unit % 26 for x in coefficients)) for unit in UNITS)
 
 
-def optimize(ciphertext, cribs, setting, alphabets, seed=16013, restarts=3, proposals=3000, order=3):
+def optimize(ciphertext, cribs, setting, alphabets, seed=16013, restarts=3, proposals=3000, order=3, warm_start=False):
     """Keep every observed alphabet rank fixed and swap only unobserved letters."""
     if order not in (3, 4):
         raise ValueError('score order must be three or four')
@@ -57,6 +57,8 @@ def optimize(ciphertext, cribs, setting, alphabets, seed=16013, restarts=3, prop
     for restart in range(restarts):
         rows = [[ord(c) - 65 for c in alphabet] for alphabet in alphabets]
         for side in (0, 1):
+            if warm_start and restart == 0:
+                continue
             shuffled = rng.sample([rows[side][i] for i in free[side]], len(free[side]))
             for i, value in zip(free[side], shuffled):
                 rows[side][i] = value

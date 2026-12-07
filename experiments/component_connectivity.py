@@ -28,6 +28,25 @@ def placement(ranked, alphabets):
     return tuple((offset - offsets[0]) % 26 for offset in offsets[1:])
 
 
+def alphabets_for(ranked, state):
+    """Complete a normalized observed-letter placement to two alphabet permutations."""
+    if len(state) != len(ranked) - 1 or any(not 0 <= offset < 26 for offset in state):
+        raise ValueError('Expected one rank offset per component after the anchor')
+    rows = [[''] * 26 for _ in range(2)]
+    for component, offset in zip(ranked, (0,) + tuple(state)):
+        for (side, letter), rank in component.items():
+            destination = (rank + offset) % 26
+            if rows[side][destination]:
+                raise ValueError('Observed letters collide at one alphabet rank')
+            rows[side][destination] = letter
+    for row in rows:
+        unused = iter(letter for letter in ascii_uppercase if letter not in row)
+        for rank, letter in enumerate(row):
+            if not letter:
+                row[rank] = next(unused)
+    return tuple(''.join(row) for row in rows)
+
+
 def legal_placements(ranked):
     """Fix the largest component at zero and exhaust all collision-free offsets."""
     masks = [[tuple(sum(1 << ((rank + offset) % 26)

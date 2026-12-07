@@ -1,0 +1,362 @@
+{
+  "schedule_source": "data/two-carry-component-search.json",
+  "score_order": 4,
+  "settings": [
+    [
+      12,
+      13,
+      2,
+      7,
+      11
+    ],
+    [
+      9,
+      11,
+      1,
+      4,
+      8
+    ],
+    [
+      12,
+      67,
+      1,
+      22,
+      15
+    ],
+    [
+      12,
+      13,
+      1,
+      9,
+      13
+    ],
+    [
+      12,
+      26,
+      1,
+      9,
+      13
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      10
+    ],
+    [
+      12,
+      68,
+      1,
+      22,
+      12
+    ],
+    [
+      12,
+      13,
+      1,
+      18,
+      4
+    ],
+    [
+      12,
+      70,
+      1,
+      22,
+      17
+    ],
+    [
+      12,
+      70,
+      2,
+      18,
+      8
+    ]
+  ],
+  "legal_placements": [
+    410,
+    392,
+    569,
+    544,
+    393,
+    526,
+    614,
+    1010,
+    663,
+    1170
+  ],
+  "screen": {
+    "seed_base": 22013,
+    "restarts": 1,
+    "proposals": 400
+  },
+  "refine": {
+    "seed_base": 22013000,
+    "finalists": 16,
+    "restarts": 3,
+    "proposals": 10000,
+    "warm_first_restart": true
+  },
+  "top": [
+    {
+      "score": -216132,
+      "setting": [
+        12,
+        13,
+        2,
+        7,
+        11
+      ],
+      "alphabets": [
+        "EUVQFDBKMTOSJHRXLZWCPYANGI",
+        "PBDNVJLSFOEWZMCTKHGAQIURXY"
+      ],
+      "reading": "TIJZRIJYVIVOAXXONMINDEASTNORTHEASTTHEVDDURINGVAPOLOGAOGVCXDHJXBBERLINCLOCKEDHIMWKYVRGCXCJXOEJLJXO",
+      "placement": [
+        11,
+        22,
+        14,
+        13
+      ],
+      "schedule_index": 0,
+      "placement_index": 234,
+      "screen_seed": 22247,
+      "screen_score": -226844,
+      "refine_seed": 22013003
+    },
+    {
+      "score": -216631,
+      "setting": [
+        12,
+        67,
+        1,
+        22,
+        15
+      ],
+      "alphabets": [
+        "EKHONIBLFQUTSRPXADWMYCZVJG",
+        "OVCJURPMLXSWIKATHFYBZQGNDE"
+      ],
+      "reading": "EWTHECOMPLYVTKAVENINCEASTNORTHEASTEPRACQKWBIMBSTILLYOVWTJGCCQHOBERLINCLOCKJFQVODZQLHMHWFMBXNJTGUN",
+      "placement": [
+        12,
+        16,
+        13,
+        2
+      ],
+      "schedule_index": 2,
+      "placement_index": 173,
+      "screen_seed": 222186,
+      "screen_score": -227153,
+      "refine_seed": 22013006
+    },
+    {
+      "score": -219971,
+      "setting": [
+        12,
+        13,
+        2,
+        7,
+        11
+      ],
+      "alphabets": [
+        "EQYVRFMDGCOAXWTUSBZPJLKNHI",
+        "XBRMJKIDFVHOSUNTPZGAQLWECY"
+      ],
+      "reading": "AIQKFQTNYZPIKJBIGGINSEASTNORTHEASTAWAYFOETRYABQILSONAIUDRUSHNUMBERLINCLOCKAFZTWJDJXPCPROFMOBIFKUU",
+      "placement": [
+        16,
+        11,
+        4,
+        24
+      ],
+      "schedule_index": 0,
+      "placement_index": 305,
+      "screen_seed": 22318,
+      "screen_score": -227203,
+      "refine_seed": 22013007
+    },
+    {
+      "score": -220311,
+      "setting": [
+        12,
+        13,
+        2,
+        7,
+        11
+      ],
+      "alphabets": [
+        "EBYFQMARHTOSCGUVLKXPZDJNWI",
+        "KJUOVHMSFCBXZEDTLAGPQIWRNY"
+      ],
+      "reading": "FHJKZPIVYGHZMVTZNHHALEASTNORTHEASTFGSYMMNUINBCJZDUOZAZQUPGLGRVVBERLINCLOCKSMITHMRKNEWPIIEDHAVERGO",
+      "placement": [
+        11,
+        6,
+        7,
+        8
+      ],
+      "schedule_index": 0,
+      "placement_index": 135,
+      "screen_seed": 22148,
+      "screen_score": -226979,
+      "refine_seed": 22013005
+    },
+    {
+      "score": -221102,
+      "setting": [
+        12,
+        13,
+        1,
+        18,
+        4
+      ],
+      "alphabets": [
+        "EJPWGLURCZXHATSFKYOBVQDNIM",
+        "PXJZLMNRIKQBSHYAEFOTUCGWDV"
+      ],
+      "reading": "OXRGKTQHSGXBRWCBDGNDREASTNORTHEASTOOWISHERCRXPQVQAFNMBCHVERYDUMBERLINCLOCKWJPAJIFNFYCQRYZFZZGDREM",
+      "placement": [
+        14,
+        12,
+        7,
+        11
+      ],
+      "schedule_index": 7,
+      "placement_index": 580,
+      "screen_seed": 722593,
+      "screen_score": -226844,
+      "refine_seed": 22013004
+    },
+    {
+      "score": -221256,
+      "setting": [
+        12,
+        13,
+        1,
+        18,
+        4
+      ],
+      "alphabets": [
+        "ELZFRCHJUTSQGWBAMXOKVYPNID",
+        "JNMRBEULSWQAKXYICFOTDVGPHZ"
+      ],
+      "reading": "OFSEZWJQBAPPEDUPFRMAKEASTNORTHEASTOOAIBJIJRFDCXMJUAYZPVJLPKIXHOBERLINCLOCKALIANSAYSWAYSFVLCYKDZPY",
+      "placement": [
+        10,
+        15,
+        4,
+        6
+      ],
+      "schedule_index": 7,
+      "placement_index": 329,
+      "screen_seed": 722342,
+      "screen_score": -228268,
+      "refine_seed": 22013015
+    },
+    {
+      "score": -221989,
+      "setting": [
+        12,
+        70,
+        1,
+        22,
+        10
+      ],
+      "alphabets": [
+        "EWUDYCJAONIHGVXBLQRZTSPKFM",
+        "QXMUKTNOWDVPIHRBCFYSEJGAZL"
+      ],
+      "reading": "AXUHMUSEXYZXAIKXEYWEREASTNORTHEASTAYIJERZKBXXKLBULKGTXQPFORSRUMBERLINCLOCKEVMZGXQJERFAXGSIDOFARFR",
+      "placement": [
+        21,
+        7,
+        18,
+        11
+      ],
+      "schedule_index": 5,
+      "placement_index": 382,
+      "screen_seed": 522395,
+      "screen_score": -221989,
+      "refine_seed": 22013000
+    },
+    {
+      "score": -222766,
+      "setting": [
+        12,
+        67,
+        1,
+        22,
+        15
+      ],
+      "alphabets": [
+        "EWAONILXGVTSRKDQFJUHCYMBPZ",
+        "VAHIRPMDXSWOUBNTJFYZLQGECK"
+      ],
+      "reading": "SRBWGLANDHAVIEWVJNZPCEASTNORTHEASTSDRFYGDUINJUSTNCXXQVECQRCREABBERLINCLOCKBGUVAFMMOSTANFIDARMBYBO",
+      "placement": [
+        11,
+        2,
+        12,
+        19
+      ],
+      "schedule_index": 2,
+      "placement_index": 14,
+      "screen_seed": 222027,
+      "screen_score": -227387,
+      "refine_seed": 22013009
+    },
+    {
+      "score": -222784,
+      "setting": [
+        12,
+        13,
+        1,
+        18,
+        4
+      ],
+      "alphabets": [
+        "EQJHRCLUFAXBYKTSVWODMPZNIG",
+        "VLMXZAKERCQHBSYWDFOTJIGPNU"
+      ],
+      "reading": "OBRCPKNBTJSVFRFVARINGEASTNORTHEASTOOPITYOUAFQGZPKJSSZVKHUVGRTLEBERLINCLOCKPQMAJESSHAPPRZUMGTPDPVE",
+      "placement": [
+        15,
+        9,
+        4,
+        3
+      ],
+      "schedule_index": 7,
+      "placement_index": 638,
+      "screen_seed": 722651,
+      "screen_score": -227443,
+      "refine_seed": 22013010
+    },
+    {
+      "score": -223393,
+      "setting": [
+        12,
+        67,
+        1,
+        22,
+        15
+      ],
+      "alphabets": [
+        "EVAONILDUQTSRKFWPHYGCBXMJZ",
+        "VOCERPMHWSIANBJTDFYZLQGXUK"
+      ],
+      "reading": "VRMVCXHCFJFQIEHQJNZJYEASTNORTHEASTVFTPBURYINMYSTANDIWQROXXYGJAMBERLINCLOCKBUVQAIXCDCHANATERJAMZDO",
+      "placement": [
+        11,
+        2,
+        12,
+        17
+      ],
+      "schedule_index": 2,
+      "placement_index": 12,
+      "screen_seed": 222025,
+      "screen_score": -227707,
+      "refine_seed": 22013012
+    }
+  ]
+}
